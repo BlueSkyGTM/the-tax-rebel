@@ -2,9 +2,9 @@
 
 A free, self-paced course in development for the Enrolled Agent Special Enrollment Examination (SEE).
 
-**Local pilot** · The roadmap covers all three parts. Nine short lessons are available, including the seven topics in Part 1’s opening unit. The remaining chapters are marked as planned. Practice sets draw from 18 original questions.
+**Local pilot** · The roadmap covers all three parts. Nine lessons offer full readings, quick reviews and original study visuals, including the seven topics in Part 1’s opening unit. The remaining chapters are marked as planned. Practice sets draw from 27 original questions.
 
-## Run locally
+## Run Locally
 
 Use Node.js 22 or newer, npm and Python 3. From the repository root, run the following commands.
 
@@ -18,9 +18,9 @@ Open [the local course](http://127.0.0.1:4317/). Keep using the same address and
 
 Progress, notes, saved lessons, guided study hints, quiz sessions, attempt history and missed questions are stored in this browser. Clearing site data removes them. Sign-in, cross-device sync and live AI tutoring are planned. No API keys are required for this version.
 
-## How you'll study
+## How You'll Study
 
-Work through an example and try the two-question quiz at the end of a lesson. After submission, review the explanations and follow links to the supporting IRS guidance. A missed question enters the review queue. Correct answers on scheduled reviews advance through intervals of 1, 3, 7 and 14 days. Another miss restarts the sequence.
+Work through an example and try the three-question quiz at the end of a lesson. After submission, review the explanations and follow links to the supporting IRS guidance. A missed question enters the review queue. Correct answers on scheduled reviews advance through intervals of 1, 3, 7 and 14 days. Another miss restarts the sequence.
 
 | Part | Focus | Example question |
 | --- | --- | --- |
@@ -30,9 +30,9 @@ Work through an example and try the two-question quiz at the end of a lesson. Af
 
 Choose an untimed set or use exam pace. The timer continues when you leave the page. Results are raw practice scores. Full simulated exams are planned.
 
-## Sources and scope
+## Sources and Scope
 
-The course will use original explanations, illustrations and practice questions. Lessons will identify the relevant tax year and cite the IRS materials and study references used to develop them.
+The course uses original explanations, study visuals and practice questions. Lessons identify the tax year and cite the study references, IRS materials and regulations used to develop them.
 
 Initial study references for the 2026–2027 cycle, all by Richard D. Edward (2026)
 

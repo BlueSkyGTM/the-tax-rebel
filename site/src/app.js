@@ -1,3 +1,5 @@
+import { visual, visualText, calcResult } from './visuals.js'
+import { prompts, exchange, reviewExchange, withReview } from './tutor.js'
 import {
   createIcons,
   BookOpen,
@@ -121,7 +123,7 @@ function header() {
   $('header').innerHTML = `<div class="wrap top">
    <a class="brand" href="#course">${i('BookOpen')}The Tax Rebel</a>
    <nav>${tabs.map(([id, name, icon]) => link(id, i(icon) + name, id === current ? 'active' : '')).join('')}</nav>
-   <div class="tools">${button('search', i('Search'), 'icon', 'aria-label="Search course" title="Search course (⌘ K)"')}<span></span>${button('device', i('UserRound'), 'avatar', 'title="Study profile and storage" aria-label="Study profile and storage"')}</div></div>`
+   <div class="tools">${button('search', i('Search'), 'icon', 'aria-label="Search course" title="Search course (⌘ K)"')}<span></span>${button('device', i('UserRound'), 'avatar', 'title="Study Profile and Storage" aria-label="Study Profile and Storage"')}</div></div>`
 }
 function modal(name, content, cls = '') {
   dialog.className = cls
@@ -131,10 +133,11 @@ function modal(name, content, cls = '') {
 }
 function dailyPanel() {
   const q = daily(),
-    answer = get('daily:' + dailyKey()),
+    stored = get('daily:' + dailyKey()),
+    answer = stored?.id === q.id ? stored.answer : null,
     done = answer !== null
-  return `<section class="daily"><div class="between">${label(i('Sun') + ' Question of the day')}<small>Part ${findLesson(q.lesson).part}</small></div>
-  <h2>${q.prompt}</h2>
+  return `<section class="daily"><div class="between">${label(i('Sun') + ' Question of the Day')}<small>Part ${findLesson(q.lesson).part}</small></div>
+  <p class="questionText">${q.prompt}</p>
   ${
     done
       ? `<p class="feedback ${q.correct === answer ? 'good' : ''}">${q.correct === answer ? 'Correct!' : 'Answer: ' + q.answers[q.correct] + '.'} ${q.why}</p>${link('study/' + q.lesson, 'Review lesson ' + i('ArrowRight'), 'textLink')}`
@@ -175,7 +178,7 @@ function units(p, road = false) {
     .map(({ name, idx, all }) => {
       const count = all.filter(finished).length,
         expanded = road || opened === idx
-      const head = `<span class="seq">${pad(idx + 1)}</span><strong>${name}</strong><small>${all.length ? (count ? count + ' / ' + all.length + ' complete' : plural(all.length, 'lesson')) : 'Planned'}</small>`
+      const head = `<span class="seq">${road ? sectionName(p) + ' ' : ''}${pad(idx + 1)}</span><strong>${name}</strong><small>${all.length ? (count ? count + ' / ' + all.length + ' complete' : plural(all.length, 'lesson')) : 'Planned'}</small>`
       return `<div class="unit ${expanded && all.length ? 'open' : ''}">${all.length && !road ? button('unit:' + idx, head + i('ChevronDown'), 'unitHead', 'aria-expanded="' + expanded + '"') : '<div class="unitHead">' + head + '</div>'}${expanded && all.length ? '<div class="lessons">' + all.map(row).join('') + '</div>' : ''}</div>`
     })
     .join('')
@@ -191,16 +194,16 @@ function home() {
   <div class="actions">${link(test ? 'test' : 'study/' + next.id, (test ? 'Resume practice' : last || count ? 'Continue studying' : 'Start studying') + i('ArrowRight'), 'primary')}
   ${link('roadmap', i('Map') + 'View roadmap', 'ghost')}</div></div>
   ${dailyPanel()}</div></section>
-  <section class="wrap curriculum"><div class="between"><h2>Course curriculum</h2><div class="meter"><span>${count} of ${lessons.length} lessons complete</span><progress aria-label="Lessons completed" max="${lessons.length}" value="${count}"></progress></div></div>
+  <section class="wrap curriculum"><div class="between"><h2>Course Curriculum</h2><div class="meter"><span>${count} of ${lessons.length} lessons complete</span><progress aria-label="Lessons completed" max="${lessons.length}" value="${count}"></progress></div></div>
   ${due().length ? link('practice', plural(due().length, 'question') + ' due for review ' + i('ArrowRight'), 'textLink') : ''}
   <div id="partArea">${partTabs()}<div class="units">${units(part)}</div></div></section>`
 }
 function roadmap() {
   return (
     title(
-      'Study plan',
-      'Your roadmap',
-      'Follow the three books in order or choose the part you’re preparing for. New lessons will appear in the planned sections.',
+      'Study Plan',
+      'Your Roadmap',
+      'Follow the three books in order or choose the part you’re preparing for. The unit and chapter numbers match the three study guides. Planned sections have no lessons yet.',
     ) +
     parts
       .map(
@@ -211,23 +214,20 @@ function roadmap() {
   )
 }
 function citations(l) {
-  return `<details class="refs"><summary>Sources and further reading</summary><p>Richard D. Edward, <em>Enrolled Agent Exam Study Guide</em>, Part ${l.part}, ${sectionName(l.part).toLowerCase()} ${l.unit} (2026–27).</p>${l.refs
+  return `<details class="refs"><summary>Sources and Further Reading</summary><p>Richard D. Edward, <em>Enrolled Agent Exam Study Guide</em>, Part ${l.part}, ${l.section} (2026–27).</p>${l.refs
     .map((key) => {
       const [name, url] = source(key)
       return (
         '<a rel="noopener noreferrer" target="_blank" href="' +
         url +
-        '">IRS · ' +
+        '">' +
+        (url.startsWith('https://www.irs.gov/') ? 'IRS · ' : 'Legal Information Institute · ') +
         name +
         i('ExternalLink') +
         '</a>'
       )
     })
     .join('')}</details>`
-}
-const prompts = ['What should I look for?', 'Walk me through an example', 'What’s the trap?']
-function exchange(l, n) {
-  return { prompt: prompts[n], reply: [l.steps[0][1], l.example, l.trap][n], at: Date.now() }
 }
 function transcript(l) {
   return get('guide:' + l.id, [])
@@ -239,15 +239,31 @@ function transcript(l) {
 }
 function tutor(l) {
   const log = get('guide:' + l.id, [])
-  return `<div class="chat"><p>Choose a prompt for a guided review. These study hints are written for this lesson.</p>
+  return `<div class="chat"><p>Choose a prompt for a guided review. These hints come from this lesson and are saved in your Notebook.</p>
  ${transcript(l)}
  ${prompts.map((s, n) => button('guide:' + n, s, 'chip')).join('')}
  ${log.length ? button('clearGuide', 'Clear review', 'textLink') : ''}</div>`
 }
 function tools(l) {
-  return `<div class="switch">${button('tab:notes', i('PencilLine') + 'Notes', lessonTab === 'notes' ? 'chosen' : '')}${button('tab:guide', i('MessagesSquare') + 'Study hints', lessonTab === 'guide' ? 'chosen' : '')}</div>
+  return `<div class="switch">${button('tab:notes', i('PencilLine') + 'Notes', lessonTab === 'notes' ? 'chosen' : '')}${button('tab:guide', i('MessagesSquare') + 'Study Hints', lessonTab === 'guide' ? 'chosen' : '')}</div>
  ${lessonTab === 'notes' ? `<div class="pad"><textarea aria-label="Notes for this lesson" placeholder="What do you want to remember?" id="note">${escape(note(l))}</textarea><div class="between"><small id="saved">Saved on this device</small>${link('notebook', 'Notebook ' + i('ArrowRight'), 'textLink')}</div></div>` : tutor(l)}`
 }
+function lessonBody(l) {
+  const paragraphs = (sections) =>
+    sections
+      .map(
+        ([heading, ...copy]) =>
+          '<h2>' + heading + '</h2>' + copy.map((text) => '<p>' + text + '</p>').join(''),
+      )
+      .join('')
+  return (
+    `<p class="takeaway" ${shortMode ? '' : 'hidden'}>${l.recall}</p>` +
+    `<div class="fullText" ${shortMode ? 'hidden' : ''}>${paragraphs(l.steps.slice(0, 1))}</div>` +
+    visual(l.graphic) +
+    `<div class="fullText" ${shortMode ? 'hidden' : ''}>${paragraphs([...l.steps.slice(1), ...l.detail])}</div>`
+  )
+}
+let shortMode = false
 function study(l, syncing) {
   if (!syncing && get('last') !== l.id) set('last', l.id)
   part = l.part
@@ -255,28 +271,29 @@ function study(l, syncing) {
   const next = lessons[lessons.indexOf(l) + 1]
   return `<div class="crumb">${link('course', i('ArrowLeft') + 'Course')} / Part ${part} / ${sectionName(part)} ${l.unit} ${button('toNotes', i('PencilLine') + 'Notes', 'toNotes')}</div>
  <div class="reading"><article>
- <div class="between">${label('Lesson ' + l.unit + '.' + l.number + ' &nbsp; · &nbsp; Tax year 2025')}${button('mark', i('Bookmark') + (marked(l) ? 'Saved' : 'Save lesson'), 'textLink')}</div>
+ <div class="between">${label('Lesson ' + l.unit + '.' + l.number + ' &nbsp; · &nbsp; Tax Year 2025')}${button('mark', i('Bookmark') + (marked(l) ? 'Saved' : 'Save lesson'), 'textLink')}</div>
  <h1>${l.title}</h1><p class="lead">${l.lead}</p>
- ${l.steps.map(([name, copy]) => '<h2>' + name + '</h2><p>' + copy + '</p>').join('')}
- <div class="callout">${label('Worked example')}<p>${l.example}</p></div>
- <div class="callout trap">${label('Exam tip')}<p>${l.trap}</p></div>
+ <div class="readMode" aria-label="Reading mode">${button('mode:full', 'Full Lesson', '', 'aria-pressed="' + !shortMode + '"')}${button('mode:quick', 'Quick Review', '', 'aria-pressed="' + shortMode + '"')}</div>
+ <div id="lessonBody">${lessonBody(l)}</div>
+ <div class="callout">${label('Worked Example')}<p>${l.example}</p></div>
+ <div class="callout trap">${label('Exam Tip')}<p>${l.trap}</p></div>
  ${citations(l)}
- <section class="quick"><h2>Check your understanding</h2><p>Two questions with explanations after you submit.</p>${button('start:' + l.id, 'Start quiz ' + i('ArrowRight'), 'primary')}</section>
+ <section class="quick"><h2>Check Your Understanding</h2><p class="prompt">${l.focus}</p><p>Try ${l.questions.length} questions, then check your reasoning against the explanations.</p>${button('start:' + l.id, 'Start quiz ' + i('ArrowRight'), 'primary')}</section>
  <div class="between endLesson">${button('finish', i(finished(l) ? 'CircleCheck' : 'Circle') + (finished(l) ? 'Completed' : 'Mark complete'), 'ghost')}${next && next.part === part ? link('study/' + next.id, 'Next lesson ' + i('ArrowRight'), 'textLink') : link('roadmap', 'View roadmap ' + i('ArrowRight'), 'textLink')}</div>
  </article><aside>${tools(l)}</aside></div>`
 }
 function notebook() {
   const saved = lessons.filter((l) => marked(l) || note(l).trim() || get('guide:' + l.id, []).length)
   return (
-    title('Personal study', 'Notebook', 'Your saved lessons, notes and guided reviews on this device.') +
+    title('Personal Study', 'Notebook', 'Your saved lessons, notes and guided reviews on this device.') +
     (saved.length
       ? saved
           .map(
             (l) =>
-              `<section class="panel">${label('Part ' + l.part + ' · Lesson ' + l.unit + '.' + l.number)}<h2>${link('study/' + l.id, l.title)}</h2>${note(l) ? '<p class="memo">' + escape(note(l)) + '</p>' : ''}${get('guide:' + l.id, []).length ? '<details class="refs"><summary>' + plural(get('guide:' + l.id).length, 'saved study hint') + '</summary>' + transcript(l) + '</details>' : ''}${link('study/' + l.id, 'Open lesson ' + i('ArrowRight'), 'textLink')}</section>`,
+              `<section class="panel">${label('Part ' + l.part + ' · Lesson ' + l.unit + '.' + l.number)}<h2>${link('study/' + l.id, l.title)}</h2>${note(l) ? '<p class="memo">' + escape(note(l)) + '</p>' : ''}${get('guide:' + l.id, []).length ? '<details class="refs"><summary>' + plural(get('guide:' + l.id).length, 'Saved Study Hint') + '</summary>' + transcript(l) + '</details>' : ''}${link('study/' + l.id, 'Open lesson ' + i('ArrowRight'), 'textLink')}</section>`,
           )
           .join('')
-      : `<div class="panel"><h2>Your first note starts in a lesson</h2><p>Type in the Notes panel or choose Save lesson. Both will bring the lesson here.</p>${link('study/' + (get('last') || lessons[0].id), 'Open lesson ' + i('ArrowRight'), 'primary')}</div>`) +
+      : `<div class="panel"><h2>Your First Note Starts in a Lesson</h2><p>Type in the Notes panel or choose Save lesson. Both will bring the lesson here.</p>${link('study/' + (get('last') || lessons[0].id), 'Open lesson ' + i('ArrowRight'), 'primary')}</div>`) +
     missed()
   )
 }
@@ -294,12 +311,28 @@ function definitions(q = '') {
       .join('') || '<p>No matching terms. Try a shorter search.</p>'
   )
 }
-function searchBox(hint) {
-  return `<label class="search">${i('Search')}<input type="search" id="filter" placeholder="${hint}" aria-label="${hint}" autocomplete="off"></label>`
+function searchBox(hint, id = 'filter') {
+  return `<label class="search">${i('Search')}<input type="search" id="${id}" placeholder="${hint}" aria-label="${hint}" autocomplete="off"></label>`
 }
 function results(q) {
   const rows = lessons
-    .filter((l) => matches([l.title, l.lead, l.steps.flat().join(' '), note(l)].join(' '), q))
+    .filter((l) =>
+      matches(
+        [
+          l.title,
+          l.lead,
+          l.steps.flat().join(' '),
+          l.recall,
+          l.detail.flat().join(' '),
+          visualText(l.graphic),
+          l.example,
+          l.trap,
+          l.focus,
+          note(l),
+        ].join(' '),
+        q,
+      ),
+    )
     .map(row)
     .join('')
   return (
@@ -310,32 +343,37 @@ function results(q) {
 function missed() {
   const list = items().sort((a, b) => get('review:' + a.id).due - get('review:' + b.id).due)
   return list.length
-    ? `<div class="panel"><div class="between"><h2>Missed questions</h2>${due().length ? button('start:review', 'Review due (' + due().length + ')', 'primary') : ''}</div><p>Review after 1, 3, 7 and 14 days. A miss restarts the sequence.</p>${list.map((q) => '<div class="miss">' + link('study/' + q.lesson, q.prompt) + '<small>' + (get('review:' + q.id).due <= Date.now() ? 'Due now' : dateText(get('review:' + q.id).due)) + '</small></div>').join('')}</div>`
+    ? `<div class="panel"><div class="between"><h2>Missed Questions</h2>${due().length ? button('start:review', 'Review due (' + due().length + ')', 'primary') : ''}</div><p>Review after 1, 3, 7 and 14 days. A miss restarts the sequence.</p>${list.map((q) => '<div class="miss">' + link('study/' + q.lesson, q.prompt) + '<small>' + (get('review:' + q.id).due <= Date.now() ? 'Due now' : dateText(get('review:' + q.id).due)) + '</small></div>').join('')}</div>`
     : ''
+}
+function attemptTitle(attempt) {
+  if (attempt.review) return 'Missed Questions'
+  if (attempt.name.toLowerCase() === 'practice set') return 'Practice Set'
+  return findLesson(question(attempt.ids[0])?.lesson)?.title ?? escape(attempt.name)
 }
 function practice() {
   const session = get('test'),
     history = attempts()
   return (
     title(
-      'Exam prep',
+      'Exam Prep',
       'Practice',
       'Choose a short set. Review the explanations and return to missed questions when they’re due.',
     ) +
     (session
-      ? `<section class="panel"><h2>Practice in progress</h2><div class="actions">${link('test', 'Resume set ' + i('ArrowRight'), 'primary')}${button('discard', 'Discard set', 'ghost')}</div></section>`
-      : `<section class="panel"><h2>Build a practice set</h2><div class="practiceOptions">
- <label>Question pool<select id="pool"><option value="all">All parts</option>${parts.map((p, n) => '<option value="' + (n + 1) + '">' + p.name + '</option>').join('')}</select></label>
- <label>Questions<select id="qty"></select></label><label>Timing<select id="timing"><option value="0">Untimed</option><option value="1">Exam pace · 2m 6s each</option></select></label></div>
+      ? `<section class="panel"><h2>Practice in Progress</h2><div class="actions">${link('test', 'Resume set ' + i('ArrowRight'), 'primary')}${button('discard', 'Discard set', 'ghost')}</div></section>`
+      : `<section class="panel"><h2>Build a Practice Set</h2><div class="practiceOptions">
+ <label>Question Pool<select id="pool"><option value="all">All Parts</option>${parts.map((p, n) => '<option value="' + (n + 1) + '">' + p.name + '</option>').join('')}</select></label>
+ <label>Questions<select id="qty"></select></label><label>Timing<select id="timing"><option value="0">Untimed</option><option value="1">Exam Pace · 2m 6s each</option></select></label></div>
  ${button('start:practice', 'Start practice ' + i('ArrowRight'), 'primary')}</section>`) +
     missed() +
     (history.length
-      ? '<h2 class="spaced">Attempt history</h2>' +
+      ? '<h2 class="spaced">Attempt History</h2>' +
         history
           .map((a) =>
             link(
               'score/' + a.key,
-              `<strong>${a.name}</strong><small>${dateText(a.date)}</small><b>${a.right} / ${a.total}</b>${i('ChevronRight')}`,
+              `<strong>${attemptTitle(a)}</strong><small>${dateText(a.date)}</small><b>${a.right} / ${a.total}</b>${i('ChevronRight')}`,
               'history',
             ),
           )
@@ -358,7 +396,7 @@ function quantities() {
 function start(kind) {
   if (get('test'))
     return modal(
-      'Practice in progress',
+      'Practice in Progress',
       '<p>Finish the current set or discard it before beginning another.</p>' +
         link('test', 'Resume practice', 'primary'),
     )
@@ -383,7 +421,7 @@ function start(kind) {
     answers: {},
     flags: {},
     review: isReview,
-    name: isReview ? 'Missed questions' : isSet ? 'Practice set' : findLesson(kind).title,
+    name: isReview ? 'Missed Questions' : isSet ? 'Practice Set' : findLesson(kind).title,
   })
   location.hash = 'test'
 }
@@ -406,9 +444,9 @@ function testPage(s) {
   return `<div class="between">${link('practice', i('ArrowLeft') + 'Practice', 'textLink')}<strong id="time"></strong></div>
  <div class="panel quiz">${
    review
-     ? `<h2>Review your answers</h2><p>${Object.keys(s.answers).length} of ${s.ids.length} answered. Unanswered questions count as incorrect.</p>
+     ? `<h2>Review Your Answers</h2><p>${Object.keys(s.answers).length} of ${s.ids.length} answered. Unanswered questions count as incorrect.</p>
  ${s.ids.map((id, j) => button('goto:' + j, `<span>${j + 1}. ${question(id).prompt}</span><b>${s.flags[id] ? i('Flag') : ''}${s.answers[id] != null ? 'ABCD'[s.answers[id]] : 'Skipped'}</b>`, 'miss')).join('')}`
-     : `<div class="between">${label('Question ' + (n + 1) + ' of ' + s.ids.length)}${button('flag', i('Flag') + (s.flags[q.id] ? 'Flagged' : 'Flag'), s.flags[q.id] ? 'flagged textLink' : 'textLink')}</div><h2>${q.prompt}</h2><div class="options">${options(q, s.answers[q.id])}</div>`
+     : `<div class="between">${label('Question ' + (n + 1) + ' of ' + s.ids.length)}${button('flag', i('Flag') + (s.flags[q.id] ? 'Flagged' : 'Flag'), s.flags[q.id] ? 'flagged textLink' : 'textLink')}</div><p class="questionText">${q.prompt}</p><div class="options">${options(q, s.answers[q.id])}</div>`
  }
  <div class="between bottom">${button('goto:' + (n - 1), i('ChevronLeft') + 'Previous', 'ghost', n ? '' : 'disabled')}
  ${review ? button('submit', 'Submit answers', 'primary') : button('goto:' + (n + 1), (n + 1 === s.ids.length ? 'Review answers' : 'Next') + i('ArrowRight'), 'primary')}</div></div>`
@@ -447,8 +485,8 @@ function tick() {
 function score(s) {
   return (
     title(
-      'Results · ' + s.name,
-      s.right + ' of ' + s.total + ' correct',
+      'Results · ' + attemptTitle(s),
+      s.right + ' of ' + s.total + ' Correct',
       s.percent +
         '% accuracy · ' +
         Math.floor(s.elapsed / 60) +
@@ -463,8 +501,8 @@ function score(s) {
           a = s.answers[id],
           ok = q.correct === a,
           l = findLesson(q.lesson)
-        return `<div class="panel score ${ok ? 'correct' : ''}">${label(j + 1 + ' · ' + (ok ? 'Correct' : 'Review'))}<h2>${q.prompt}</h2><p>Your answer: ${q.answers[a] || 'Skipped'}</p>
-  ${ok ? '' : '<strong>Correct answer: ' + q.answers[q.correct] + '</strong>'}<p>${q.why}</p>${link('study/' + q.lesson, l.title + i('ArrowRight'), 'textLink')}${citations(l)}</div>`
+        return `<div class="panel score ${ok ? 'correct' : ''}">${label(j + 1 + ' · ' + (ok ? 'Correct' : 'Review'))}<p class="questionText">${q.prompt}</p><p>Your answer: ${q.answers[a] || 'Skipped'}</p>
+  ${ok ? '' : '<strong>Correct answer: ' + q.answers[q.correct] + '</strong>'}<p>${q.why}</p><div class="actions">${link('study/' + q.lesson, l.title + i('ArrowRight'), 'textLink')}${ok ? '' : button('coach:' + id, i('MessagesSquare') + 'Review With Hints', 'ghost')}</div>${citations(l)}</div>`
       })
       .join('')
   )
@@ -473,6 +511,7 @@ function render(scroll = true, syncing = false) {
   clearInterval(timer)
   if (dialog.open) dialog.close()
   ;[route, param] = location.hash.slice(1).split('/')
+  if (scroll) lessonTab = location.hash.endsWith('/hints') ? 'guide' : 'notes'
   const l = findLesson(param)
   const s = get('test')
   let body
@@ -510,6 +549,10 @@ function render(scroll = true, syncing = false) {
   if (scroll) {
     window.scrollTo(0, 0)
     main.focus({ preventScroll: true })
+    if (route === 'study' && lessonTab === 'guide') {
+      $('aside').scrollIntoView({ block: 'nearest' })
+      $('.chat').scrollTop = $('.chat').scrollHeight
+    }
   }
 }
 function updatePanel() {
@@ -518,16 +561,25 @@ function updatePanel() {
   paint()
 }
 function search() {
+  if (dialog.open) dialog.close()
   modal(
-    'Search the course',
-    searchBox('Search lessons, notes and terms') + '<div id="results">' + results('') + '</div>',
+    'Search the Course',
+    searchBox('Search lessons, notes and terms', 'searchFilter') +
+      '<div id="results">' +
+      results('') +
+      '</div>',
     'searchDialog',
   )
-  $('#filter').focus()
+  $('#searchFilter').focus()
+}
+function updateDays() {
+  const fields = [...document.querySelectorAll('.days input')]
+  if (fields.length) $('#countResult').innerHTML = calcResult(fields.map((x) => x.valueAsNumber))
 }
 document.addEventListener('input', (e) => {
-  if (e.target.id === 'filter') {
-    if (dialog.open) $('#results').innerHTML = results(e.target.value)
+  if (e.target.closest('.days')) updateDays()
+  if (e.target.id === 'filter' || e.target.id === 'searchFilter') {
+    if (e.target.closest('dialog')) $('#results').innerHTML = results(e.target.value)
     else $('#definitions').innerHTML = definitions(e.target.value)
     paint()
   }
@@ -571,13 +623,13 @@ document.addEventListener('click', (e) => {
   switch (act) {
     case 'device':
       modal(
-        'Your study profile',
+        'Your Study Profile',
         `<p>Progress, notes, study hints and quiz results are saved in this browser on this device. Clearing browser data will remove them.</p><div class="stats"><strong>${lessons.filter(finished).length} lessons complete</strong><strong>${attempts().length} sets submitted</strong></div>${link('notebook', 'Open notebook ' + i('ArrowRight'), 'primary')}`,
       )
       break
     case 'sources':
       modal(
-        'Sources & credits',
+        'Sources & Credits',
         '<p>Based on the 2026–27 study sequence in Richard D. Edward’s <em>Enrolled Agent Exam Study Guide</em>, Parts 1–3 (2026). Lessons link to the relevant IRS guidance and use original practice questions.</p><p>Exam format and timing follow the <a class="textLink" href="https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agents-frequently-asked-questions" target="_blank" rel="noopener noreferrer">IRS exam FAQ</a>. This is independent study material for tax year 2025. Keep personal taxpayer details out of your notes.</p><p>Design inspired by Pipelines &amp; Patterns. Type by <a href="source-serif-4-LICENSE.txt">Source Serif 4</a> and <a href="dm-sans-LICENSE.txt">DM Sans</a>. Icons by <a href="lucide-LICENSE.txt">Lucide</a>.</p>',
       )
       break
@@ -588,7 +640,7 @@ document.addEventListener('click', (e) => {
       search()
       break
     case 'daily':
-      set('daily:' + dailyKey(), n)
+      set('daily:' + dailyKey(), { id: daily().id, answer: n })
       record(daily(), n)
       home()
       paint()
@@ -602,6 +654,37 @@ document.addEventListener('click', (e) => {
       opened = opened === n ? -1 : n
       updatePanel()
       break
+    case 'resetDays':
+      document.querySelectorAll('.days input').forEach((field) => (field.value = 120))
+      updateDays()
+      break
+    case 'branch':
+      document
+        .querySelectorAll('.flow button')
+        .forEach((b) => b.setAttribute('aria-pressed', b === target))
+      $('#branchResult').textContent = l.graphic.flow[n][1]
+      break
+    case 'mode':
+      shortMode = val === 'quick'
+      document
+        .querySelectorAll('.readMode button')
+        .forEach((b) => b.setAttribute('aria-pressed', b === target))
+      $('#lessonBody .takeaway').hidden = !shortMode
+      document.querySelectorAll('#lessonBody .fullText').forEach((block) => {
+        block.hidden = shortMode
+      })
+      break
+    case 'coach': {
+      const q = question(val)
+      const attempt = attempts().find((a) => a.key === param)
+      const key = 'guide:' + q.lesson,
+        log = get(key, [])
+      const entry = reviewExchange(findLesson(q.lesson), val, attempt.answers[val])
+      const updated = withReview(log, entry)
+      if (updated !== log) set(key, updated)
+      location.hash = 'study/' + q.lesson + '/hints'
+      break
+    }
     case 'finish':
       set('done:' + param, !finished(l))
       render(false)
@@ -631,7 +714,7 @@ document.addEventListener('click', (e) => {
       break
     case 'clearGuide':
       modal(
-        'Clear saved study hints?',
+        'Clear Saved Study Hints?',
         '<p>This only clears the hints for this lesson. Your notes will stay here.</p><div class="actions">' +
           button('close', 'Keep hints', 'ghost') +
           button('confirmClear', 'Clear hints', 'primary') +
@@ -649,7 +732,7 @@ document.addEventListener('click', (e) => {
       break
     case 'discard':
       modal(
-        'Discard this practice set?',
+        'Discard This Practice Set?',
         '<p>Your answers in this unfinished set will be lost.</p><div class="actions">' +
           button('close', 'Keep set', 'ghost') +
           button('confirmDiscard', 'Discard', 'primary') +
@@ -684,7 +767,7 @@ document.addEventListener('click', (e) => {
   }
 })
 window.addEventListener('hashchange', () => {
-  lessonTab = 'notes'
+  shortMode = false
   render()
 })
 window.addEventListener('storage', (e) => {

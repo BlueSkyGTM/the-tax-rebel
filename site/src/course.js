@@ -1,94 +1,144 @@
+import { guide } from './guide.js'
 export const parts = [
   {
     name: 'Individuals',
     units: [
-      'Preliminary work and taxpayer data',
-      'Income and assets',
-      'Deductions and credits',
-      'Tax computation and payments',
-      'Advising individual taxpayers',
-      'Specialized individual returns',
+      'Preliminary Work and Taxpayer Data',
+      'Income and Assets',
+      'Deductions and Credits',
+      'Tax Computation and Payments',
+      'Advising Individual Taxpayers',
+      'Specialized Individual Returns',
     ],
   },
   {
     name: 'Businesses',
     units: [
-      'Choosing a business entity',
-      'Sole proprietors and single-member LLCs',
-      'Partnership formation, basis and operations',
-      'Partnership distributions and transfers',
-      'C corporation formation and capital',
-      'C corporation income and distributions',
-      'S corporation eligibility and election',
-      'S corporation basis and flow-through',
-      'LLC classification',
-      'Business income and accounting methods',
-      'Business deductions',
-      'Depreciation and expensing',
-      'Amortization, depletion and research costs',
-      'Interest, business income deductions and credits',
-      'Asset dispositions',
-      'Employment taxes and worker status',
-      'Information reporting and records',
-      'Reading financial statements',
-      'Trust and estate income',
-      'Gifts and estates',
-      'Exempt organizations',
-      'Business retirement plans',
-      'Agricultural and specialized returns',
+      'Choosing a Business Entity',
+      'Sole Proprietors and Single-Member LLCs',
+      'Partnership Formation, Basis and Operations',
+      'Partnership Distributions, Transfers and Termination',
+      'C Corporation Formation and Capital',
+      'C Corporation Income, Distributions and Special Taxes',
+      'S Corporation Eligibility and Election',
+      'S Corporation Basis, Distributions and Flow-Through',
+      'LLC Classification',
+      'Business Income and Accounting Methods',
+      'Business Deductions',
+      'Depreciation, Section 179 and Bonus Depreciation',
+      'Amortization, Depletion, Research and Production Property',
+      'Business Interest, QBI and Credits',
+      'Asset Dispositions',
+      'Employment Taxes and Worker Status',
+      'Information Reporting and Records',
+      'Analyzing Financial Records and Advising Businesses',
+      'Trust and Estate Income',
+      'Gifts and Estates',
+      'Exempt Organizations',
+      'Business Retirement Plans',
+      'Agricultural and Specialized Returns',
     ],
   },
   {
     name: 'Representation',
     units: [
-      'Who can practice before the IRS',
-      'Circular 230 duties',
-      'Sanctions and penalties',
-      'Powers of attorney',
-      'Building the taxpayer’s case',
-      'Legal authority and research',
-      'Collection proceedings',
-      'Audits and examinations',
+      'Who Can Practice Before the IRS',
+      'Circular 230 Duties',
+      'Sanctions, Penalties and Disreputable Conduct',
+      'Powers of Attorney and Authorizations',
+      'Building the Taxpayer’s Case',
+      'Legal Authority and Research',
+      'Collection Proceedings',
+      'Audits and Examinations',
       'Appeals',
-      'Accuracy, records and e-filing',
+      'Accuracy, Records and E-Filing',
     ],
   },
 ]
 const sources = {
-  filing: ['Publication 501 · Filing information', 'publications/p501'],
-  extension: ['Extensions of time to file', 'filing/get-an-extension-to-file-your-tax-return'],
-  pin: ['Identity protection PIN', 'individuals/get-an-identity-protection-pin'],
+  tin: ['Taxpayer Identification Numbers', 'tin/taxpayer-identification-numbers-tin'],
+  itin: [
+    'Individual Taxpayer Identification Number',
+    'individuals/individual-taxpayer-identification-number',
+  ],
+  eitc: [
+    'Earned Income Credit Eligibility',
+    'credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc',
+  ],
+  ctc: ['Schedule 8812 · Child and Dependent Credits', 'instructions/i1040s8'],
+  senior: ['Form 1040 · Schedule 1-A and Payments', 'instructions/i1040gi'],
+  scheduleA: ['Schedule A · Itemized Deductions', 'instructions/i1040sca'],
+  nol: ['Form 172 · Net Operating Losses', 'instructions/i172'],
+  charity: ['Publication 526 · Charitable Contributions', 'publications/p526'],
+  passive: ['Publication 925 · Passive Activities', 'publications/p925'],
+  interest: ['Publication 550 · Investment Interest', 'publications/p550'],
+  foreign: ['Publication 514 · Foreign Tax Credit', 'publications/p514'],
+  bizcredit: ['Form 3800 · General Business Credit', 'instructions/i3800'],
+  amt: ['Form 8801 · Prior-Year Minimum Tax', 'instructions/i8801'],
+  qbi: ['Form 8995 · Qualified Business Income', 'instructions/i8995'],
+  ein: ['When to Get a New EIN', 'businesses/small-businesses-self-employed/when-to-get-a-new-ein'],
+  years: ['Publication 538 · Tax Years', 'publications/p538'],
+  corporation: ['Form 1120 · Corporate Tax', 'instructions/i1120'],
+  llcGuide: ['Publication 3402 · LLC Classification', 'publications/p3402'],
+  election: ['Form 2553 · S Election', 'instructions/i2553'],
+  afsp: ['Revenue Procedure 2014-42 · §6', 'pub/irs-drop/rp-14-42.pdf#page=10'],
+  credentials: [
+    'Preparer Credentials and Qualifications',
+    'tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications',
+  ],
+  poaInstructions: ['Form 2848 Instructions', 'instructions/i2848'],
+  fid: ['Form 56 · Fiduciary Relationships', 'instructions/i56'],
+  opr: [
+    'Office of Professional Responsibility and Circular 230',
+    'tax-professionals/office-of-professional-responsibility-and-circular-230',
+  ],
+  agi: [
+    'Validating an Electronic Return',
+    'individuals/validating-your-electronically-filed-tax-return',
+  ],
+  c230: ['31 CFR §10.3 · Who May Practice', 'https://www.law.cornell.edu/cfr/text/31/10.3'],
+  limited: ['31 CFR §10.7 · Limited Practice', 'https://www.law.cornell.edu/cfr/text/31/10.7'],
+
+  filing: ['Publication 501 · Filing Information', 'publications/p501'],
+  extension: ['Extensions of Time to File', 'filing/get-an-extension-to-file-your-tax-return'],
+  pin: ['Identity Protection PIN', 'individuals/get-an-identity-protection-pin'],
   residence: [
-    'Substantial presence test',
+    'Substantial Presence Test',
     'individuals/international-taxpayers/substantial-presence-test',
   ],
-  aliens: ['Publication 519 · U.S. tax residency', 'publications/p519'],
-  loss: ['Topic 409 · Capital gains and losses', 'taxtopics/tc409'],
+  aliens: ['Publication 519 · U.S. Tax Residency', 'publications/p519'],
+  loss: ['Topic 409 · Capital Gains and Losses', 'taxtopics/tc409'],
   llc: [
-    'Limited liability companies',
+    'Limited Liability Companies',
     'businesses/small-businesses-self-employed/limited-liability-company-llc',
   ],
-  entity: ['Business structures', 'businesses/small-businesses-self-employed/business-structures'],
-  poa: ['Form 2848 · Power of attorney', 'forms-pubs/about-form-2848'],
-  info: ['Form 8821 · Tax information authorization', 'forms-pubs/about-form-8821'],
-  rights: ['Publication 947 · Practice before the IRS', 'publications/p947'],
+  entity: ['Business Structures', 'businesses/small-businesses-self-employed/business-structures'],
+  poa: ['Form 2848 · Power of Attorney', 'forms-pubs/about-form-2848'],
+  info: ['Form 8821 · Tax Information Authorization', 'forms-pubs/about-form-8821'],
+  rights: ['Publication 947 · Practice Before the IRS', 'publications/p947'],
 }
-export const source = (key) => [sources[key][0], 'https://www.irs.gov/' + sources[key][1]]
+export const source = (key) => [sources[key][0], new URL(sources[key][1], 'https://www.irs.gov/').href]
 export const lessons = []
 function lesson(id, title, refs, lead, steps, example, trap, questions) {
   const [part, unit, number] = id.split('.').map(Number)
+  const { section, recall, focus, detail, graphic, case: scenario, refs: additional = [] } = guide[id]
   lessons.push({
+    section,
+    recall,
+    focus,
+    detail,
+    graphic,
     id,
     title,
     part,
     unit,
     number,
-    refs,
+    refs: [...refs, ...additional],
     lead,
     steps,
     example,
     trap,
-    questions: questions.map(([prompt, answers, correct, why], i) => ({
+    questions: [...questions, scenario].map(([prompt, answers, correct, why], i) => ({
       id: id + '-' + i,
       lesson: id,
       prompt,
@@ -100,20 +150,20 @@ function lesson(id, title, refs, lead, steps, example, trap, questions) {
 }
 lesson(
   '1.1.1',
-  'Filing requirements, due dates and extensions',
+  'Filing Requirements, Due Dates and Extensions',
   ['filing', 'extension'],
   'Would you tell someone with a small paycheck to skip filing? First check whether the law requires a return. Then ask whether filing could put money back in their pocket.',
   [
     [
-      'Find the right threshold',
+      'Find the Right Threshold',
       'For 2025, start with filing status, age and whether someone else can claim the taxpayer. For a single person under 65 who cannot be claimed as a dependent, the usual gross income threshold is $15,750. At exactly that amount, filing is required. Dependents have separate rules.',
     ],
     [
-      'Look for a second reason to file',
+      'Look for a Second Reason to File',
       'A special filing rule can apply below the usual threshold. For instance, net earnings from self-employment of at least $400 generally trigger filing. Someone with only modest wages might also choose to file to recover federal income tax withheld.',
     ],
     [
-      'Keep two dates in mind',
+      'Keep Two Dates in Mind',
       'Most calendar-year filers must file their 2025 return by April 15, 2026. A timely Form 4868 generally gives them until October 15 to file. Estimate the tax and pay by the original deadline to avoid interest on unpaid tax.',
     ],
   ],
@@ -136,20 +186,20 @@ lesson(
 )
 lesson(
   '1.1.2',
-  'Choosing a filing status',
+  'Choosing a Filing Status',
   ['filing'],
   'Start with a date. For most taxpayers, the answer to “Were you married on December 31?” determines which filing statuses to examine first.',
   [
     [
-      'Establish marital status',
+      'Establish Marital Status',
       'A final divorce by year-end generally means the taxpayer is unmarried for the year. A December wedding generally means married for the year. A spouse’s death during the year can leave the joint filing option open if the survivor has not remarried and the other conditions are met.',
     ],
     [
-      'Test head of household',
+      'Test Head of Household',
       'Look for someone unmarried or considered unmarried who paid more than half the cost of keeping up a home. A qualifying person generally must live there for more than half the year. There is a special rule for a qualifying parent.',
     ],
     [
-      'Separate the two support questions',
+      'Separate the Two Support Questions',
       'Keeping up a home includes rent, utilities and food eaten at home. Clothing, tuition and vacations do not count toward that household cost test. A child’s own support is a separate dependency issue.',
     ],
   ],
@@ -177,20 +227,20 @@ lesson(
 )
 lesson(
   '1.1.3',
-  'Qualifying children and relatives',
+  'Qualifying Children and Relatives',
   ['filing'],
   'Before adding up support, decide whose contributions matter. The child test and the relative test ask two different questions.',
   [
     [
-      'Test the child first',
+      'Test the Child First',
       'Check relationship, age, residency, support and joint return rules. Generally the child must live with the taxpayer for more than half the year and must not provide more than half of their own support. Temporary absences for school may count as time at home.',
     ],
     [
-      'Try the relative rules next',
+      'Try the Relative Rules Next',
       'A qualifying relative cannot be anyone’s qualifying child. Check relationship or household membership, the gross income limit and support. For 2025, gross income generally must be less than $5,200. The taxpayer generally must provide more than half the person’s support.',
     ],
     [
-      'Check the common restrictions',
+      'Check the Common Restrictions',
       'Consider the rules for citizenship or residence, joint returns and whether the taxpayer can be claimed by someone else. Passing one support test alone never settles the entire claim.',
     ],
   ],
@@ -213,20 +263,20 @@ lesson(
 )
 lesson(
   '1.1.4',
-  'Taxpayer identification and IP PINs',
+  'Taxpayer Identification and Identity Protection',
   ['pin'],
   'An identity protection PIN is an extra check on the identity of the person filing. Keep the person’s taxpayer identification number and the annual PIN in separate boxes.',
   [
     [
-      'Identify the person',
+      'Identify the Person',
       'A taxpayer uses a Social Security number or, when applicable, an individual taxpayer identification number. An IP PIN works alongside that identifier to help prevent someone else filing in the taxpayer’s name.',
     ],
     [
-      'Match the PIN to the filing year',
+      'Match the PIN to the Filing Year',
       'The IRS issues a new six-digit IP PIN each calendar year. Use the current PIN for federal returns filed during that year, including a return for a prior tax year.',
     ],
     [
-      'Check every person listed',
+      'Check Every Person Listed',
       'A spouse or dependent can have a PIN too. Follow the return instructions for the individual who received it. A missing or incorrect PIN can cause an electronic rejection.',
     ],
   ],
@@ -249,20 +299,20 @@ lesson(
 )
 lesson(
   '1.1.5',
-  'Tax residency and substantial presence',
+  'Citizenship, Tax Residency and Substantial Presence',
   ['residence', 'aliens'],
   'For a noncitizen, physical presence can affect federal tax residency. When the problem asks for the substantial presence test, keep a separate line for each year.',
   [
     [
-      'Check the current year',
+      'Check the Current Year',
       'Start by checking which days count. The individual needs at least 31 countable days in the current year. Some people and some types of days are excluded.',
     ],
     [
-      'Weight the three years',
+      'Weight the Three Years',
       'Count every eligible day this year, one-third of eligible days last year and one-sixth from two years ago. The weighted sum must reach at least 183 days.',
     ],
     [
-      'Check for exceptions',
+      'Check for Exceptions',
       'Consider any excluded days, a possible closer connection exception and treaty rules before drawing a final conclusion. The green card test is a separate route to residency.',
     ],
   ],
@@ -285,20 +335,20 @@ lesson(
 )
 lesson(
   '1.1.6',
-  'Prior returns and capital loss carryovers',
+  'Prior-Year Returns and Carryovers',
   ['loss'],
   'An old return can change this year’s result. Find unused losses before deciding what part of a new gain is taxable.',
   [
     [
-      'Find the starting balance',
+      'Find the Starting Balance',
       'Check the prior Schedule D and its Capital Loss Carryover Worksheet. Keep short-term and long-term balances separate. A loss already used cannot be deducted again.',
     ],
     [
-      'Offset gains first',
+      'Offset Gains First',
       'Combine the carryover with current capital gains and losses using Schedule D. Only after netting do you know whether a net capital loss remains.',
     ],
     [
-      'Apply the annual limit',
+      'Apply the Annual Limit',
       'An individual can generally deduct up to $3,000 of net capital loss against other income per year, or $1,500 if married filing separately. Use the worksheet for the unused balance.',
     ],
   ],
@@ -321,20 +371,20 @@ lesson(
 )
 lesson(
   '1.1.7',
-  'Standard or itemized deductions',
+  'Standard or Itemized Deductions',
   ['filing'],
   'Start by checking whether a choice is available. If both methods are available, compare the deductions after applying the relevant limits.',
   [
     [
-      'Check eligibility',
+      'Check Eligibility',
       'A married person filing separately whose spouse itemizes generally cannot claim a standard deduction. Special rules also apply to dependents and certain nonresidents.',
     ],
     [
-      'Find the base amount',
+      'Find the Base Amount',
       'In 2025 the basic standard deduction is $15,750 for single filers, $23,625 for heads of household and $31,500 for a married couple filing jointly. Check age, blindness and dependency before using the base amount.',
     ],
     [
-      'Compare allowable amounts',
+      'Compare Allowable Amounts',
       'Add the itemized deductions allowed on Schedule A after limits. A larger deduction generally reduces taxable income further. Calculate carefully if another rule depends on the choice.',
     ],
   ],
@@ -362,20 +412,20 @@ lesson(
 )
 lesson(
   '2.1.1',
-  'Choosing a business entity',
+  'Choosing a Business Entity',
   ['entity', 'llc'],
   'When an exam question names an LLC, pause before choosing a tax form. State law identifies the legal entity. Federal tax classification depends on ownership and elections.',
   [
     [
-      'Count the owners',
+      'Count the Owners',
       'A domestic limited liability company with a single owner generally defaults to a disregarded entity for federal income tax. An individual owner typically reports an active sole business on Schedule C.',
     ],
     [
-      'Check for an election',
+      'Check for an Election',
       'A domestic LLC with two or more members generally defaults to partnership treatment. An eligible LLC can elect corporate treatment. Look for an election before applying the default.',
     ],
     [
-      'Read the kind of tax',
+      'Read the Kind of Tax',
       'Disregarded status for income tax does not erase every obligation. A single-member LLC can be a separate entity for employment taxes and certain excise taxes.',
     ],
   ],
@@ -390,7 +440,7 @@ lesson(
     ],
     [
       'A domestic LLC owned by one individual makes no election. What is its usual federal income tax status?',
-      ['Disregarded entity', 'Partnership', 'S corporation', 'Exempt organization'],
+      ['Disregarded Entity', 'Partnership', 'S corporation', 'Exempt organization'],
       0,
       'A single owner generally reports the LLC’s income directly when the default applies.',
     ],
@@ -398,20 +448,20 @@ lesson(
 )
 lesson(
   '3.1.1',
-  'Who can represent a taxpayer?',
+  'Who Can Represent a Taxpayer?',
   ['rights', 'poa', 'info'],
   'Separate what the professional is qualified to do from what this taxpayer authorized. A person may have the right credentials and still need permission to act.',
   [
     [
-      'Check eligibility',
+      'Check Eligibility',
       'Enrolled agents, attorneys and CPAs in good standing generally have broad rights to represent taxpayers before the IRS. Other preparers may have limited rights. Preparing a return alone does not give unlimited authority.',
     ],
     [
-      'Read the requested action',
+      'Read the Requested Action',
       'A taxpayer who wants an eligible practitioner to act on their behalf generally uses Form 2848. Check the covered matters and periods before acting.',
     ],
     [
-      'Distinguish access from advocacy',
+      'Distinguish Access from Advocacy',
       'Form 8821 allows a designee to inspect or receive the specified tax information. It does not give the designee power to advocate for the taxpayer before the IRS.',
     ],
   ],
@@ -437,7 +487,7 @@ export const findLesson = (id) => lessons.find((l) => l.id === id)
 export const question = (id) => questions.find((q) => q.id === id)
 export const glossary = [
   [
-    'Capital loss carryover',
+    'Capital Loss Carryover',
     'An unused capital loss that moves to a later tax year under the capital loss rules.',
     6,
   ],
@@ -447,17 +497,17 @@ export const glossary = [
     3,
   ],
   [
-    'Disregarded entity',
+    'Disregarded Entity',
     'An entity generally treated as part of its owner for federal income tax purposes.',
     8,
   ],
   [
-    'Enrolled agent (EA)',
+    'Enrolled Agent (EA)',
     'A tax professional federally authorized to represent taxpayers before the IRS.',
     9,
   ],
   [
-    'Filing status',
+    'Filing Status',
     'The category used to determine many thresholds, deductions and rates on an individual return.',
     2,
   ],
@@ -477,12 +527,12 @@ export const glossary = [
     9,
   ],
   [
-    'Gross income',
+    'Gross Income',
     'Income in money, property, goods or services that is not exempt from tax. Specific rules apply for filing thresholds.',
     1,
   ],
   [
-    'Head of household',
+    'Head of Household',
     'A filing status that generally requires an unmarried or considered unmarried filer, a qualifying person and payment of more than half the cost of keeping up a home.',
     2,
   ],
@@ -492,35 +542,82 @@ export const glossary = [
     4,
   ],
   [
-    'Itemized deductions',
+    'Itemized Deductions',
     'Allowable expenses listed on Schedule A, generally claimed in place of the standard deduction.',
     7,
   ],
   [
-    'Limited liability company (LLC)',
+    'Limited Liability Company (LLC)',
     'An entity created under state law whose federal tax classification can depend on elections and the number of owners.',
     8,
   ],
   [
-    'Qualifying child',
+    'Qualifying Child',
     'A potential dependent who meets relationship, age, residency, support and joint return tests.',
     3,
   ],
   [
-    'Qualifying relative',
+    'Qualifying Relative',
     'A potential dependent who meets the qualifying relative rules, including income and support requirements.',
     3,
   ],
   ['Schedule D', 'The schedule used to summarize capital gains and losses on an individual return.', 6],
   [
-    'Standard deduction',
+    'Standard Deduction',
     'An amount that reduces income before tax is figured, based on filing status and other factors.',
     7,
   ],
   [
-    'Substantial presence test',
+    'Substantial Presence Test',
     'A test for federal tax residency using current-year presence and a weighted three-year day count.',
     5,
   ],
+  [
+    'Adjusted Gross Income (AGI)',
+    'Gross income after adjustments to income and before the standard or itemized deduction.',
+    6,
+  ],
+  [
+    'Annual Filing Season Program (AFSP)',
+    'A voluntary IRS program. Eligible participants have limited representation rights for specific returns.',
+    9,
+  ],
+  [
+    'Adoption Taxpayer Identification Number (ATIN)',
+    'A temporary number for a qualifying pending U.S. adoption when an SSN cannot yet be obtained.',
+    4,
+  ],
+  ['Circular 230', 'Treasury regulations governing practice before the IRS.', 9],
+  ['Employer Identification Number (EIN)', 'A federal identifier for a business or other entity.', 8],
+  ['Form 56', 'Notice to the IRS that a fiduciary relationship begins or ends.', 9],
+  ['Form 2553', 'The election used by eligible entities to choose S corporation status.', 8],
+  ['Form 8832', 'The election used by an eligible entity to select a federal tax classification.', 8],
+  [
+    'Individual Taxpayer Identification Number (ITIN)',
+    'A federal tax number for an individual who needs one but is ineligible for an SSN.',
+    4,
+  ],
+  [
+    'Preparer Tax Identification Number (PTIN)',
+    'The identification number generally required of a paid tax return preparer.',
+    4,
+  ],
+  [
+    'Qualified Business Income (QBI)',
+    'The net amount of eligible income, gains, deductions and losses from a qualified trade or business.',
+    8,
+  ],
+  [
+    'Qualifying Surviving Spouse',
+    'A filing status available for up to two years after a spouse dies if family and home requirements are met.',
+    2,
+  ],
+  [
+    'Schedule 1-A',
+    'The 2025 schedule for certain additional deductions, including the enhanced senior deduction.',
+    7,
+  ],
   ['Withholding', 'Tax taken from a payment and sent to the government on the recipient’s behalf.', 1],
-].map(([term, definition, n]) => ({ term, definition, lesson: lessons[n - 1].id }))
+]
+  .map(([term, definition, n]) => ({ term, definition, lesson: lessons[n - 1].id }))
+  .sort((a, b) => a.term.localeCompare(b.term, 'en', { numeric: true }))
