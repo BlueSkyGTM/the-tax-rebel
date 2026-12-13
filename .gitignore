@@ -1,0 +1,24 @@
+# Local research and its standalone Node tooling. The web app lives in site/.
+/private/
+/tools/
+/package.json
+/package-lock.json
+node_modules/
+.DS_Store
+.env*
+.vercel/
+.next/
+dist/
+coverage/
+*.log
+
+# Keep source material out of Git even if copied into the site by mistake.
+**/book-captures/
+**/raw_text.json
+**/extracted.txt
+**/page_*.json
+**/page_*.webp
+**/page_*.png
+**/vision-ocr
+**/pairs.json
+**/P[123]-[0-9][0-9][0-9]-*.png

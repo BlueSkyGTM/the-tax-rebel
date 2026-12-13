@@ -1,0 +1,15 @@
+# Exclude local research from CLI uploads made at the workspace root.
+private/
+tools/
+package.json
+package-lock.json
+node_modules/
+**/.env*
+**/book-captures/
+**/raw_text.json
+**/extracted.txt
+**/page_*.json
+**/page_*.webp
+**/page_*.png
+**/pairs.json
+**/P[123]-[0-9][0-9][0-9]-*.png
