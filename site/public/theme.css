@@ -285,7 +285,7 @@ nav svg {
   font-weight: 520;
   white-space: nowrap;
 }
-.intro em {
+.intro h1 span {
   font-weight: 510;
   color: var(--green);
   letter-spacing: -0.063em;

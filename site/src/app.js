@@ -187,7 +187,7 @@ function home() {
   const test = get('test')
   main.innerHTML = `<section class="hero"><div class="wrap heroInner"><div class="intro">
   ${label('<span class="rule"></span>EA EXAM PREP &nbsp; · &nbsp; 2026–27')}
-  <h1>The Tax <em>Rebel</em></h1><p>An Enrolled Agent Blueprint</p>
+  <h1>The Tax <span>Rebel</span></h1><p>An Enrolled Agent Blueprint</p>
   <div class="actions">${link(test ? 'test' : 'study/' + next.id, (test ? 'Resume practice' : last || count ? 'Continue studying' : 'Start studying') + i('ArrowRight'), 'primary')}
   ${link('roadmap', i('Map') + 'View roadmap', 'ghost')}</div></div>
   ${dailyPanel()}</div></section>
