@@ -2,11 +2,25 @@
 
 A free, self-paced course in development for the Enrolled Agent Special Enrollment Examination (SEE).
 
-**Project status** · The course is in planning. Lessons and practice exams will be published here as they are ready.
+**Local pilot** · The roadmap covers all three parts. Nine short lessons are available, including the seven topics in Part 1’s opening unit. The remaining chapters are marked as planned. Practice sets draw from 18 original questions.
+
+## Run locally
+
+Use Node.js 22 or newer, npm and Python 3. From the repository root, run the following commands.
+
+```sh
+npm ci --prefix site
+npm test --prefix site
+npm start --prefix site
+```
+
+Open [the local course](http://127.0.0.1:4317/). Keep using the same address and browser profile to retain your progress. The server only exposes the built files under `site/dist`.
+
+Progress, notes, saved lessons, guided study hints, quiz sessions, attempt history and missed questions are stored in this browser. Clearing site data removes them. Sign-in, cross-device sync and live AI tutoring are planned. No API keys are required for this version.
 
 ## How you'll study
 
-Each lesson starts with a decision you might face on the exam. Work through an example, try a question, then see why each answer choice succeeds or fails. Save the questions you missed for another round or ask the study tutor to walk through the reasoning.
+Work through an example and try the two-question quiz at the end of a lesson. After submission, review the explanations and follow links to the supporting IRS guidance. A missed question enters the review queue. Correct answers on scheduled reviews advance through intervals of 1, 3, 7 and 14 days. Another miss restarts the sequence.
 
 | Part | Focus | Example question |
 | --- | --- | --- |
@@ -14,7 +28,7 @@ Each lesson starts with a decision you might face on the exam. Work through an e
 | 2 · Businesses | Business entities, expenses, basis and distributions | How does a distribution affect a partner’s basis? |
 | 3 · Representation, Practices and Procedures | Practice before the IRS, authorizations, examinations and appeals | What can a representative do under a given authorization? |
 
-Timed practice exams will bring the topics together. Review sessions will focus on the questions you missed and the rules behind them.
+Choose an untimed set or use exam pace. The timer continues when you leave the page. Results are raw practice scores. Full simulated exams are planned.
 
 ## Sources and scope
 
