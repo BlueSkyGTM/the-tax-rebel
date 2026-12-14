@@ -1821,3 +1821,86 @@ dialog.formDialog {
     margin-right: 44px;
   }
 }
+/* Full lesson template (lessons/full) */
+.examNote {
+  --accent: var(--purple);
+  background: #c9a9fd0b;
+}
+.terms {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  margin: 0 0 30px;
+}
+.terms div {
+  border: 1px solid var(--rule);
+  border-radius: 11px;
+  padding: 14px 16px;
+  background: var(--panel);
+}
+.terms dt {
+  font-weight: 620;
+  color: var(--green);
+  margin-bottom: 4px;
+}
+.terms dd {
+  margin: 0;
+  color: #d1d0d8;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.visual.rules {
+  border-color: #edc88642;
+  background: linear-gradient(120deg, #241f16, #1b1924);
+}
+.visual.rules figcaption {
+  color: var(--gold);
+}
+.visual .textLink {
+  color: var(--green);
+}
+.visual.example {
+  border-color: #c9a9fd42;
+  background: linear-gradient(120deg, #1e1a29, #19191f);
+}
+.visual.example .label {
+  padding: 20px 22px 0;
+  margin: 0;
+}
+.visual.example figcaption {
+  color: var(--purple);
+  padding-top: 8px;
+}
+.visual.example > p {
+  color: #dfdee7;
+}
+.visual .answer {
+  border-top: 1px solid var(--rule);
+  background: #82e0b10a;
+}
+.visual .answer strong {
+  color: var(--green);
+}
+.traps {
+  margin: 8px 0 0;
+  padding-left: 20px;
+}
+.traps li {
+  margin-bottom: 8px;
+  color: #dfdee7;
+}
+.traps li:last-child {
+  margin-bottom: 0;
+}
+.cite {
+  font-size: 14px;
+  color: var(--muted);
+}
+@media (max-width: 660px) {
+  .visual.example .label {
+    padding: 14px 12px 0;
+  }
+  .terms {
+    grid-template-columns: 1fr;
+  }
+}
