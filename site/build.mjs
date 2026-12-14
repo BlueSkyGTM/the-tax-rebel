@@ -1,6 +1,14 @@
 import { build } from 'esbuild'
 import { copyFile, mkdir } from 'node:fs/promises'
+import editions from './src/form-editions.json' with { type: 'json' }
 await mkdir('dist', { recursive: true })
+await mkdir('dist/forms', { recursive: true })
+for (const { id, pages } of editions) {
+  for (let page = 1; page <= pages; page++) {
+    const file = 'forms/' + id + '-' + page + '.webp'
+    await copyFile('public/' + file, 'dist/' + file)
+  }
+}
 await build({
   entryPoints: ['src/app.js'],
   bundle: true,

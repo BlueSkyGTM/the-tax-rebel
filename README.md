@@ -2,7 +2,7 @@
 
 A free, self-paced course in development for the Enrolled Agent Special Enrollment Examination (SEE).
 
-**Local pilot** · The roadmap covers all three parts. Nine lessons offer full readings, quick reviews and original study visuals, including the seven topics in Part 1’s opening unit. The remaining chapters are marked as planned. Practice sets draw from 27 original questions.
+**Local pilot** · The roadmap covers all three parts. Nine lessons offer full readings, quick reviews and original study visuals, including the seven topics in Part 1’s opening unit. The remaining chapters are marked as planned. Practice sets draw from 27 original questions and 14 additional scenarios across five of those questions.
 
 ## Run Locally
 
@@ -28,7 +28,13 @@ Work through an example and try the three-question quiz at the end of a lesson. 
 | 2 · Businesses | Business entities, expenses, basis and distributions | How does a distribution affect a partner’s basis? |
 | 3 · Representation, Practices and Procedures | Practice before the IRS, authorizations, examinations and appeals | What can a representative do under a given authorization? |
 
-Choose an untimed set or use exam pace. The timer continues when you leave the page. Results are raw practice scores. Full simulated exams are planned.
+Use Quick Quiz for five questions or Timed Practice for ten questions at exam pace. Custom sets let you choose a part and length. New sets favor unseen material and rotate scenarios. Answer choices stay in the same order when you resume. Scheduled reviews bring back the exact question you missed. The timer continues when you leave the page. Results are raw practice scores. Full simulated exams are planned.
+
+## Guided IRS Forms
+
+Select a form after the worked example to enlarge the highlighted field, zoom, compare related forms or open the original IRS PDF. These are read-only previews of public blank forms. Study hints use the lesson, form, PDF page and highlighted area. No tax information is collected. A form hint is saved to the local Notebook when opened.
+
+The edition manifest in `site/src/form-editions.json` pins the source URL, page count and original PDF checksum. For each cycle, confirm the exam cutoff, verify the edition and review all field references in `site/src/forms.js`. Pages are rendered with Poppler at 216 dpi and stored as lossless WebP files under `site/public/forms`. The build copies only the listed pages. The guided text covers selected fields, not every line of the form.
 
 ## Sources and Scope
 

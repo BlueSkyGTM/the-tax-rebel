@@ -1,3 +1,10 @@
+import { alternatives } from './practice.js'
+import study from './study-map.json' with { type: 'json' }
+import individuals from './lessons/part1.js'
+import businesses from './lessons/part2.js'
+import businessFinal from './lessons/business-final.js'
+import representation from './lessons/part3.js'
+import workshops from './lessons/workshops.js'
 import { guide } from './guide.js'
 export const parts = [
   {
@@ -482,9 +489,55 @@ lesson(
     ],
   ],
 )
+// Keep legacy IDs intact. In particular, old notebook and glossary records use
+// pilot lesson order, which differs from the complete reading order.
+const pilot = [...lessons]
+const terms = []
+for (const [key, entry] of Object.entries(study.catalog)) sources['map/' + key] = entry
+export const moduleFor = l => study.modules[l.part + '.' + l.unit]
+for (const item of [...individuals, ...businesses, ...businessFinal, ...representation, ...workshops]) {
+  const [id, title, lead, recall, sections, [heading, caption, ...flow], example, trap, focus, checks, vocabulary, citations = []] = item
+  const [part, unit, number] = id.split('.').map(Number)
+  const section = (part === 1 ? 'Unit ' : 'Chapter ') + unit
+  const refs = citations.map((entry, index) => {
+    const key = id + '/' + index
+    sources[key] = entry
+    return key
+  })
+  const questions = checks.map(([prompt, answers, correct, why, hint], index) => ({
+    id: id + '-' + index, lesson: id, prompt, answers, correct, why, hint,
+  }))
+  lessons.push({ id, part, unit, number, title, lead, recall, section, refs,
+    steps: sections.slice(0, 2), detail: sections.slice(2), example, trap, focus, questions,
+    graphic: {title: heading, caption, flow} })
+  for (const [term, definition] of vocabulary) terms.push({term, definition, lesson: id})
+}
+lessons.sort((a,b) => a.part-b.part || a.unit-b.unit || a.number-b.number)
+for (const lesson of lessons) {
+  const unit = moduleFor(lesson)
+  const seen = new Set()
+  lesson.refs = [...lesson.refs, ...[unit.primary, ...unit.supporting].map(k => 'map/' + k)].filter(key => {
+    const url = source(key)[1].split('#')[0]
+    if (seen.has(url)) return false
+    seen.add(url)
+    return true
+  })
+}
+export function relatedLessons(lesson) {
+  const peers = lessons.filter(l => l.part === lesson.part && l.unit === lesson.unit)
+  const i = peers.indexOf(lesson)
+  const refs = new Set(lesson.refs.map(k => source(k)[1]))
+  const related = moduleFor(lesson).relatedModules.map(id => {
+    const candidates = lessons.filter(l => l.part + '.' + l.unit === id)
+    const rank = l => l.refs.filter(k => refs.has(source(k)[1])).length
+    return candidates.sort((a,b) => rank(b)-rank(a))[0]
+  })
+  return [peers[i+1] || peers[i-1], ...related].filter(Boolean)
+}
 export const questions = lessons.flatMap((l) => l.questions)
 export const findLesson = (id) => lessons.find((l) => l.id === id)
-export const question = (id) => questions.find((q) => q.id === id)
+const byId = new Map([...questions, ...alternatives].map(q => [q.id, q]))
+export const question = (id) => byId.get(id)
 export const glossary = [
   [
     'Capital Loss Carryover',
@@ -619,5 +672,7 @@ export const glossary = [
   ],
   ['Withholding', 'Tax taken from a payment and sent to the government on the recipient’s behalf.', 1],
 ]
-  .map(([term, definition, n]) => ({ term, definition, lesson: lessons[n - 1].id }))
+  .map(([term, definition, n]) => ({ term, definition, lesson: pilot[n - 1].id }))
+  .concat(terms)
+  .filter((v,i,all) => all.findIndex(x => x.term.toLowerCase() === v.term.toLowerCase()) === i)
   .sort((a, b) => a.term.localeCompare(b.term, 'en', { numeric: true }))

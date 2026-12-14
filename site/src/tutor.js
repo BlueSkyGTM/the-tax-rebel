@@ -1,9 +1,10 @@
 import { source, findLesson, question } from './course.js'
 import { visualText } from './visuals.js'
+import { activeForm, lessonForms } from './forms.js'
 
 // A future authenticated endpoint can rebuild this context from an ID.
 // Never forward a whole learner record, private transcriptions, or notes.
-export function tutorContext(id, review) {
+export function tutorContext(id, review, selection) {
   const l = findLesson(id)
   if (!l) throw new Error('Unknown lesson')
   const context = {
@@ -20,13 +21,33 @@ export function tutorContext(id, review) {
     trap: l.trap,
     focus: l.focus,
     sources: l.refs.map(source),
+    forms: lessonForms(id).map(({ id, name, title, revision, url, focus }) => ({
+      id,
+      name,
+      title,
+      revision,
+      url,
+      page: focus.page,
+      location: focus.location,
+    })),
   }
+  if (selection) context.activeForm = activeForm(id, selection.id, selection.page)
   if (review) {
     const q = question(review.id)
     if (!q || q.lesson !== id) throw new Error('Question outside this lesson')
     context.review = { prompt: q.prompt, selected: q.answers[review.answer] ?? 'Skipped' }
   }
   return context
+}
+export function formExchange(id, selection) {
+  const form = tutorContext(id, null, selection).activeForm
+  if (!form.focus) throw new Error('Outside the guided section')
+  return {
+    prompt: form.name + ' · ' + form.focus.location + ' — ' + form.focus.prompt,
+    reply: form.focus.hint,
+    form: { id: form.id, page: form.page },
+    at: Date.now(),
+  }
 }
 export const prompts = [
   'What should I look for?',
@@ -46,7 +67,7 @@ export function reviewExchange(l, id, answer) {
   const ctx = tutorContext(l.id, { id, answer })
   return {
     prompt: ctx.review.prompt + ' My answer: ' + ctx.review.selected + '.',
-    reply: hints[l.id][l.questions.findIndex((q) => q.id === id)],
+    reply: question(id).hint ?? hints[l.id][l.questions.findIndex((q) => q.id === id)],
     at: Date.now(),
     question: id,
   }

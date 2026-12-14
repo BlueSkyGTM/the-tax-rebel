@@ -1,4 +1,7 @@
+import { alternatives, answerOrder, answerLetter, shuffled, selectQuestions } from './practice.js'
 import { visual, visualText, calcResult } from './visuals.js'
+import { formPreview, openForms } from './form-view.js'
+import { lessonForms } from './forms.js'
 import { prompts, exchange, reviewExchange, withReview } from './tutor.js'
 import {
   createIcons,
@@ -26,6 +29,7 @@ import {
   PencilLine,
   MessagesSquare,
   Map,
+  Maximize2,
 } from 'lucide'
 import { parts, lessons, questions, source, findLesson, question, glossary } from './course.js'
 import { createStore, dailyKey, reviewAfter, remaining, grade } from './store.js'
@@ -54,6 +58,7 @@ const icons = {
   PencilLine,
   MessagesSquare,
   Map,
+  Maximize2,
 }
 const paint = () => createIcons({ icons })
 const i = (name) => '<i data-lucide="' + name + '"></i>'
@@ -97,7 +102,7 @@ const { get, set } = createStore(storage, 'the-tax-rebel', 'guest', warn)
 const finished = (l) => get('done:' + l.id, false)
 const marked = (l) => get('mark:' + l.id, false)
 const note = (l) => get('note:' + l.id, '')
-const items = () => questions.filter((q) => get('review:' + q.id))
+const items = () => [...questions, ...alternatives].filter((q) => get('review:' + q.id))
 const due = () => items().filter((q) => get('review:' + q.id).due <= Date.now())
 const attempts = () => get('attempts', [])
 function daily() {
@@ -276,6 +281,7 @@ function study(l, syncing) {
  <div class="readMode" aria-label="Reading mode">${button('mode:full', 'Full Lesson', '', 'aria-pressed="' + !shortMode + '"')}${button('mode:quick', 'Quick Review', '', 'aria-pressed="' + shortMode + '"')}</div>
  <div id="lessonBody">${lessonBody(l)}</div>
  <div class="callout">${label('Worked Example')}<p>${l.example}</p></div>
+ ${formPreview(l.id)}
  <div class="callout trap">${label('Exam Tip')}<p>${l.trap}</p></div>
  ${citations(l)}
  <section class="quick"><h2>Check Your Understanding</h2><p class="prompt">${l.focus}</p><p>Try ${l.questions.length} questions, then check your reasoning against the explanations.</p>${button('start:' + l.id, 'Start quiz ' + i('ArrowRight'), 'primary')}</section>
@@ -325,6 +331,7 @@ function results(q) {
           l.recall,
           l.detail.flat().join(' '),
           visualText(l.graphic),
+          ...lessonForms(l.id).map(f => [f.name, f.title, f.focus.location].join(' ')),
           l.example,
           l.trap,
           l.focus,
@@ -348,6 +355,7 @@ function missed() {
 }
 function attemptTitle(attempt) {
   if (attempt.review) return 'Missed Questions'
+  if (attempt.quick) return attempt.end ? 'Timed Practice' : 'Quick Quiz'
   if (attempt.name.toLowerCase() === 'practice set') return 'Practice Set'
   return findLesson(question(attempt.ids[0])?.lesson)?.title ?? escape(attempt.name)
 }
@@ -358,14 +366,16 @@ function practice() {
     title(
       'Exam Prep',
       'Practice',
-      'Choose a short set. Review the explanations and return to missed questions when they’re due.',
+      'Try five questions at your own pace or ten at exam pace. Both sets draw from the live lessons.',
     ) +
     (session
       ? `<section class="panel"><h2>Practice in Progress</h2><div class="actions">${link('test', 'Resume set ' + i('ArrowRight'), 'primary')}${button('discard', 'Discard set', 'ghost')}</div></section>`
-      : `<section class="panel"><h2>Build a Practice Set</h2><div class="practiceOptions">
+      : `<section class="panel"><h2>Mixed Practice</h2>
+ <div class="actions">${button('start:quick', 'Quick Quiz · 5 Questions ' + i('ArrowRight'), 'primary')}${button('start:timed', 'Timed Practice · 21 Minutes', 'ghost')}</div>
+ <details class="refs"><summary>Customize a Practice Set</summary><div class="practiceOptions">
  <label>Question Pool<select id="pool"><option value="all">All Parts</option>${parts.map((p, n) => '<option value="' + (n + 1) + '">' + p.name + '</option>').join('')}</select></label>
  <label>Questions<select id="qty"></select></label><label>Timing<select id="timing"><option value="0">Untimed</option><option value="1">Exam Pace · 2m 6s each</option></select></label></div>
- ${button('start:practice', 'Start practice ' + i('ArrowRight'), 'primary')}</section>`) +
+ ${button('start:practice', 'Start practice ' + i('ArrowRight'), 'primary')}</details></section>`) +
     missed() +
     (history.length
       ? '<h2 class="spaced">Attempt History</h2>' +
@@ -400,23 +410,23 @@ function start(kind) {
       '<p>Finish the current set or discard it before beginning another.</p>' +
         link('test', 'Resume practice', 'primary'),
     )
-  const isReview = kind === 'review',
-    isSet = kind === 'practice'
-  let qs = isSet ? pool() : isReview ? due() : findLesson(kind).questions
+  const isReview = kind === 'review'
+  const quick = kind === 'quick' || kind === 'timed'
+  const isSet = quick || kind === 'practice'
+  const timed = quick ? kind === 'timed' : isSet && $('#timing').value === '1'
+  const candidates = quick ? questions : isSet ? pool() : isReview ? due() : findLesson(kind).questions
+  const count = quick ? (timed ? 10 : 5) : isSet ? Number($('#qty').value) : candidates.length
+  // Scheduled reviews retain the exact missed scenario. New sets vary the facts.
+  const qs = isReview ? candidates : selectQuestions(candidates, count, attempts())
   if (!qs.length) return
-  if (isSet) {
-    for (let n = qs.length - 1; n > 0; n--) {
-      const k = Math.floor(Math.random() * (n + 1))
-      ;[qs[k], qs[n]] = [qs[n], qs[k]]
-    }
-    qs = qs.slice(0, Number($('#qty').value))
-  }
   const now = Date.now()
   set('test', {
     ids: qs.map((q) => q.id),
     key: crypto.randomUUID(),
     start: now,
-    end: isSet && $('#timing').value === '1' ? now + qs.length * 126000 : null,
+    quick,
+    order: Object.fromEntries(qs.map(q => [q.id, shuffled(q.answers.map((_,i) => i))])),
+    end: timed ? now + qs.length * 126000 : null,
     index: 0,
     answers: {},
     flags: {},
@@ -425,12 +435,13 @@ function start(kind) {
   })
   location.hash = 'test'
 }
-function options(q, chosen) {
-  return q.answers
-    .map((a, n) =>
+function options(q, session) {
+  const chosen = session.answers[q.id]
+  return answerOrder(session, q)
+    .map((n, position) =>
       button(
         'answer:' + n,
-        `<b>${'ABCD'[n]}</b>${a}`,
+        `<b>${'ABCD'[position]}</b>${q.answers[n]}`,
         'choice ' + (chosen === n ? 'picked' : ''),
         'aria-pressed="' + (chosen === n) + '"',
       ),
@@ -445,8 +456,8 @@ function testPage(s) {
  <div class="panel quiz">${
    review
      ? `<h2>Review Your Answers</h2><p>${Object.keys(s.answers).length} of ${s.ids.length} answered. Unanswered questions count as incorrect.</p>
- ${s.ids.map((id, j) => button('goto:' + j, `<span>${j + 1}. ${question(id).prompt}</span><b>${s.flags[id] ? i('Flag') : ''}${s.answers[id] != null ? 'ABCD'[s.answers[id]] : 'Skipped'}</b>`, 'miss')).join('')}`
-     : `<div class="between">${label('Question ' + (n + 1) + ' of ' + s.ids.length)}${button('flag', i('Flag') + (s.flags[q.id] ? 'Flagged' : 'Flag'), s.flags[q.id] ? 'flagged textLink' : 'textLink')}</div><p class="questionText">${q.prompt}</p><div class="options">${options(q, s.answers[q.id])}</div>`
+ ${s.ids.map((id, j) => button('goto:' + j, `<span>${j + 1}. ${question(id).prompt}</span><b>${s.flags[id] ? i('Flag') : ''}${answerLetter(s, question(id))}</b>`, 'miss')).join('')}`
+     : `<div class="between">${label('Question ' + (n + 1) + ' of ' + s.ids.length)}${button('flag', i('Flag') + (s.flags[q.id] ? 'Flagged' : 'Flag'), s.flags[q.id] ? 'flagged textLink' : 'textLink')}</div><p class="questionText">${q.prompt}</p><div class="options">${options(q, s)}</div>`
  }
  <div class="between bottom">${button('goto:' + (n - 1), i('ChevronLeft') + 'Previous', 'ghost', n ? '' : 'disabled')}
  ${review ? button('submit', 'Submit answers', 'primary') : button('goto:' + (n + 1), (n + 1 === s.ids.length ? 'Review answers' : 'Next') + i('ArrowRight'), 'primary')}</div></div>`
@@ -603,7 +614,7 @@ document.addEventListener('click', (e) => {
     main.focus()
     return
   }
-  if (e.target.closest('a') && dialog.open) dialog.close()
+  if (e.target.closest('a') && dialog.open && !e.target.closest('.formView')) dialog.close()
   if (
     e.target.closest('a')?.hash === location.hash &&
     location.hash &&
@@ -621,6 +632,17 @@ document.addEventListener('click', (e) => {
     l = findLesson(param),
     s = get('test')
   switch (act) {
+    case 'form':
+      openForms(l.id, modal, (entry) => {
+        const key = 'guide:' + l.id
+        set(key, withReview(get(key, []), entry))
+        if (lessonTab === 'guide') {
+          $('aside').innerHTML = tools(l)
+          paint()
+          $('.chat').scrollTop = $('.chat').scrollHeight
+        }
+      })
+      break
     case 'device':
       modal(
         'Your Study Profile',

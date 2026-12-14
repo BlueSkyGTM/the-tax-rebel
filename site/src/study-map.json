@@ -1,0 +1,1389 @@
+{
+  "catalog": {
+    "p501": [
+      "Publication 501",
+      "https://www.irs.gov/pub/irs-prior/p501--2025.pdf"
+    ],
+    "f1040": [
+      "Form 1040",
+      "https://www.irs.gov/pub/irs-prior/f1040--2025.pdf"
+    ],
+    "f4868": [
+      "Form 4868",
+      "https://www.irs.gov/pub/irs-prior/f4868--2025.pdf"
+    ],
+    "p519": [
+      "Publication 519",
+      "https://www.irs.gov/pub/irs-prior/p519--2025.pdf"
+    ],
+    "pin": [
+      "Identity Protection PIN",
+      "https://www.irs.gov/individuals/get-an-identity-protection-pin"
+    ],
+    "f1040sa": [
+      "Schedule A",
+      "https://www.irs.gov/pub/irs-prior/f1040sa--2025.pdf"
+    ],
+    "f8949": [
+      "Form 8949",
+      "https://www.irs.gov/pub/irs-prior/f8949--2025.pdf"
+    ],
+    "f1040sd": [
+      "Schedule D",
+      "https://www.irs.gov/pub/irs-prior/f1040sd--2025.pdf"
+    ],
+    "p550": [
+      "Publication 550",
+      "https://www.irs.gov/pub/irs-prior/p550--2025.pdf"
+    ],
+    "p523": [
+      "Publication 523",
+      "https://www.irs.gov/pub/irs-prior/p523--2025.pdf"
+    ],
+    "f1040sb": [
+      "Schedule B",
+      "https://www.irs.gov/pub/irs-prior/f1040sb--2025.pdf"
+    ],
+    "p590b": [
+      "Publication 590-B",
+      "https://www.irs.gov/pub/irs-prior/p590b--2025.pdf"
+    ],
+    "p915": [
+      "Publication 915",
+      "https://www.irs.gov/pub/irs-prior/p915--2025.pdf"
+    ],
+    "f1040se": [
+      "Schedule E",
+      "https://www.irs.gov/pub/irs-prior/f1040se--2025.pdf"
+    ],
+    "p525": [
+      "Publication 525",
+      "https://www.irs.gov/pub/irs-prior/p525--2025.pdf"
+    ],
+    "f1040s1": [
+      "Schedule 1",
+      "https://www.irs.gov/pub/irs-prior/f1040s1--2025.pdf"
+    ],
+    "p970": [
+      "Publication 970",
+      "https://www.irs.gov/pub/irs-prior/p970--2025.pdf"
+    ],
+    "f8863": [
+      "Form 8863",
+      "https://www.irs.gov/pub/irs-prior/f8863--2025.pdf"
+    ],
+    "i1040sca": [
+      "Schedule A Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf"
+    ],
+    "f1040s8": [
+      "Schedule 8812",
+      "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf"
+    ],
+    "p596": [
+      "Publication 596",
+      "https://www.irs.gov/pub/irs-prior/p596--2025.pdf"
+    ],
+    "f8962": [
+      "Form 8962",
+      "https://www.irs.gov/pub/irs-prior/f8962--2025.pdf"
+    ],
+    "f8995": [
+      "Form 8995",
+      "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf"
+    ],
+    "p547": [
+      "Publication 547",
+      "https://www.irs.gov/pub/irs-prior/p547--2025.pdf"
+    ],
+    "p526": [
+      "Publication 526",
+      "https://www.irs.gov/pub/irs-prior/p526--2025.pdf"
+    ],
+    "f2441": [
+      "Form 2441",
+      "https://www.irs.gov/pub/irs-prior/f2441--2025.pdf"
+    ],
+    "f1040s2": [
+      "Schedule 2",
+      "https://www.irs.gov/pub/irs-prior/f1040s2--2025.pdf"
+    ],
+    "f1040s3": [
+      "Schedule 3",
+      "https://www.irs.gov/pub/irs-prior/f1040s3--2025.pdf"
+    ],
+    "f2210": [
+      "Form 2210",
+      "https://www.irs.gov/pub/irs-prior/f2210--2025.pdf"
+    ],
+    "p505": [
+      "Publication 505",
+      "https://www.irs.gov/pub/irs-prior/p505--2025.pdf"
+    ],
+    "f8615": [
+      "Form 8615",
+      "https://www.irs.gov/pub/irs-prior/f8615--2025.pdf"
+    ],
+    "f6251": [
+      "Form 6251",
+      "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf"
+    ],
+    "f8960": [
+      "Form 8960",
+      "https://www.irs.gov/pub/irs-prior/f8960--2025.pdf"
+    ],
+    "p971": [
+      "Publication 971",
+      "https://www.irs.gov/pub/irs-prior/p971--2021.pdf"
+    ],
+    "@f8379": [
+      "Form 8379",
+      "https://www.irs.gov/pub/irs-pdf/f8379.pdf"
+    ],
+    "@f8857": [
+      "Form 8857",
+      "https://www.irs.gov/pub/irs-pdf/f8857.pdf"
+    ],
+    "p504": [
+      "Publication 504",
+      "https://www.irs.gov/pub/irs-prior/p504--2025.pdf"
+    ],
+    "f1040es": [
+      "Form 1040-ES",
+      "https://www.irs.gov/pub/irs-prior/f1040es--2025.pdf"
+    ],
+    "i1099mec": [
+      "1099-NEC and MISC Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1099mec--2025.pdf"
+    ],
+    "foreign": [
+      "Form 8938 and FBAR",
+      "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements"
+    ],
+    "f8938": [
+      "Form 8938",
+      "https://www.irs.gov/pub/irs-prior/f8938--2021.pdf"
+    ],
+    "p54": [
+      "Publication 54",
+      "https://www.irs.gov/pub/irs-prior/p54--2025.pdf"
+    ],
+    "f2555": [
+      "Form 2555",
+      "https://www.irs.gov/pub/irs-prior/f2555--2025.pdf"
+    ],
+    "f1116": [
+      "Form 1116",
+      "https://www.irs.gov/pub/irs-prior/f1116--2025.pdf"
+    ],
+    "p514": [
+      "Publication 514",
+      "https://www.irs.gov/pub/irs-prior/p514--2025.pdf"
+    ],
+    "p559": [
+      "Publication 559",
+      "https://www.irs.gov/pub/irs-prior/p559--2025.pdf"
+    ],
+    "f706": [
+      "Form 706",
+      "https://www.irs.gov/pub/irs-prior/f706--2025.pdf"
+    ],
+    "f709": [
+      "Form 709",
+      "https://www.irs.gov/pub/irs-prior/f709--2025.pdf"
+    ],
+    "f1040x": [
+      "Form 1040-X",
+      "https://www.irs.gov/pub/irs-prior/f1040x--2025.pdf"
+    ],
+    "p3402": [
+      "Publication 3402",
+      "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf"
+    ],
+    "structures": [
+      "Business Structures",
+      "https://www.irs.gov/businesses/small-businesses-self-employed/business-structures"
+    ],
+    "@f8832": [
+      "Form 8832",
+      "https://www.irs.gov/pub/irs-pdf/f8832.pdf"
+    ],
+    "@f2553": [
+      "Form 2553",
+      "https://www.irs.gov/pub/irs-pdf/f2553.pdf"
+    ],
+    "ein": [
+      "When to Get a New EIN",
+      "https://www.irs.gov/businesses/small-businesses-self-employed/when-to-get-a-new-ein"
+    ],
+    "fss4": [
+      "Form SS-4",
+      "https://www.irs.gov/pub/irs-prior/fss4--2025.pdf"
+    ],
+    "f1040sc": [
+      "Schedule C",
+      "https://www.irs.gov/pub/irs-prior/f1040sc--2025.pdf"
+    ],
+    "i1040sc": [
+      "Schedule C Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1040sc--2025.pdf"
+    ],
+    "f1040sse": [
+      "Schedule SE",
+      "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf"
+    ],
+    "i1040sse": [
+      "Schedule SE Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1040sse--2025.pdf"
+    ],
+    "p334": [
+      "Publication 334",
+      "https://www.irs.gov/pub/irs-prior/p334--2025.pdf"
+    ],
+    "f8829": [
+      "Form 8829",
+      "https://www.irs.gov/pub/irs-prior/f8829--2025.pdf"
+    ],
+    "p587": [
+      "Publication 587",
+      "https://www.irs.gov/pub/irs-prior/p587--2025.pdf"
+    ],
+    "f1065sk1": [
+      "Schedule K-1 (1065)",
+      "https://www.irs.gov/pub/irs-prior/f1065sk1--2025.pdf"
+    ],
+    "i1065sk1": [
+      "Schedule K-1 (1065) Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1065sk1--2025.pdf"
+    ],
+    "p541": [
+      "Publication 541",
+      "https://www.irs.gov/pub/irs-prior/p541--2025.pdf"
+    ],
+    "f1065": [
+      "Form 1065",
+      "https://www.irs.gov/pub/irs-prior/f1065--2025.pdf"
+    ],
+    "p925": [
+      "Publication 925",
+      "https://www.irs.gov/pub/irs-prior/p925--2025.pdf"
+    ],
+    "f8582": [
+      "Form 8582",
+      "https://www.irs.gov/pub/irs-prior/f8582--2025.pdf"
+    ],
+    "i1065": [
+      "Form 1065 Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1065--2025.pdf"
+    ],
+    "p542": [
+      "Publication 542",
+      "https://www.irs.gov/pub/irs-prior/p542--2024.pdf"
+    ],
+    "p551": [
+      "Publication 551",
+      "https://www.irs.gov/pub/irs-prior/p551--2025.pdf"
+    ],
+    "i1120": [
+      "Form 1120 Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1120--2025.pdf"
+    ],
+    "f1120": [
+      "Form 1120",
+      "https://www.irs.gov/pub/irs-prior/f1120--2025.pdf"
+    ],
+    "@i2553": [
+      "Form 2553 Instructions",
+      "https://www.irs.gov/pub/irs-pdf/i2553.pdf"
+    ],
+    "f1120s": [
+      "Form 1120-S",
+      "https://www.irs.gov/pub/irs-prior/f1120s--2025.pdf"
+    ],
+    "i1120s": [
+      "Form 1120-S Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1120s--2025.pdf"
+    ],
+    "@f7203": [
+      "Form 7203",
+      "https://www.irs.gov/pub/irs-pdf/f7203.pdf"
+    ],
+    "sbasis": [
+      "Stock and Debt Basis",
+      "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-stock-and-debt-basis"
+    ],
+    "i1120ssk": [
+      "Schedule K-1 (1120-S) Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1120ssk--2025.pdf"
+    ],
+    "f1120ssk": [
+      "Schedule K-1 (1120-S)",
+      "https://www.irs.gov/pub/irs-prior/f1120ssk--2025.pdf"
+    ],
+    "p538": [
+      "Publication 538",
+      "https://www.irs.gov/pub/irs-prior/p538--2022.pdf"
+    ],
+    "@f3115": [
+      "Form 3115",
+      "https://www.irs.gov/pub/irs-pdf/f3115.pdf"
+    ],
+    "p463": [
+      "Publication 463",
+      "https://www.irs.gov/pub/irs-prior/p463--2025.pdf"
+    ],
+    "p946": [
+      "Publication 946",
+      "https://www.irs.gov/pub/irs-prior/p946--2025.pdf"
+    ],
+    "f4562": [
+      "Form 4562",
+      "https://www.irs.gov/pub/irs-prior/f4562--2025.pdf"
+    ],
+    "i4562": [
+      "Form 4562 Instructions",
+      "https://www.irs.gov/pub/irs-prior/i4562--2025.pdf"
+    ],
+    "f4797": [
+      "Form 4797",
+      "https://www.irs.gov/pub/irs-prior/f4797--2025.pdf"
+    ],
+    "research": [
+      "Rev. Proc. 2025-28",
+      "https://www.irs.gov/pub/irs-drop/rp-25-28.pdf"
+    ],
+    "i8990": [
+      "Form 8990 Instructions",
+      "https://www.irs.gov/pub/irs-prior/i8990--2025.pdf"
+    ],
+    "f8990": [
+      "Form 8990",
+      "https://www.irs.gov/pub/irs-prior/f8990--2025.pdf"
+    ],
+    "i8995": [
+      "Form 8995 Instructions",
+      "https://www.irs.gov/pub/irs-prior/i8995--2025.pdf"
+    ],
+    "f8995a": [
+      "Form 8995-A",
+      "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf"
+    ],
+    "f3800": [
+      "Form 3800",
+      "https://www.irs.gov/pub/irs-prior/f3800--2025.pdf"
+    ],
+    "i4797": [
+      "Form 4797 Instructions",
+      "https://www.irs.gov/pub/irs-prior/i4797--2025.pdf"
+    ],
+    "p544": [
+      "Publication 544",
+      "https://www.irs.gov/pub/irs-prior/p544--2025.pdf"
+    ],
+    "f6252": [
+      "Form 6252",
+      "https://www.irs.gov/pub/irs-prior/f6252--2025.pdf"
+    ],
+    "p537": [
+      "Publication 537",
+      "https://www.irs.gov/pub/irs-prior/p537--2025.pdf"
+    ],
+    "p15a": [
+      "Publication 15-A",
+      "https://www.irs.gov/pub/irs-prior/p15a--2025.pdf"
+    ],
+    "@fss8": [
+      "Form SS-8",
+      "https://www.irs.gov/pub/irs-pdf/fss8.pdf"
+    ],
+    "f941": [
+      "Form 941",
+      "https://www.irs.gov/pub/irs-prior/f941--2025.pdf"
+    ],
+    "i941": [
+      "Form 941 Instructions",
+      "https://www.irs.gov/pub/irs-prior/i941--2025.pdf"
+    ],
+    "f1099nec": [
+      "Form 1099-NEC",
+      "https://www.irs.gov/pub/irs-prior/f1099nec--2025.pdf"
+    ],
+    "f1099msc": [
+      "Form 1099-MISC",
+      "https://www.irs.gov/pub/irs-prior/f1099msc--2025.pdf"
+    ],
+    "@fw9": [
+      "Form W-9",
+      "https://www.irs.gov/pub/irs-pdf/fw9.pdf"
+    ],
+    "i1099gi": [
+      "Information Returns Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1099gi--2025.pdf"
+    ],
+    "p583": [
+      "Publication 583",
+      "https://www.irs.gov/pub/irs-prior/p583--2024.pdf"
+    ],
+    "f1041": [
+      "Form 1041",
+      "https://www.irs.gov/pub/irs-prior/f1041--2025.pdf"
+    ],
+    "i1041": [
+      "Form 1041 Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1041--2025.pdf"
+    ],
+    "f1041sk1": [
+      "Schedule K-1 (1041)",
+      "https://www.irs.gov/pub/irs-prior/f1041sk1--2025.pdf"
+    ],
+    "i709": [
+      "Form 709 Instructions",
+      "https://www.irs.gov/pub/irs-prior/i709--2025.pdf"
+    ],
+    "i706": [
+      "Form 706 Instructions",
+      "https://www.irs.gov/pub/irs-prior/i706--2025.pdf"
+    ],
+    "p598": [
+      "Publication 598",
+      "https://www.irs.gov/pub/irs-prior/p598--2021.pdf"
+    ],
+    "p557": [
+      "Publication 557",
+      "https://www.irs.gov/pub/irs-prior/p557--2025.pdf"
+    ],
+    "f990": [
+      "Form 990",
+      "https://www.irs.gov/pub/irs-prior/f990--2025.pdf"
+    ],
+    "form990": [
+      "Form 990 Instructions",
+      "https://www.irs.gov/instructions/i990"
+    ],
+    "f990t": [
+      "Form 990-T",
+      "https://www.irs.gov/pub/irs-prior/f990t--2025.pdf"
+    ],
+    "p560": [
+      "Publication 560",
+      "https://www.irs.gov/pub/irs-prior/p560--2025.pdf"
+    ],
+    "@f5305sep": [
+      "Form 5305-SEP",
+      "https://www.irs.gov/pub/irs-pdf/f5305sep.pdf"
+    ],
+    "@f5304sim": [
+      "Form 5304-SIMPLE",
+      "https://www.irs.gov/pub/irs-pdf/f5304sim.pdf"
+    ],
+    "f1040sf": [
+      "Schedule F",
+      "https://www.irs.gov/pub/irs-prior/f1040sf--2025.pdf"
+    ],
+    "i1040sf": [
+      "Schedule F Instructions",
+      "https://www.irs.gov/pub/irs-prior/i1040sf--2025.pdf"
+    ],
+    "p225": [
+      "Publication 225",
+      "https://www.irs.gov/pub/irs-prior/p225--2025.pdf"
+    ],
+    "f1040sj": [
+      "Schedule J",
+      "https://www.irs.gov/pub/irs-prior/f1040sj--2025.pdf"
+    ],
+    "@pcir230": [
+      "Circular 230",
+      "https://www.irs.gov/pub/irs-pdf/pcir230.pdf"
+    ],
+    "cred": [
+      "Preparer Credentials",
+      "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications"
+    ],
+    "@p947": [
+      "Publication 947",
+      "https://www.irs.gov/pub/irs-pdf/p947.pdf"
+    ],
+    "@f2848": [
+      "Form 2848",
+      "https://www.irs.gov/pub/irs-pdf/f2848.pdf"
+    ],
+    "f56": [
+      "Form 56",
+      "https://www.irs.gov/pub/irs-prior/f56--2022.pdf"
+    ],
+    "opr": [
+      "Office of Professional Responsibility",
+      "https://www.irs.gov/tax-professionals/office-of-professional-responsibility-and-circular-230"
+    ],
+    "i8867": [
+      "Form 8867 Instructions",
+      "https://www.irs.gov/pub/irs-prior/i8867--2025.pdf"
+    ],
+    "disc": [
+      "Disciplinary Announcements",
+      "https://www.irs.gov/tax-professionals/disciplinary-sanctions-internal-revenue-bulletin"
+    ],
+    "@f8821": [
+      "Form 8821",
+      "https://www.irs.gov/pub/irs-pdf/f8821.pdf"
+    ],
+    "@i2848": [
+      "Form 2848 Instructions",
+      "https://www.irs.gov/pub/irs-pdf/i2848.pdf"
+    ],
+    "@i8821": [
+      "Form 8821 Instructions",
+      "https://www.irs.gov/pub/irs-pdf/i8821.pdf"
+    ],
+    "notice": [
+      "Understanding Your IRS Notice",
+      "https://www.irs.gov/individuals/understanding-your-irs-notice-or-letter"
+    ],
+    "@f4506t": [
+      "Form 4506-T",
+      "https://www.irs.gov/pub/irs-pdf/f4506t.pdf"
+    ],
+    "@f433f": [
+      "Form 433-F",
+      "https://www.irs.gov/pub/irs-pdf/f433f.pdf"
+    ],
+    "@p1": [
+      "Publication 1",
+      "https://www.irs.gov/pub/irs-pdf/p1.pdf"
+    ],
+    "code": [
+      "Tax Code, Regulations and Official Guidance",
+      "https://www.irs.gov/privacy-disclosure/tax-code-regulations-and-official-guidance"
+    ],
+    "@f8275": [
+      "Form 8275",
+      "https://www.irs.gov/pub/irs-pdf/f8275.pdf"
+    ],
+    "@f8275r": [
+      "Form 8275-R",
+      "https://www.irs.gov/pub/irs-pdf/f8275r.pdf"
+    ],
+    "@p556": [
+      "Publication 556",
+      "https://www.irs.gov/pub/irs-pdf/p556.pdf"
+    ],
+    "@p1660": [
+      "Publication 1660",
+      "https://www.irs.gov/pub/irs-pdf/p1660.pdf"
+    ],
+    "@f12153": [
+      "Form 12153",
+      "https://www.irs.gov/pub/irs-pdf/f12153.pdf"
+    ],
+    "f9465": [
+      "Form 9465",
+      "https://www.irs.gov/pub/irs-prior/f9465--2020.pdf"
+    ],
+    "oic": [
+      "Offer in Compromise",
+      "https://www.irs.gov/payments/offer-in-compromise"
+    ],
+    "@p3498": [
+      "Publication 3498",
+      "https://www.irs.gov/pub/irs-pdf/p3498.pdf"
+    ],
+    "audit": [
+      "IRS Audits",
+      "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits"
+    ],
+    "@p3598": [
+      "Publication 3598",
+      "https://www.irs.gov/pub/irs-pdf/p3598.pdf"
+    ],
+    "appeal": [
+      "Preparing a Request for Appeals",
+      "https://www.irs.gov/appeals/preparing-a-request-for-appeals"
+    ],
+    "@f12203": [
+      "Form 12203",
+      "https://www.irs.gov/pub/irs-pdf/f12203.pdf"
+    ],
+    "@p5": [
+      "Publication 5",
+      "https://www.irs.gov/pub/irs-pdf/p5.pdf"
+    ],
+    "penalty": [
+      "Penalty Relief",
+      "https://www.irs.gov/payments/penalty-relief"
+    ],
+    "f8879": [
+      "Form 8879",
+      "https://www.irs.gov/pub/irs-prior/f8879--2021.pdf"
+    ],
+    "@p4557": [
+      "Publication 4557",
+      "https://www.irs.gov/pub/irs-pdf/p4557.pdf"
+    ],
+    "faq": [
+      "Exam FAQ",
+      "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agents-frequently-asked-questions"
+    ],
+    "index": [
+      "IRS Sample Questions",
+      "https://www.irs.gov/tax-professionals/enrolled-agents/sample-special-enrollment-examination-questions-and-answers"
+    ],
+    "forms": [
+      "Forms and Instructions",
+      "https://www.irs.gov/forms-instructions"
+    ],
+    "prior": [
+      "Prior-Year Forms",
+      "https://www.irs.gov/forms-pubs/prior-year"
+    ],
+    "topics": [
+      "Tax Topics",
+      "https://www.irs.gov/taxtopics"
+    ],
+    "ita": [
+      "Interactive Tax Assistant",
+      "https://www.irs.gov/help/ita"
+    ],
+    "ptin": [
+      "PTIN",
+      "https://www.irs.gov/tax-professionals/ptin-requirements-for-tax-return-preparers"
+    ],
+    "ea": [
+      "Becoming an EA",
+      "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent"
+    ],
+    "apply": [
+      "Enrollment",
+      "https://www.irs.gov/tax-professionals/enrolled-agents/applying-for-enrollment-to-practice-before-the-irs"
+    ],
+    "keep": [
+      "Renewal",
+      "https://www.irs.gov/tax-professionals/enrolled-agents/maintain-your-enrolled-agent-status"
+    ],
+    "sample1": [
+      "Part 1 Samples",
+      "https://www.irs.gov/tax-professionals/enrolled-agents/see-sample-test-questions-part-1"
+    ],
+    "sample2": [
+      "Part 2 Samples",
+      "https://www.irs.gov/tax-professionals/enrolled-agents/see-sample-test-questions-part-2"
+    ],
+    "sample3": [
+      "Part 3 Samples",
+      "https://www.irs.gov/tax-professionals/enrolled-agents/see-sample-test-questions-part-3"
+    ]
+  },
+  "modules": {
+    "1.1": {
+      "question": "Does this taxpayer have to file, and what changes if someone else can claim them?",
+      "primary": "p501",
+      "locator": "Start with Tables 1–3. Choose the filing test before comparing income. Then check filing status and the dependent tests in Table 5.",
+      "supporting": [
+        "f1040",
+        "f4868",
+        "p519",
+        "pin",
+        "f1040sa"
+      ],
+      "relatedModules": [
+        "1.3",
+        "1.4"
+      ],
+      "samples": [
+        8
+      ]
+    },
+    "1.2": {
+      "question": "You sold shares. Is the amount on the broker statement the amount you owe tax on?",
+      "primary": "f8949",
+      "locator": "Use Parts I and II. Trace proceeds, basis and adjustments through columns (d)–(h), then carry the result to Schedule D. Change the holding period and check which part you use.",
+      "supporting": [
+        "f1040sd",
+        "p550",
+        "p523",
+        "f1040sb",
+        "p590b",
+        "p915",
+        "f1040se",
+        "p525",
+        "f1040s1"
+      ],
+      "relatedModules": [
+        "2.15",
+        "1.4"
+      ],
+      "samples": [
+        9,
+        10,
+        15,
+        19
+      ]
+    },
+    "1.3": {
+      "question": "One child, two parents and a tuition bill. Who can claim which benefit?",
+      "primary": "p970",
+      "locator": "Compare Chapters 2 and 3 before opening Form 8863. Identify who claims the student and which expenses remain after tax-free assistance. For an itemized expense, start with Schedule A instead.",
+      "supporting": [
+        "f8863",
+        "f1040sa",
+        "i1040sca",
+        "f1040s8",
+        "p596",
+        "f8962",
+        "f8995",
+        "p547",
+        "p526",
+        "f2441"
+      ],
+      "relatedModules": [
+        "1.1",
+        "1.4"
+      ],
+      "samples": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        11,
+        13,
+        16,
+        17
+      ]
+    },
+    "1.4": {
+      "question": "Did the tax change, or did the taxpayer just pay in a different amount?",
+      "primary": "f1040",
+      "locator": "Compare total tax on line 24 with payments on line 33. Trace withholding and estimates separately. If the timing of payments matters, check Form 2210 Part I and Schedule AI.",
+      "supporting": [
+        "f1040s2",
+        "f1040s3",
+        "f2210",
+        "p505",
+        "f8615",
+        "f6251",
+        "f8960"
+      ],
+      "relatedModules": [
+        "2.2",
+        "1.5"
+      ],
+      "samples": [
+        12,
+        14
+      ]
+    },
+    "1.5": {
+      "question": "A joint refund went toward one spouse’s old debt. Which problem are you solving?",
+      "primary": "p971",
+      "locator": "Read “Injured Spouse” and the types of relief. Contrast a refund offset with disputed liability on a joint return. For a change in income, use the withholding and estimated-tax worksheets.",
+      "supporting": [
+        "@f8379",
+        "@f8857",
+        "p504",
+        "p505",
+        "f1040es",
+        "i1099mec"
+      ],
+      "relatedModules": [
+        "1.4",
+        "1.1"
+      ],
+      "samples": [
+        6,
+        7
+      ]
+    },
+    "1.6": {
+      "question": "A taxpayer holds an account overseas. Can two different reporting tests apply?",
+      "primary": "foreign",
+      "locator": "Compare who files, which assets count, where the report goes and which thresholds apply. Then separate reporting an account from excluding earnings or claiming a credit. For transfers at death, start with Publication 559.",
+      "supporting": [
+        "f8938",
+        "p54",
+        "f2555",
+        "f1116",
+        "p514",
+        "p559",
+        "f706",
+        "f709",
+        "f1040x"
+      ],
+      "relatedModules": [
+        "2.20",
+        "2.19"
+      ],
+      "samples": [
+        18,
+        20
+      ]
+    },
+    "2.1": {
+      "question": "Would adding a second owner change the federal return for a domestic LLC?",
+      "primary": "p3402",
+      "locator": "Find the default classification for one member and for multiple members. Check for an election before picking the return. Then check whether an EIN change is needed.",
+      "supporting": [
+        "structures",
+        "@f8832",
+        "@f2553",
+        "ein",
+        "fss4"
+      ],
+      "relatedModules": [
+        "2.9",
+        "2.7"
+      ],
+      "samples": []
+    },
+    "2.2": {
+      "question": "A sole proprietor earned a profit. Where does that one figure go next?",
+      "primary": "f1040sc",
+      "locator": "For a typical sole proprietor subject to self-employment tax, follow line 31 to Schedule 1, line 3, and Schedule SE, line 2. Explain what each destination calculates. Then check what changes if line 31 shows a loss.",
+      "supporting": [
+        "i1040sc",
+        "f1040s1",
+        "f1040sse",
+        "i1040sse",
+        "p334",
+        "f8829",
+        "p587"
+      ],
+      "relatedModules": [
+        "1.4",
+        "2.11"
+      ],
+      "samples": [
+        8,
+        20
+      ]
+    },
+    "2.3": {
+      "question": "Can you read a partner’s deductible loss straight from the K-1?",
+      "primary": "f1065sk1",
+      "locator": "Compare items K1 and L with box 1. Use “Limitations on Losses, Deductions, and Credits” in the partner instructions to check outside basis, at-risk and passive limits. Change the partner’s share of debt.",
+      "supporting": [
+        "i1065sk1",
+        "p541",
+        "f1065",
+        "p925",
+        "f8582"
+      ],
+      "relatedModules": [
+        "2.4",
+        "2.8"
+      ],
+      "samples": []
+    },
+    "2.4": {
+      "question": "Would the same cash payment produce a different result if the partner left the business?",
+      "primary": "p541",
+      "locator": "Compare “Partnership Distributions” with “Disposition of Partner’s Interest.” Track cash, debt relief and remaining basis. Distinguish a current distribution, a liquidation and a sale.",
+      "supporting": [
+        "f1065sk1",
+        "i1065sk1",
+        "i1065"
+      ],
+      "relatedModules": [
+        "2.3",
+        "2.15"
+      ],
+      "samples": []
+    },
+    "2.5": {
+      "question": "Two founders get shares. One brings equipment, the other brings expertise. Who counts toward control?",
+      "primary": "p542",
+      "locator": "Find “Property Exchanged for Stock.” Separate property from services, test control immediately after the exchange, then consider cash or liabilities. Check the corporation’s basis separately.",
+      "supporting": [
+        "p551",
+        "i1120"
+      ],
+      "relatedModules": [
+        "2.6",
+        "2.7"
+      ],
+      "samples": []
+    },
+    "2.6": {
+      "question": "When is a corporate payout a dividend, a return of investment or a gain?",
+      "primary": "p542",
+      "locator": "Use “Distributions to Shareholders.” Start with current and accumulated earnings and profits, then shareholder basis. Compare Schedule C of Form 1120 for dividends received and Schedule J for tax computation.",
+      "supporting": [
+        "f1120",
+        "i1120"
+      ],
+      "relatedModules": [
+        "2.5",
+        "2.18"
+      ],
+      "samples": [
+        1,
+        12,
+        13
+      ]
+    },
+    "2.7": {
+      "question": "The business wants S status. What could prevent the election from taking effect?",
+      "primary": "@f2553",
+      "locator": "Check Part I, the requested effective date in item E and the shareholder consents. Use “Who May Elect” and “When To Make the Election” in the instructions. Change one owner’s eligibility.",
+      "supporting": [
+        "@i2553",
+        "f1120s",
+        "i1120s"
+      ],
+      "relatedModules": [
+        "2.8",
+        "2.9"
+      ],
+      "samples": [
+        2,
+        3
+      ]
+    },
+    "2.8": {
+      "question": "The shareholder funded the company. Was it a loan, a guarantee or a capital contribution?",
+      "primary": "@f7203",
+      "locator": "Separate stock in Part I from debt in Part II. Use Part III for loss limits. Compare the effect of a direct loan and an unpaid guarantee. Then ask which basis matters for a cash distribution.",
+      "supporting": [
+        "sbasis",
+        "i1120ssk",
+        "f1120ssk",
+        "i1120s"
+      ],
+      "relatedModules": [
+        "2.7",
+        "2.3"
+      ],
+      "samples": [
+        4,
+        5,
+        6
+      ]
+    },
+    "2.9": {
+      "question": "An LLC has two owners and wants corporate treatment. Which election fits?",
+      "primary": "@f8832",
+      "locator": "Read Part I, lines 1, 6 and 8. Compare the default, elected classification and effective date. Check the Form 2553 instructions before assuming both filings are needed.",
+      "supporting": [
+        "p3402",
+        "@f2553",
+        "@i2553"
+      ],
+      "relatedModules": [
+        "2.1",
+        "2.7"
+      ],
+      "samples": []
+    },
+    "2.10": {
+      "question": "An invoice goes out in December. The customer pays in January. Which year gets the income?",
+      "primary": "p538",
+      "locator": "Compare the cash and accrual sections. Check when payment was available and when the right to income became fixed. For inventory exceptions, use the 2025 Schedule C instructions. For a method change, check Form 3115.",
+      "supporting": [
+        "i1040sc",
+        "@f3115",
+        "p334"
+      ],
+      "relatedModules": [
+        "2.18",
+        "2.11"
+      ],
+      "samples": [
+        7,
+        9,
+        19
+      ]
+    },
+    "2.11": {
+      "question": "A trip mixes client visits and personal days. Which costs belong on the return?",
+      "primary": "p463",
+      "locator": "Use Chapters 1 and 5 for travel and records. Find travel and meals on Schedule C, lines 24a and 24b. For a building project, decide whether the cost is a repair or an improvement before deducting it.",
+      "supporting": [
+        "i1040sc",
+        "p946",
+        "p587"
+      ],
+      "relatedModules": [
+        "2.12",
+        "2.2"
+      ],
+      "samples": [
+        10
+      ]
+    },
+    "2.12": {
+      "question": "The business bought equipment in one month and began using it in another. Which date matters?",
+      "primary": "f4562",
+      "locator": "Trace Part I for Section 179, Part II for the special allowance and Part III for MACRS. Check the acquisition and placed-in-service dates in the 2025 instructions. For a fall in business use, open Form 4797 Part IV.",
+      "supporting": [
+        "i4562",
+        "p946",
+        "f4797"
+      ],
+      "relatedModules": [
+        "2.13",
+        "2.15"
+      ],
+      "samples": [
+        11
+      ]
+    },
+    "2.13": {
+      "question": "The business bought a patent, paid researchers and opened a plant. Do those costs follow the same rules?",
+      "primary": "i4562",
+      "locator": "Start with “What’s New,” then Part VI for amortization. Separate domestic research under §174A from qualified production property under §168(n). Use the depletion section of the Schedule C instructions for natural resources.",
+      "supporting": [
+        "f4562",
+        "research",
+        "i1040sc"
+      ],
+      "relatedModules": [
+        "2.12",
+        "2.10"
+      ],
+      "samples": []
+    },
+    "2.14": {
+      "question": "An owner sees interest expense, business income and a credit on the same K-1. Which calculation comes first?",
+      "primary": "i8990",
+      "locator": "Check “Who Must File” and the exceptions before using Form 8990. For the owner’s deduction, check the eligibility instructions for Form 8995. Trace a general business credit separately on Form 3800.",
+      "supporting": [
+        "f8990",
+        "i8995",
+        "f8995",
+        "f8995a",
+        "f3800"
+      ],
+      "relatedModules": [
+        "1.3",
+        "2.8"
+      ],
+      "samples": []
+    },
+    "2.15": {
+      "question": "The business sells a machine for more than its adjusted basis. How much gain could be ordinary?",
+      "primary": "f4797",
+      "locator": "Start in Part III for depreciation recapture. Trace the remaining gain to the applicable part of the form. If the buyer pays over time, check the recapture rules before using the installment method.",
+      "supporting": [
+        "i4797",
+        "p544",
+        "f6252",
+        "p537"
+      ],
+      "relatedModules": [
+        "2.12",
+        "1.2"
+      ],
+      "samples": []
+    },
+    "2.16": {
+      "question": "The contract says “independent contractor.” Which facts would make you question that label?",
+      "primary": "p15a",
+      "locator": "Use Section 2 to sort evidence of behavioral control, financial control and the relationship. Compare the questions on Form SS-8 with the payroll reporting on Form 941.",
+      "supporting": [
+        "@fss8",
+        "f941",
+        "i941"
+      ],
+      "relatedModules": [
+        "2.17",
+        "2.22"
+      ],
+      "samples": []
+    },
+    "2.17": {
+      "question": "A business paid a contractor and a landlord. Which payments require information returns?",
+      "primary": "i1099mec",
+      "locator": "Compare Form 1099-NEC box 1 and Form 1099-MISC box 1. Check the recipient, payment method and exceptions. Match the taxpayer identification number to Form W-9 and retain supporting records.",
+      "supporting": [
+        "f1099nec",
+        "f1099msc",
+        "@fw9",
+        "i1099gi",
+        "p583"
+      ],
+      "relatedModules": [
+        "2.16",
+        "2.18"
+      ],
+      "samples": []
+    },
+    "2.18": {
+      "question": "The books show an expense that the return disallows. How do you explain the difference?",
+      "primary": "f1120",
+      "locator": "Open Schedule M-1. Trace the item from net income per books through the reconciliation. Check the balance sheet on Schedule L and retained earnings on M-2. Read the instructions to see which schedules are required.",
+      "supporting": [
+        "i1120",
+        "p583"
+      ],
+      "relatedModules": [
+        "2.6",
+        "2.10"
+      ],
+      "samples": []
+    },
+    "2.19": {
+      "question": "A final paycheck arrives after death. Who reports it if the estate receives it? What if the beneficiary does?",
+      "primary": "p559",
+      "locator": "Look up “Income in Respect of a Decedent.” Keep the final individual return separate from the estate’s return. Trace the distribution deduction on Form 1041 Schedule B and the beneficiary’s K-1.",
+      "supporting": [
+        "f1041",
+        "i1041",
+        "f1041sk1"
+      ],
+      "relatedModules": [
+        "2.20",
+        "1.6"
+      ],
+      "samples": [
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "2.20": {
+      "question": "Is the transfer a lifetime gift, property included at death, or a portability question?",
+      "primary": "f709",
+      "locator": "Begin with Schedule A for lifetime gifts. Check the filing requirement even when no tax is payable. Switch to Form 706 Part 6 for portability between spouses.",
+      "supporting": [
+        "i709",
+        "f706",
+        "i706",
+        "p559"
+      ],
+      "relatedModules": [
+        "1.6",
+        "2.19"
+      ],
+      "samples": []
+    },
+    "2.21": {
+      "question": "An exempt organization opens a commercial sideline. What do you check before treating its income as exempt?",
+      "primary": "p598",
+      "locator": "Work through the tests for an unrelated trade or business. Separate exemption eligibility from annual reporting. Compare the organization’s Form 990 with its possible Form 990-T obligation.",
+      "supporting": [
+        "p557",
+        "f990",
+        "form990",
+        "f990t"
+      ],
+      "relatedModules": [
+        "2.10",
+        "2.18"
+      ],
+      "samples": [
+        18
+      ]
+    },
+    "2.22": {
+      "question": "A self-employed owner hires staff. Which employees must the retirement plan cover?",
+      "primary": "p560",
+      "locator": "Compare the participation rules for SEP, SIMPLE and qualified plans. Use the self-employed deduction worksheet before applying a contribution rate to the owner’s earnings.",
+      "supporting": [
+        "@f5305sep",
+        "@f5304sim"
+      ],
+      "relatedModules": [
+        "2.16",
+        "1.5"
+      ],
+      "samples": []
+    },
+    "2.23": {
+      "question": "A farmer sells produce grown on the farm and goods bought for resale. Which amounts go where?",
+      "primary": "f1040sf",
+      "locator": "For the cash method, contrast Part I lines 1a–1c with line 2. For accrual reporting check Part III. Then check Schedule J for income averaging and Publication 225 for farmer estimated-tax rules.",
+      "supporting": [
+        "i1040sf",
+        "p225",
+        "f1040sj"
+      ],
+      "relatedModules": [
+        "2.2",
+        "1.4"
+      ],
+      "samples": []
+    },
+    "3.1": {
+      "question": "A preparer signed the return. Can that person represent the client at Appeals?",
+      "primary": "@pcir230",
+      "locator": "Compare §§10.3 and 10.7. Identify the person’s credentials, the matter and the IRS office. Then check whether the taxpayer has actually authorized that person.",
+      "supporting": [
+        "cred",
+        "@p947",
+        "@f2848",
+        "f56"
+      ],
+      "relatedModules": [
+        "3.4",
+        "3.2"
+      ],
+      "samples": [
+        10,
+        11
+      ]
+    },
+    "3.2": {
+      "question": "An EA finds a past error and both former spouses want help. What duties arise before taking the case?",
+      "primary": "@pcir230",
+      "locator": "Read §§10.21 and 10.22 for client errors and diligence. Use §10.29 for conflicts, §10.30 for advertising and §10.37 for written advice.",
+      "supporting": [
+        "opr",
+        "i8867"
+      ],
+      "relatedModules": [
+        "3.3",
+        "3.1"
+      ],
+      "samples": [
+        6,
+        16
+      ]
+    },
+    "3.3": {
+      "question": "Is this a practitioner conduct issue, a return-preparer penalty or both?",
+      "primary": "@pcir230",
+      "locator": "Start with §§10.50–10.52. Separate the conduct from the sanction, then check §10.60 for the complaint process. Compare a published disciplinary action with a due-diligence failure.",
+      "supporting": [
+        "disc",
+        "opr",
+        "i8867"
+      ],
+      "relatedModules": [
+        "3.2",
+        "3.10"
+      ],
+      "samples": [
+        1,
+        2,
+        17
+      ]
+    },
+    "3.4": {
+      "question": "Does the client want you to see records or argue the case?",
+      "primary": "@f2848",
+      "locator": "Compare lines 2 and 3 on Form 2848 and Form 8821. Identify who is authorized, which matters and which periods. Check Form 2848 line 5 for limits and additions before promising to act.",
+      "supporting": [
+        "@f8821",
+        "@i2848",
+        "@i8821"
+      ],
+      "relatedModules": [
+        "3.1",
+        "3.5"
+      ],
+      "samples": [
+        3,
+        4
+      ]
+    },
+    "3.5": {
+      "question": "A notice disputes income and the client cannot pay. Which facts prove the amount, and which prove ability to pay?",
+      "primary": "notice",
+      "locator": "Identify the notice number, deadline and disputed item. Use Form 4506-T to identify the relevant transcript. Compare that evidence with the assets, income and expenses requested on Form 433-F.",
+      "supporting": [
+        "@f4506t",
+        "@f433f",
+        "@p1"
+      ],
+      "relatedModules": [
+        "3.4",
+        "3.8"
+      ],
+      "samples": []
+    },
+    "3.6": {
+      "question": "A client found a tax tip online. What authority actually supports that position?",
+      "primary": "code",
+      "locator": "Trace the issue to the Code, then to regulations and published guidance. Check the effective date. Use Form 8275 and Form 8275-R to distinguish two types of disclosure. Review the authority cited in sample 19.",
+      "supporting": [
+        "@f8275",
+        "@f8275r",
+        "@p556"
+      ],
+      "relatedModules": [
+        "3.3",
+        "3.8"
+      ],
+      "samples": [
+        15,
+        19
+      ]
+    },
+    "3.7": {
+      "question": "The client agrees with the balance but cannot pay it. What changes if a levy notice arrives?",
+      "primary": "@p1660",
+      "locator": "Compare Collection Due Process with the Collection Appeals Program. Read the notice for deadlines. Separate the right to challenge collection from a request for installments or a compromise.",
+      "supporting": [
+        "@f12153",
+        "f9465",
+        "oic",
+        "@f433f"
+      ],
+      "relatedModules": [
+        "3.9",
+        "3.5"
+      ],
+      "samples": [
+        7,
+        8,
+        9,
+        12
+      ]
+    },
+    "3.8": {
+      "question": "The examiner proposes a change. What can the client still do if the IRS has already assessed it?",
+      "primary": "@p3498",
+      "locator": "Find the paths for agreement and disagreement. Then check Publication 3598 for audit reconsideration. Match the procedural stage to the records the IRS still needs.",
+      "supporting": [
+        "audit",
+        "@p3598",
+        "@p556",
+        "notice"
+      ],
+      "relatedModules": [
+        "3.9",
+        "3.5"
+      ],
+      "samples": [
+        13
+      ]
+    },
+    "3.9": {
+      "question": "A taxpayer disagrees with an adjustment. Is a small case request enough, or is a formal protest needed?",
+      "primary": "appeal",
+      "locator": "Compare the two request procedures and the exclusions. Read the actual letter for the due date. Use Form 12203 to identify each disputed item and the reason for disagreeing. Trace what may follow if Appeals cannot settle.",
+      "supporting": [
+        "@f12203",
+        "@p5",
+        "@p556",
+        "penalty"
+      ],
+      "relatedModules": [
+        "3.8",
+        "3.7"
+      ],
+      "samples": [
+        14,
+        18
+      ]
+    },
+    "3.10": {
+      "question": "A client signed the return, but the transmission was rejected. What proof is still missing?",
+      "primary": "f8879",
+      "locator": "Separate the taxpayer’s signature authorization in Part II from the IRS acknowledgment. Check the cited authority in sample 20 for rejected returns. Use the Form 8867 instructions for diligence records and Publication 4557 for security.",
+      "supporting": [
+        "i8867",
+        "@p4557"
+      ],
+      "relatedModules": [
+        "3.2",
+        "3.3"
+      ],
+      "samples": [
+        5,
+        20
+      ]
+    }
+  }
+}

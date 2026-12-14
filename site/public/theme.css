@@ -1615,3 +1615,209 @@ main:focus-visible {
     font-size: 23px;
   }
 }
+
+/* Official blank forms. Highlights sit over the original page, never over a retyped copy. */
+.formPreview {
+  display: grid;
+  grid-template-columns: clamp(96px, 22%, 146px) 1fr;
+  gap: 24px;
+  padding: 22px;
+  margin: 26px 0;
+  width: 100%;
+  color: var(--fg);
+  text-align: left;
+  background: linear-gradient(120deg, #1e332d, #171e20 65%);
+  border: 1px solid #82e0b140;
+  border-radius: 15px;
+  cursor: zoom-in;
+}
+.formPreview:hover {
+  border-color: var(--green);
+}
+.formPreview strong {
+  display: block;
+  margin: 6px 0;
+  font: 600 24px/1.18 var(--display);
+}
+.formPreview .textLink {
+  margin-top: 14px;
+}
+.formSheet {
+  display: block;
+  position: relative;
+  background: white;
+  color: #111;
+}
+.formSheet img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.fieldMark {
+  display: block;
+  position: absolute;
+  background: #f5d84752;
+  outline: 2px solid #a47100;
+  pointer-events: none;
+}
+.formPreview .fieldMark {
+  outline-width: 1px;
+}
+html:has(.formDialog[open]) {
+  overflow: hidden;
+}
+dialog.formDialog {
+  width: min(95vw, 1020px);
+  max-width: 100%;
+  height: 94dvh;
+  max-height: 100dvh;
+  padding: 18px 24px 14px;
+  overflow: hidden;
+}
+.formDialog[open],
+.formView {
+  display: flex;
+  flex-direction: column;
+}
+.formDialog .between {
+  margin: 0 0 10px;
+}
+.formView {
+  min-height: 0;
+  flex: 1;
+  gap: 10px;
+}
+.formTools,
+.formTools > div,
+.formSource {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.formTools {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.formTools [hidden] {
+  display: none;
+}
+.formNames strong {
+  color: var(--green);
+  padding-left: 4px;
+}
+.formTools button {
+  min-width: 38px;
+  min-height: 38px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: #ffffff0c;
+  font-weight: 600;
+}
+.formTools button:hover:enabled {
+  background: #ffffff1c;
+}
+.formTools button:disabled {
+  opacity: 0.34;
+}
+.formTools button[aria-pressed='true'] {
+  background: var(--green);
+  color: #10271c;
+}
+.formPager,
+.formZoom {
+  font-variant-numeric: tabular-nums;
+  font-size: 14px;
+}
+.formPager button,
+.formZoom button:not([data-zoom='0']) {
+  font-size: 22px;
+  line-height: 1;
+}
+.formScroll {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--bg);
+  border-radius: 6px;
+  overflow-anchor: none;
+}
+.formCaption {
+  max-height: 26dvh;
+  overflow: auto;
+  padding: 1px 4px;
+}
+.formCaption b {
+  color: var(--gold);
+}
+.formCaption button {
+  padding: 4px 6px;
+}
+.formSource {
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 0 4px;
+}
+.formSource a {
+  white-space: nowrap;
+}
+@media (max-width: 640px), (max-height: 550px) {
+  .formPreview {
+    padding: 15px;
+    gap: 15px;
+    grid-template-columns: 25% 1fr;
+  }
+  .formPreview strong {
+    font-size: 21px;
+  }
+  dialog.formDialog {
+    width: 100%;
+    height: 100dvh;
+    border-radius: 0;
+    padding: 10px;
+  }
+  .formDialog h2 {
+    font-size: 23px;
+  }
+  .formDialog .between {
+    margin-bottom: 4px;
+  }
+  .formView {
+    gap: 6px;
+  }
+  .formTools {
+    gap: 5px;
+    font-size: 14px;
+  }
+  .formNames {
+    flex-basis: 100%;
+  }
+  .formTools button {
+    padding: 4px 6px;
+    min-width: 33px;
+  }
+  .formCaption {
+    font-size: 15px;
+  }
+  .formSource {
+    font-size: 12px;
+  }
+}
+@media (max-height: 550px) {
+  .formNames {
+    flex-basis: auto;
+  }
+  .formDialog .between {
+    position: absolute;
+    right: 8px;
+    top: 9px;
+  }
+  .formDialog .between h2 {
+    position: absolute;
+    clip-path: inset(100%);
+  }
+  .formTools {
+    margin-right: 44px;
+  }
+}
