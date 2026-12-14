@@ -5,6 +5,7 @@ import businesses from './lessons/part2.js'
 import businessFinal from './lessons/business-final.js'
 import representation from './lessons/part3.js'
 import workshops from './lessons/workshops.js'
+import fullLessons from './lessons/full/index.js'
 import { guide } from './guide.js'
 export const parts = [
   {
@@ -511,6 +512,27 @@ for (const item of [...individuals, ...businesses, ...businessFinal, ...represen
     steps: sections.slice(0, 2), detail: sections.slice(2), example, trap, focus, questions,
     graphic: {title: heading, caption, flow} })
   for (const [term, definition] of vocabulary) terms.push({term, definition, lesson: id})
+}
+// Full lessons (lessons/full) follow the complete lesson template and replace
+// any older lesson with the same id.
+for (const full of fullLessons) {
+  const { id, sources: cited, sections, rules, examples, traps } = full
+  const [part, unit, number] = id.split('.').map(Number)
+  const old = lessons.findIndex(l => l.id === id)
+  if (old !== -1) lessons.splice(old, 1)
+  for (const [key, entry] of Object.entries(cited)) sources[id + '/' + key] = entry
+  const paragraphs = sections.map(s => [s.heading, ...s.body])
+  lessons.push({
+    ...full, part, unit, number, full: true,
+    section: (part === 1 ? 'Unit ' : 'Chapter ') + unit,
+    refs: Object.keys(cited).map(key => id + '/' + key),
+    steps: paragraphs.slice(0, 1), detail: paragraphs.slice(1),
+    rules: { ...rules, rows: rules.rows.map(([rule, value, key]) => [rule, value, id + '/' + key]) },
+    example: examples[0].setup + ' ' + examples[0].answer,
+    trap: traps.map(t => t.text).join(' '),
+    questions: full.questions.map((q, index) => ({ ...q, id: id + '-' + index, lesson: id, cite: id + '/' + q.cite })),
+  })
+  for (const [term, definition] of full.terms) terms.push({term, definition, lesson: id})
 }
 lessons.sort((a,b) => a.part-b.part || a.unit-b.unit || a.number-b.number)
 for (const lesson of lessons) {

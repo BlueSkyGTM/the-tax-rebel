@@ -1,6 +1,7 @@
 import { alternatives, answerOrder, answerLetter, shuffled, selectQuestions } from './practice.js'
 import { visual, visualText, calcResult } from './visuals.js'
 import { formPreview, openForms } from './form-view.js'
+import { fullLessonBody, sourceLink } from './lesson-view.js'
 import { lessonForms } from './forms.js'
 import { prompts, exchange, reviewExchange, withReview } from './tutor.js'
 import {
@@ -145,7 +146,7 @@ function dailyPanel() {
   <p class="questionText">${q.prompt}</p>
   ${
     done
-      ? `<p class="feedback ${q.correct === answer ? 'good' : ''}">${q.correct === answer ? 'Correct!' : 'Answer: ' + q.answers[q.correct] + '.'} ${q.why}</p>${link('study/' + q.lesson, 'Review lesson ' + i('ArrowRight'), 'textLink')}`
+      ? `<p class="feedback ${q.correct === answer ? 'good' : ''}">${q.correct === answer ? 'Correct!' : 'Answer: ' + q.answers[q.correct] + '.'} ${q.why}</p>${q.cite ? '<p class="cite">Source: ' + sourceLink(q.cite) + '</p>' : ''}${link('study/' + q.lesson, 'Review lesson ' + i('ArrowRight'), 'textLink')}`
       : `<div class="answers">${q.answers.map((a, n) => button('daily:' + n, `<b>${'ABCD'[n]}</b>${a}`, 'choice')).join('')}</div>`
   }</section>`
 }
@@ -254,6 +255,7 @@ function tools(l) {
  ${lessonTab === 'notes' ? `<div class="pad"><textarea aria-label="Notes for this lesson" placeholder="What do you want to remember?" id="note">${escape(note(l))}</textarea><div class="between"><small id="saved">Saved on this device</small>${link('notebook', 'Notebook ' + i('ArrowRight'), 'textLink')}</div></div>` : tutor(l)}`
 }
 function lessonBody(l) {
+  if (l.full) return fullLessonBody(l, shortMode)
   const paragraphs = (sections) =>
     sections
       .map(
@@ -280,9 +282,9 @@ function study(l, syncing) {
  <h1>${l.title}</h1><p class="lead">${l.lead}</p>
  <div class="readMode" aria-label="Reading mode">${button('mode:full', 'Full Lesson', '', 'aria-pressed="' + !shortMode + '"')}${button('mode:quick', 'Quick Review', '', 'aria-pressed="' + shortMode + '"')}</div>
  <div id="lessonBody">${lessonBody(l)}</div>
- <div class="callout">${label('Worked Example')}<p>${l.example}</p></div>
+ ${l.full ? '' : `<div class="callout">${label('Worked Example')}<p>${l.example}</p></div>`}
  ${formPreview(l.id)}
- <div class="callout trap">${label('Exam Tip')}<p>${l.trap}</p></div>
+ ${l.full ? '' : `<div class="callout trap">${label('Exam Tip')}<p>${l.trap}</p></div>`}
  ${citations(l)}
  <section class="quick"><h2>Check Your Understanding</h2><p class="prompt">${l.focus}</p><p>Try ${l.questions.length} questions, then check your reasoning against the explanations.</p>${button('start:' + l.id, 'Start quiz ' + i('ArrowRight'), 'primary')}</section>
  <div class="between endLesson">${button('finish', i(finished(l) ? 'CircleCheck' : 'Circle') + (finished(l) ? 'Completed' : 'Mark complete'), 'ghost')}${next && next.part === part ? link('study/' + next.id, 'Next lesson ' + i('ArrowRight'), 'textLink') : link('roadmap', 'View roadmap ' + i('ArrowRight'), 'textLink')}</div>
@@ -513,7 +515,7 @@ function score(s) {
           ok = q.correct === a,
           l = findLesson(q.lesson)
         return `<div class="panel score ${ok ? 'correct' : ''}">${label(j + 1 + ' · ' + (ok ? 'Correct' : 'Review'))}<p class="questionText">${q.prompt}</p><p>Your answer: ${q.answers[a] || 'Skipped'}</p>
-  ${ok ? '' : '<strong>Correct answer: ' + q.answers[q.correct] + '</strong>'}<p>${q.why}</p><div class="actions">${link('study/' + q.lesson, l.title + i('ArrowRight'), 'textLink')}${ok ? '' : button('coach:' + id, i('MessagesSquare') + 'Review With Hints', 'ghost')}</div>${citations(l)}</div>`
+  ${ok ? '' : '<strong>Correct answer: ' + q.answers[q.correct] + '</strong>'}<p>${q.why}</p>${q.cite ? '<p class="cite">Source: ' + sourceLink(q.cite) + '</p>' : ''}<div class="actions">${link('study/' + q.lesson, l.title + i('ArrowRight'), 'textLink')}${ok ? '' : button('coach:' + id, i('MessagesSquare') + 'Review With Hints', 'ghost')}</div>${citations(l)}</div>`
       })
       .join('')
   )
