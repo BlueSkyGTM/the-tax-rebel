@@ -37,3 +37,7 @@ Each run avoids repeated question families. Separate runs can overlap with one a
 - The production build and 23 automated tests passed. The browser script covers every lesson at 360 and 1200 pixels, all 13 client steps, the study plan, form zoom and hints, and all three timed exams. A deliberate miss and skip on scored items gave 83/85 on each part. Results persisted after reload. Filtering returned 15 unscored items and three flagged items.
 - The manifest has 63 documents and 184 rendered pages. The course includes 111 guided stops across 107 lessons. Other lessons use direct reading references. All 353 distinct lesson and form source URLs returned HTTP 200 after redirects on December 24. This establishes reachability at review time. It does not certify every interpretation or guarantee a live document keeps the same edition.
 - Keep the 2025 law cutoff visible. Recheck sources, limits and scenarios before rolling to another cycle. The accuracy review was targeted. A full professional sign-off and learner-outcome study are still outside the evidence collected here.
+
+## Short-answer review
+
+[Blind test, source checks and retest](blind/README.md) covers the three scored outlines, 45 harder questions and the follow-up on 13 revised lessons.

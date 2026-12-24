@@ -1,0 +1,85 @@
+1	direct	partnership	https://www.irs.gov/pub/irs-pdf/f8832.pdf
+2	direct	1065	https://www.irs.gov/pub/irs-pdf/f8832.pdf
+3	direct	8832	https://www.irs.gov/pub/irs-pdf/f8832.pdf
+4	direct	60	https://www.irs.gov/pub/irs-pdf/f8832.pdf
+5	direct	Schedule C	https://www.irs.gov/pub/irs-pdf/f8832.pdf
+6	direct	25000	https://www.irs.gov/pub/irs-prior/p541--2025.pdf
+7	direct	23000	https://www.irs.gov/pub/irs-prior/p541--2025.pdf
+8	direct	27000	https://www.irs.gov/pub/irs-prior/p541--2025.pdf
+9	direct	5000	https://www.irs.gov/pub/irs-prior/p541--2025.pdf
+10	direct	0	https://www.irs.gov/pub/irs-prior/p541--2025.pdf
+11	direct	11000	https://www.irs.gov/pub/irs-prior/i1065sk1--2025.pdf
+12	direct	9000	https://www.irs.gov/pub/irs-prior/i1065sk1--2025.pdf
+13	direct	15000	https://www.irs.gov/pub/irs-prior/i1065sk1--2025.pdf
+14	direct	6000	https://www.irs.gov/pub/irs-prior/i1065sk1--2025.pdf
+15	direct	6198	https://www.irs.gov/pub/irs-prior/i1065sk1--2025.pdf
+16	direct	8582	https://www.irs.gov/pub/irs-prior/i1065sk1--2025.pdf
+17	direct	yes property transferor >=80	https://www.irs.gov/pub/irs-pdf/p542.pdf
+18	direct	32000	https://www.irs.gov/pub/irs-pdf/p542.pdf
+19	direct	32000	https://www.irs.gov/pub/irs-pdf/p542.pdf
+20	inferred	ordinary compensation FMV	https://www.irs.gov/pub/irs-pdf/p542.pdf
+21	void	Stock value unspecified. $48,000 only if stock received is worth $80,000.	https://www.irs.gov/pub/irs-pdf/p542.pdf
+22	direct	7000	https://www.irs.gov/pub/irs-pdf/i7203.pdf
+23	direct	16000	https://www.irs.gov/pub/irs-pdf/i7203.pdf
+24	direct	4000	https://www.irs.gov/pub/irs-pdf/i7203.pdf
+25	direct	0	https://www.irs.gov/pub/irs-pdf/i7203.pdf
+26	direct	7000	https://www.irs.gov/pub/irs-pdf/i7203.pdf
+27	direct	2553	https://www.irs.gov/pub/irs-pdf/i2553.pdf
+28	direct	March 17 2025	https://www.irs.gov/pub/irs-pdf/i2553.pdf
+29	direct	all consent	https://www.irs.gov/pub/irs-pdf/i2553.pdf
+30	direct	built in gains tax	https://www.irs.gov/pub/irs-prior/i1120s--2025.pdf
+31	direct	9000	https://www.irs.gov/pub/irs-pdf/p538.pdf
+32	direct	0	https://www.irs.gov/pub/irs-pdf/p538.pdf
+33	direct	3115	https://www.irs.gov/pub/irs-pdf/p538.pdf
+34	direct	481a	https://www.irs.gov/pub/irs-pdf/p538.pdf
+35	direct	800	https://www.irs.gov/pub/irs-prior/p463--2025.pdf
+36	direct	0	https://www.irs.gov/pub/irs-prior/p463--2025.pdf
+37	direct	25	https://www.irs.gov/pub/irs-prior/p463--2025.pdf
+38	direct	0	https://www.irs.gov/pub/irs-prior/i1120--2025.pdf
+39	direct	2000	https://www.law.cornell.edu/uscode/text/26/195
+40	direct	51000	https://www.law.cornell.edu/uscode/text/26/195
+41	direct	3	https://www.law.cornell.edu/uscode/text/26/195
+42	direct	2850	https://www.law.cornell.edu/uscode/text/26/195
+43	direct	220000	https://www.irs.gov/pub/irs-prior/p946--2025.pdf
+44	direct	220000	https://www.irs.gov/pub/irs-prior/p946--2025.pdf
+45	direct	0	https://www.irs.gov/pub/irs-prior/p946--2025.pdf
+46	direct	88000	https://www.irs.gov/pub/irs-prior/p946--2025.pdf
+47	direct	0	https://www.irs.gov/pub/irs-prior/p946--2025.pdf
+48	direct	45000	https://www.irs.gov/pub/irs-prior/p544--2025.pdf
+49	direct	90000	https://www.irs.gov/pub/irs-prior/p544--2025.pdf
+50	direct	75000	https://www.irs.gov/pub/irs-prior/p544--2025.pdf
+51	direct	15000	https://www.irs.gov/pub/irs-prior/p544--2025.pdf
+52	direct	22000	https://www.irs.gov/pub/irs-prior/p544--2025.pdf
+53	direct	60%	https://www.irs.gov/pub/irs-prior/p537--2025.pdf
+54	direct	18000	https://www.irs.gov/pub/irs-prior/p537--2025.pdf
+55	inferred	12000	https://www.irs.gov/pub/irs-prior/p537--2025.pdf
+56	direct	6252	https://www.irs.gov/pub/irs-prior/p537--2025.pdf
+57	direct	exempt under 18	https://www.irs.gov/pub/irs-prior/p15--2025.pdf
+58	direct	exempt under 21	https://www.irs.gov/pub/irs-prior/p15--2025.pdf
+59	direct	FICA not FUTA	https://www.irs.gov/pub/irs-prior/p15--2025.pdf
+60	direct	both FICA FUTA	https://www.irs.gov/pub/irs-prior/p15--2025.pdf
+61	direct	1099NEC	https://www.irs.gov/pub/irs-prior/i1099mec--2025.pdf
+62	direct	1099MISC box 1	https://www.irs.gov/pub/irs-prior/i1099mec--2025.pdf
+63	direct	none	https://www.irs.gov/pub/irs-prior/i1099mec--2025.pdf
+64	direct	Feb 2 2026	https://www.irs.gov/pub/irs-prior/i1099gi--2025.pdf
+65	inferred	2026	https://www.law.cornell.edu/uscode/text/26/267
+66	inferred	no	https://www.law.cornell.edu/uscode/text/26/267
+67	direct	M1	https://www.irs.gov/pub/irs-prior/i1120--2025.pdf
+68	direct	26000	https://www.irs.gov/pub/irs-prior/i1041--2025.pdf
+69	direct	interest	https://www.irs.gov/pub/irs-prior/i1041--2025.pdf
+70	direct	26000	https://www.irs.gov/pub/irs-prior/i1041--2025.pdf
+71	direct	K1 1041	https://www.irs.gov/pub/irs-prior/i1041--2025.pdf
+72	direct	7000 gain	https://www.irs.gov/pub/irs-pdf/p551.pdf
+73	direct	neither	https://www.irs.gov/pub/irs-pdf/p551.pdf
+74	direct	8000 loss	https://www.irs.gov/pub/irs-pdf/p551.pdf
+75	inferred	6000 LT gain	https://www.irs.gov/pub/irs-pdf/p551.pdf
+76	direct	yes 21 3 of 5 >=750	https://www.irs.gov/pub/irs-prior/p560--2025.pdf
+77	direct	no	https://www.irs.gov/pub/irs-prior/p560--2025.pdf
+78	direct	96	https://www.irs.gov/pub/irs-prior/p560--2025.pdf
+79	direct	28000	https://www.irs.gov/pub/irs-prior/p225--2025.pdf
+80	direct	9000	https://www.irs.gov/pub/irs-prior/p225--2025.pdf
+81	direct	0	https://www.irs.gov/pub/irs-prior/p225--2025.pdf
+82	direct	12000	https://www.irs.gov/pub/irs-prior/p925--2025.pdf
+83	direct	12000	https://www.irs.gov/pub/irs-prior/p925--2025.pdf
+84	direct	0	https://www.irs.gov/pub/irs-prior/p925--2025.pdf
+85	direct	0	https://www.irs.gov/pub/irs-prior/p527--2025.pdf

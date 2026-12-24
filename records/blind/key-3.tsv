@@ -1,0 +1,85 @@
+1	direct	EA	https://www.irs.gov/pub/irs-pdf/p947.pdf
+2	direct	no	https://www.irs.gov/pub/irs-pdf/p947.pdf
+3	direct	none	https://www.irs.gov/pub/irs-pdf/p947.pdf
+4	direct	no	https://www.irs.gov/pub/irs-pdf/p947.pdf
+5	direct	yes family	https://www.irs.gov/pub/irs-pdf/p947.pdf
+6	direct	72	https://www.irs.gov/tax-professionals/faqs-enrolled-agent-continuing-education-requirements
+7	direct	16	https://www.irs.gov/tax-professionals/faqs-enrolled-agent-continuing-education-requirements
+8	direct	2	https://www.irs.gov/tax-professionals/faqs-enrolled-agent-continuing-education-requirements
+9	direct	year one short 1	https://www.irs.gov/tax-professionals/faqs-enrolled-agent-continuing-education-requirements
+10	inferred	PTIN	https://www.irs.gov/tax-professionals/ptin-requirements-for-tax-return-preparers
+11	direct	advise client of error	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+12	direct	consequences	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+13	direct	no	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+14	direct	reasonable inquiries	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+15	direct	good faith reasonable grounds privilege	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+16	direct	each affected	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+17	direct	30 days	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+18	direct	36 months	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+19	direct	cannot represent both	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+20	direct	30 calendar days	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+21	direct	no	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+22	direct	promptly return subject to state law	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+23	direct	OPR	https://www.irs.gov/pub/irs-pdf/pcir230.pdf
+24	direct	2	https://www.irs.gov/pub/irs-drop/rp-23-34.pdf#page=22
+25	direct	1270	https://www.irs.gov/pub/irs-drop/rp-23-34.pdf#page=22
+26	direct	8867	https://www.irs.gov/pub/irs-pdf/i8867.pdf
+27	direct	8821	https://www.irs.gov/pub/irs-pdf/i8821.pdf
+28	direct	2848	https://www.irs.gov/pub/irs-pdf/i2848.pdf
+29	direct	description form period	https://www.irs.gov/pub/irs-pdf/i2848.pdf
+30	direct	not specific	https://www.irs.gov/pub/irs-pdf/i2848.pdf
+31	direct	2	https://www.irs.gov/pub/irs-pdf/i2848.pdf
+32	direct	no	https://www.irs.gov/pub/irs-pdf/i2848.pdf
+33	direct	revokes	https://www.irs.gov/pub/irs-pdf/i2848.pdf
+34	direct	line 6 attach copy	https://www.irs.gov/pub/irs-pdf/i2848.pdf
+35	direct	representative	https://www.irs.gov/pub/irs-pdf/i2848.pdf
+36	direct	CAF number	https://www.irs.gov/pub/irs-pdf/i2848.pdf
+37	direct	no	https://www.irs.gov/pub/irs-pdf/i2848.pdf
+38	direct	wage and income	https://www.irs.gov/individuals/transcript-types-and-ways-to-order-them
+39	direct	account	https://www.irs.gov/individuals/transcript-types-and-ways-to-order-them
+40	direct	record of account	https://www.irs.gov/individuals/transcript-types-and-ways-to-order-them
+41	gap	4506	https://www.irs.gov/pub/irs-pdf/f4506.pdf
+42	direct	433A	https://www.irs.gov/pub/irs-pdf/f433a.pdf
+43	direct	no	https://www.irs.gov/newsroom/understanding-irs-guidance-a-brief-primer
+44	direct	IRC	https://www.irs.gov/newsroom/understanding-irs-guidance-a-brief-primer
+45	direct	Treasury	https://www.irs.gov/newsroom/understanding-irs-guidance-a-brief-primer
+46	direct	effective dates	https://www.irs.gov/newsroom/understanding-irs-guidance-a-brief-primer
+47	direct	April 15 2025	https://www.law.cornell.edu/uscode/text/26/6501
+48	direct	April 15 2028	https://www.law.cornell.edu/uscode/text/26/6501
+49	direct	April 15 2031	https://www.law.cornell.edu/uscode/text/26/6501
+50	direct	none	https://www.law.cornell.edu/uscode/text/26/6501
+51	direct	Aug 1 2035	https://www.irs.gov/pub/irs-pdf/p594.pdf
+52	inferred	seizure vs claim	https://www.irs.gov/pub/irs-pdf/p594.pdf
+53	direct	12153	https://www.irs.gov/pub/irs-pdf/p1660.pdf
+54	direct	30 days	https://www.irs.gov/pub/irs-pdf/p1660.pdf
+55	direct	equivalent	https://www.irs.gov/pub/irs-pdf/p1660.pdf
+56	direct	Tax Court review of determination	https://www.irs.gov/pub/irs-pdf/p1660.pdf
+57	direct	CAP	https://www.irs.gov/pub/irs-pdf/p1660.pdf
+58	direct	9465	https://www.irs.gov/pub/irs-pdf/p594.pdf
+59	direct	currently not collectible	https://www.irs.gov/pub/irs-pdf/p594.pdf
+60	direct	no	https://www.irs.gov/pub/irs-pdf/p594.pdf
+61	direct	doubt as to collectibility	https://www.irs.gov/pub/irs-pdf/f656b.pdf
+62	gap	656	https://www.irs.gov/pub/irs-pdf/f656b.pdf
+63	direct	2400	https://www.irs.gov/pub/irs-pdf/f656b.pdf
+64	direct	small case	https://www.irs.gov/pub/irs-pdf/p556.pdf
+65	direct	12203	https://www.irs.gov/pub/irs-pdf/p556.pdf
+66	direct	formal written	https://www.irs.gov/pub/irs-pdf/p556.pdf
+67	direct	90 days	https://www.irs.gov/pub/irs-pdf/p556.pdf
+68	direct	150 days	https://www.irs.gov/pub/irs-pdf/p556.pdf
+69	inferred	no	https://www.irs.gov/pub/irs-pdf/p556.pdf
+70	direct	Tax Court	https://www.irs.gov/pub/irs-pdf/p556.pdf
+71	gap	none	https://www.law.cornell.edu/uscode/text/26/7463
+72	direct	ERO	https://www.irs.gov/pub/irs-pdf/p1345.pdf
+73	direct	transmitter	https://www.irs.gov/pub/irs-pdf/p1345.pdf
+74	direct	EFIN	https://www.irs.gov/pub/irs-pdf/p1345.pdf
+75	direct	8879	https://www.irs.gov/pub/irs-pdf/f8879.pdf
+76	direct	before	https://www.irs.gov/pub/irs-pdf/f8879.pdf
+77	inferred	May 12 2029	https://www.irs.gov/pub/irs-pdf/f8879.pdf
+78	direct	accepted acknowledgement	https://www.irs.gov/pub/irs-pdf/p1345.pdf
+79	gap	5	https://www.irs.gov/irm/part3/irm_03-042-005r
+80	direct	8453	https://www.irs.gov/pub/irs-prior/f8453--2025.pdf
+81	direct	3 business days	https://www.irs.gov/pub/irs-prior/f8453--2025.pdf
+82	direct	independent known channel	https://www.irs.gov/tax-professionals/data-breach-and-tax-professionals
+83	direct	local Stakeholder Liaison	https://www.irs.gov/tax-professionals/data-breach-and-tax-professionals
+84	direct	June 30 2026	https://www.law.cornell.edu/cfr/text/26/1.6060-1
+85	direct	June 30 2029	https://www.law.cornell.edu/cfr/text/26/1.6060-1

@@ -1,0 +1,45 @@
+1	direct	no	https://www.irs.gov/pub/irs-prior/p501--2025.pdf#page=4
+2	inferred	yes	https://www.irs.gov/pub/irs-prior/p501--2025.pdf#page=4
+3	direct	3450	https://www.irs.gov/pub/irs-prior/p501--2025.pdf#page=4
+4	gap	900	https://www.irs.gov/pub/irs-prior/f2441--2025.pdf#page=1
+5	gap	870	https://www.irs.gov/pub/irs-prior/f2441--2025.pdf#page=1
+6	gap	250	https://www.irs.gov/pub/irs-prior/i2441--2025.pdf#page=4
+7	gap	1250	https://www.irs.gov/pub/irs-prior/f8863--2025.pdf
+8	direct	0	https://www.irs.gov/pub/irs-prior/f8863--2025.pdf
+9	gap	120th	https://www.irs.gov/pub/irs-prior/p590b--2025.pdf#page=27
+10	gap	7000	https://www.irs.gov/pub/irs-prior/p590b--2025.pdf#page=27
+11	gap	9000	https://www.irs.gov/pub/irs-prior/p590b--2025.pdf#page=27
+12	gap	no only 47 further	https://www.irs.gov/pub/irs-prior/p523--2025.pdf#page=6
+13	gap	62	https://www.irs.gov/pub/irs-prior/p523--2025.pdf#page=6
+14	gap	lump sum election	https://www.irs.gov/pub/irs-prior/p915--2025.pdf#page=11
+15	gap	2025	https://www.irs.gov/pub/irs-prior/p915--2025.pdf#page=11
+16	direct	half year exactly 40	https://www.irs.gov/pub/irs-prior/p946--2025.pdf
+17	direct	mid quarter	https://www.irs.gov/pub/irs-prior/p946--2025.pdf
+18	gap	2050	https://www.irs.gov/pub/irs-prior/p946--2025.pdf#page=73
+19	direct	120000	https://www.irs.gov/pub/irs-prior/p537--2025.pdf#page=6
+20	direct	7500	https://www.irs.gov/pub/irs-prior/p537--2025.pdf#page=6
+21	direct	15000	https://www.irs.gov/pub/irs-prior/p537--2025.pdf#page=6
+22	direct	24000	https://www.irs.gov/pub/irs-prior/p537--2025.pdf#page=6
+23	direct	yes over 100 at least as much	https://www.irs.gov/pub/irs-prior/p925--2025.pdf#page=7
+24	direct	no	https://www.irs.gov/pub/irs-prior/p925--2025.pdf#page=7
+25	direct	no	https://www.irs.gov/pub/irs-prior/p925--2025.pdf#page=7
+26	direct	no seven days	https://www.irs.gov/pub/irs-prior/p925--2025.pdf#page=5
+27	direct	350000	https://www.irs.gov/pub/irs-prior/p560--2025.pdf
+28	direct	70000	https://www.irs.gov/pub/irs-prior/p560--2025.pdf
+29	direct	52500	https://www.irs.gov/pub/irs-prior/p560--2025.pdf
+30	gap	return due incl extensions	https://www.irs.gov/pub/irs-prior/p560--2025.pdf
+31	direct	2028	https://www.irs.gov/pub/irs-pdf/i2848.pdf#page=4
+32	gap	date of death	https://www.irs.gov/pub/irs-pdf/i2848.pdf#page=4
+33	gap	plan number	https://www.irs.gov/pub/irs-pdf/i2848.pdf#page=4
+34	direct	line 4	https://www.irs.gov/pub/irs-pdf/i2848.pdf#page=4
+35	gap	9423	https://www.irs.gov/pub/irs-pdf/p1660.pdf#page=3
+36	gap	Wednesday	https://www.irs.gov/pub/irs-pdf/p1660.pdf#page=3
+37	gap	Thursday	https://www.irs.gov/pub/irs-pdf/p1660.pdf#page=3
+38	gap	2	https://www.irs.gov/pub/irs-pdf/p1660.pdf#page=3
+39	gap	4	https://www.irs.gov/pub/irs-pdf/p1660.pdf#page=3
+40	gap	10	https://www.irs.gov/pub/irs-pdf/p1660.pdf#page=3
+41	direct	June 3 2029	https://www.irs.gov/pub/irs-pdf/i8867.pdf#page=6
+42	direct	Apr 15 2029	https://www.irs.gov/pub/irs-pdf/i8867.pdf#page=6
+43	direct	May 2 2029	https://www.irs.gov/pub/irs-pdf/i8867.pdf#page=6
+44	direct	April 26	https://www.irs.gov/pub/irs-pdf/p1345.pdf#page=29
+45	direct	April 16 rejection notification	https://www.irs.gov/pub/irs-pdf/p1345.pdf#page=29

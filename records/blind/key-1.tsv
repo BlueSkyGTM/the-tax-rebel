@@ -1,0 +1,85 @@
+1	direct	no under 15750	https://www.irs.gov/pub/irs-prior/p501--2025.pdf
+2	direct	file equality	https://www.irs.gov/pub/irs-prior/p501--2025.pdf
+3	direct	17750	https://www.irs.gov/pub/irs-prior/p501--2025.pdf
+4	direct	file SE trigger	https://www.irs.gov/pub/irs-prior/p501--2025.pdf
+5	direct	Oct 15 2026	https://www.irs.gov/pub/irs-prior/p501--2025.pdf
+6	direct	Apr 15 2026	https://www.irs.gov/pub/irs-prior/p501--2025.pdf
+7	direct	yes below 5200	https://www.irs.gov/pub/irs-prior/p501--2025.pdf
+8	inferred	HOH parent	https://www.irs.gov/pub/irs-prior/p501--2025.pdf
+9	direct	single not under 5200	https://www.irs.gov/pub/irs-prior/p501--2025.pdf
+10	direct	single	https://www.irs.gov/pub/irs-prior/p501--2025.pdf
+11	direct	185	https://www.irs.gov/pub/irs-prior/p519--2025.pdf
+12	direct	resident	https://www.irs.gov/pub/irs-prior/p519--2025.pdf
+13	inferred	nonresident fails 31 despite 195	https://www.irs.gov/pub/irs-prior/p519--2025.pdf
+14	direct	8840	https://www.irs.gov/pub/irs-prior/p519--2025.pdf
+15	direct	39000	https://www.irs.gov/pub/irs-prior/p915--2025.pdf#page=16
+16	direct	8750	https://www.irs.gov/pub/irs-prior/p915--2025.pdf#page=16
+17	direct	13600	https://www.irs.gov/pub/irs-prior/p915--2025.pdf#page=16
+18	direct	0	https://www.irs.gov/pub/irs-prior/p915--2025.pdf#page=16
+19	direct	6a	https://www.irs.gov/pub/irs-prior/p915--2025.pdf#page=16
+20	direct	1800	https://www.irs.gov/pub/irs-prior/p550--2025.pdf
+21	direct	4500	https://www.irs.gov/pub/irs-prior/p550--2025.pdf
+22	direct	3000	https://www.irs.gov/pub/irs-prior/p550--2025.pdf
+23	direct	4800	https://www.irs.gov/pub/irs-prior/p550--2025.pdf
+24	inferred	permanent loss no IRA basis addition	https://www.irs.gov/pub/irs-drop/rr-08-05.pdf
+25	direct	280000	https://www.irs.gov/pub/irs-prior/p523--2025.pdf
+26	direct	30000	https://www.irs.gov/pub/irs-prior/p523--2025.pdf
+27	direct	125000	https://www.irs.gov/pub/irs-prior/p523--2025.pdf
+28	direct	1099-S	https://www.irs.gov/pub/irs-prior/p523--2025.pdf
+29	direct	1400	https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf
+30	inferred	350 long term capital loss	https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf
+31	direct	1400	https://www.irs.gov/pub/irs-prior/i1040gi--2025.pdf
+32	direct	3500	https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf
+33	direct	40000	https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf
+34	direct	20000 SALT	https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf
+35	direct	no choose instead	https://www.irs.gov/pub/irs-prior/i1040sca--2025.pdf
+36	direct	3500	https://www.irs.gov/pub/irs-prior/p970--2025.pdf
+37	direct	2375	https://www.irs.gov/pub/irs-prior/p970--2025.pdf
+38	direct	950	https://www.irs.gov/pub/irs-prior/p970--2025.pdf
+39	direct	600 LLC	https://www.irs.gov/pub/irs-prior/p970--2025.pdf
+40	direct	no	https://www.irs.gov/pub/irs-prior/p970--2025.pdf
+41	direct	14800	https://www.irs.gov/pub/irs-prior/i8995--2025.pdf
+42	direct	11000	https://www.irs.gov/pub/irs-prior/i8995--2025.pdf
+43	direct	13000	https://www.irs.gov/pub/irs-prior/i8995--2025.pdf
+44	direct	8995	https://www.irs.gov/pub/irs-prior/i8995--2025.pdf
+45	direct	3000	https://www.irs.gov/pub/irs-prior/p503--2025.pdf
+46	direct	600	https://www.irs.gov/pub/irs-prior/p503--2025.pdf
+47	direct	1000	https://www.irs.gov/pub/irs-prior/p503--2025.pdf
+48	direct	2441	https://www.irs.gov/pub/irs-prior/p503--2025.pdf
+49	direct	18470	https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf
+50	direct	6100	https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf
+51	direct	18470	https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf
+52	direct	1292.03	https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf
+53	direct	646	https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf
+54	direct	270	https://www.irs.gov/pub/irs-prior/i8959--2025.pdf
+55	direct	0	https://www.irs.gov/pub/irs-prior/i8959--2025.pdf
+56	direct	836	https://www.irs.gov/pub/irs-prior/i8960--2025.pdf
+57	direct	380	https://www.irs.gov/pub/irs-prior/i8960--2025.pdf
+58	direct	8959	https://www.irs.gov/pub/irs-prior/i8959--2025.pdf
+59	direct	22000	https://www.irs.gov/pub/irs-prior/p505--2025.pdf
+60	direct	23400	https://www.irs.gov/pub/irs-prior/p505--2025.pdf
+61	direct	4000	https://www.irs.gov/pub/irs-prior/p505--2025.pdf
+62	direct	1000	https://www.irs.gov/pub/irs-prior/p505--2025.pdf
+63	direct	Sep 15 2025	https://www.irs.gov/pub/irs-prior/p505--2025.pdf
+64	direct	injured 8379	https://www.irs.gov/pub/irs-pdf/f8379.pdf
+65	direct	8857	https://www.irs.gov/pub/irs-pdf/p971.pdf
+66	direct	2 years	https://www.irs.gov/pub/irs-pdf/p971.pdf
+67	direct	no	https://www.irs.gov/pub/irs-pdf/p971.pdf
+68	direct	W4	https://www.irs.gov/pub/irs-prior/fw4--2025.pdf
+69	direct	4c	https://www.irs.gov/pub/irs-prior/fw4--2025.pdf
+70	direct	spread evenly	https://www.irs.gov/pub/irs-prior/f2210--2025.pdf
+71	inferred	2210	https://www.irs.gov/pub/irs-prior/f2210--2025.pdf
+72	direct	3 years	https://www.irs.gov/pub/irs-prior/p17--2025.pdf
+73	direct	6 years	https://www.irs.gov/pub/irs-prior/p17--2025.pdf
+74	direct	7 years	https://www.irs.gov/pub/irs-prior/p17--2025.pdf
+75	direct	15000	https://www.irs.gov/pub/irs-prior/i709--2025.pdf
+76	direct	709	https://www.irs.gov/pub/irs-prior/i709--2025.pdf
+77	direct	0	https://www.irs.gov/pub/irs-prior/i709--2025.pdf
+78	direct	0	https://www.irs.gov/pub/irs-prior/i709--2025.pdf
+79	direct	FBAR FinCEN114	https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar
+80	direct	no below both	https://www.irs.gov/pub/irs-pdf/i8938.pdf
+81	direct	8938	https://www.irs.gov/pub/irs-pdf/i8938.pdf
+82	direct	Oct 15 2026	https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar
+83	direct	1040X	https://www.irs.gov/pub/irs-pdf/i1040x.pdf
+84	direct	June 1 2027	https://www.irs.gov/pub/irs-pdf/i1040x.pdf
+85	direct	June 2025 only	https://www.irs.gov/pub/irs-pdf/i1040x.pdf
