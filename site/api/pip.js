@@ -66,12 +66,16 @@ export default async function pip(req, res) {
   )
     return send(403, { error: 'Open Pip from the course.' })
   if (!allow(req.headers['x-real-ip'] || 'local')) return send(429, { error: 'Try again shortly.' })
-  const unavailable = () => send(503, { error: 'Use the lesson guide.' })
+  const unavailable = (reason) => {
+    // Never log chats, credentials, or provider response bodies.
+    console.warn('Pip fallback', reason)
+    send(503, { error: 'Use the lesson guide.' })
+  }
   try {
     const messages = prepare(req.body)
     if (!messages) return send(400, { error: 'Check the lesson and message.' })
     const token = req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN
-    if (!token) return unavailable()
+    if (!token) return unavailable('identity')
     const signal = AbortSignal.timeout(20000)
     const models = await fetch(gateway + '/models', { signal })
     const pricing = (await models.json()).data.find((entry) => entry.id === model)?.pricing
@@ -81,19 +85,20 @@ export default async function pip(req, res) {
       !('output' in pricing) ||
       !Object.values(pricing).every((v) => v === '0' || v === 0)
     )
-      return unavailable()
+      return unavailable('model-price')
     const upstream = await fetch(gateway + '/chat/completions', {
       method: 'POST',
       headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
       signal,
       body: JSON.stringify({ model, messages, max_tokens: 1400, temperature: 0.3 }),
     })
-    if (!upstream.ok) return unavailable()
-    const reply = (await upstream.json()).choices?.[0]?.message?.content
+    if (!upstream.ok) return unavailable('gateway-' + upstream.status)
+    const choice = (await upstream.json()).choices?.[0]
+    const reply = choice?.message?.content
     if (typeof reply !== 'string' || !reply.trim() || reply.includes('<think>'))
-      return unavailable()
+      return unavailable(choice?.finish_reason==='length'?'length':'empty')
     return send(200, { reply: reply.trim().slice(0, 1600) })
-  } catch {
-    return unavailable()
+  } catch (error) {
+    return unavailable(error.name==='TimeoutError'?'timeout':'service')
   }
 }
