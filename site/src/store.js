@@ -44,6 +44,7 @@ export function dailyKey(date = new Date()) {
 export const remaining = (quiz, now = Date.now()) =>
   quiz.end ? Math.max(0, Math.ceil((quiz.end - now) / 1000)) : null
 export function grade(quiz, lookup) {
-  const right = quiz.ids.filter((id) => lookup(id).correct === quiz.answers[id]).length
-  return { right, total: quiz.ids.length, percent: Math.round((right * 100) / quiz.ids.length) }
+  const ids = quiz.ids.filter((id) => !quiz.unscored?.includes(id))
+  const right = ids.filter((id) => lookup(id).correct === quiz.answers[id]).length
+  return { right, total: ids.length, percent: Math.round((right * 100) / ids.length) }
 }

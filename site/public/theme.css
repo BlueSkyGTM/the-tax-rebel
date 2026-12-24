@@ -910,6 +910,10 @@ textarea {
   display: block;
 }
 #notice.error {
+  position: static;
+  transform: none;
+  align-self: center;
+  margin: 8px;
   background: #433427;
   border-color: var(--gold);
 }
@@ -1232,8 +1236,13 @@ textarea {
   .bottom svg {
     width: 15px;
   }
-  .searchDialog .lessonRow span {
-    display: none;
+  .searchDialog .lessonRow {
+    overflow-wrap: anywhere;
+    gap: 7px;
+  }
+  .searchDialog .lessonRow > span {
+    flex: none;
+    font-size: 12px;
   }
   .pad .between {
     flex-wrap: wrap;
@@ -1820,4 +1829,155 @@ dialog.formDialog {
   .formTools {
     margin-right: 44px;
   }
+}
+
+/* Study plans, domain feedback and client cases */
+#planDate,
+#caseWork input {
+  background: #111116;
+  border: 1px solid #ffffff30;
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: var(--fg);
+  font-size: 16px;
+  min-width: 0;
+}
+#planDate:focus,
+#caseWork input:focus {
+  border-color: var(--green);
+}
+.planSummary {
+  margin-bottom: 24px;
+}
+.planSummary .textLink {
+  margin-top: 18px;
+}
+.planSummary h2 {
+  margin-top: 10px;
+}
+.domain {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 20px 0;
+}
+.domain span {
+  color: var(--muted);
+}
+.domain a {
+  flex-basis: 100%;
+  font-size: 15px;
+}
+.case {
+  max-width: 860px;
+}
+.caseTabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 26px 0;
+}
+.caseTabs button {
+  border-radius: 8px;
+  border: 1px solid var(--rule);
+  padding: 10px 14px;
+  font-size: 15px;
+}
+.caseTabs .on {
+  background: var(--gold);
+  color: var(--bg);
+}
+#caseWork h1 {
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.12;
+  margin: 12px 0 28px;
+}
+#caseWork h2 {
+  line-height: 1.28;
+  margin: 12px 0;
+}
+#caseWork .facts {
+  background: #82e0b110;
+  border-left: 3px solid var(--green);
+  padding: 16px 22px;
+  line-height: 1.65;
+  margin-bottom: 22px;
+}
+#caseWork .actions {
+  margin-top: 20px;
+}
+#caseWork input,
+#caseWork select {
+  flex: 1 1 220px;
+  max-width: 100%;
+}
+#caseWork .source,
+#caseWork small {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+#caseWork .source a {
+  color: var(--green);
+}
+#caseWork details {
+  border-bottom: 1px solid var(--rule);
+  padding: 14px 0;
+}
+#feedback:not(:empty) {
+  margin-top: 20px;
+}
+#feedback .ok strong {
+  color: var(--green);
+}
+#feedback .try strong {
+  color: var(--gold);
+}
+#caseWork :is(h1, h2):focus {
+  outline: none;
+}
+#caseWork .between {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+@media (max-width: 600px) {
+  .caseTabs button {
+    flex: 1;
+    padding: 8px;
+    font-size: 13px;
+  }
+  .practiceOptions label {
+    min-width: 100%;
+  }
+  .history small {
+    white-space: nowrap;
+  }
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.recovery {
+  border-top: 1px solid var(--rule);
+  margin-top: 16px;
+  padding-top: 12px;
+  font-size: 14px;
+  color: var(--gold);
+}
+.recovery p {
+  max-height: 20vh;
+  overflow: auto;
+  margin: 8px 0;
+  color: var(--fg);
+}
+.recovery button {
+  margin: 4px 10px 4px 0;
+}
+.pad .between {
+  flex-wrap: wrap;
 }

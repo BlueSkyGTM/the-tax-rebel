@@ -1,8 +1,8 @@
 # The Tax Rebel: An Enrolled Agent Blueprint
 
-A free, self-paced course in development for the Enrolled Agent Special Enrollment Examination (SEE).
+A free, self-paced course for the 2026–27 Enrolled Agent Special Enrollment Examination (SEE) using tax year 2025.
 
-**Local pilot** · The roadmap covers all three parts. Nine lessons offer full readings, quick reviews and original study visuals, including the seven topics in Part 1’s opening unit. The remaining chapters are marked as planned. Practice sets draw from 27 original questions and 14 additional scenarios across five of those questions.
+All 39 modules have lessons. The release includes 137 lessons with worked self-checks, 427 original practice questions, 27 alternate scenarios and three guided client cases. The [review records](records/README.md) describe the five audits, sources, decisions and limitations.
 
 ## Run Locally
 
@@ -16,11 +16,11 @@ npm start --prefix site
 
 Open [the local course](http://127.0.0.1:4317/). Keep using the same address and browser profile to retain your progress. The server only exposes the built files under `site/dist`.
 
-Progress, notes, saved lessons, guided study hints, quiz sessions, attempt history and missed questions are stored in this browser. Clearing site data removes them. Sign-in, cross-device sync and live AI tutoring are planned. No API keys are required for this version.
+Study plans, case progress, notes, saved lessons, guided study hints, quiz sessions, attempt history and missed questions are stored in this browser. Clearing site data removes them. Study hints are written into the course. No API keys are required for this version.
 
 ## How You'll Study
 
-Work through an example and try the three-question quiz at the end of a lesson. After submission, review the explanations and follow links to the supporting IRS guidance. A missed question enters the review queue. Correct answers on scheduled reviews advance through intervals of 1, 3, 7 and 14 days. Another miss restarts the sequence.
+Choose a part, target date and weekly pace in Roadmap. Work through each example and answer the self-check before opening its solution. Then take the lesson quiz. After submission, review the explanations and follow links to the supporting IRS guidance. A missed question enters the review queue. Correct answers on scheduled reviews advance through intervals of 1, 3, 7 and 14 days. Another miss restarts the sequence.
 
 | Part | Focus | Example question |
 | --- | --- | --- |
@@ -28,13 +28,13 @@ Work through an example and try the three-question quiz at the end of a lesson. 
 | 2 · Businesses | Business entities, expenses, basis and distributions | How does a distribution affect a partner’s basis? |
 | 3 · Representation, Practices and Procedures | Practice before the IRS, authorizations, examinations and appeals | What can a representative do under a given authorization? |
 
-Use Quick Quiz for five questions or Timed Practice for ten questions at exam pace. Custom sets let you choose a part and length. New sets favor unseen material and rotate scenarios. Answer choices stay in the same order when you resume. Scheduled reviews bring back the exact question you missed. The timer continues when you leave the page. Results are raw practice scores. Full simulated exams are planned.
+Use Quick Quiz for five questions or Timed Practice for ten questions at exam pace. Custom sets let you choose a part and length. New sets favor unseen material and rotate scenarios. Answer choices stay in the same order when you resume. Scheduled reviews bring back the exact question you missed. The timer continues when you leave the page. Results are raw practice scores. Each part has a repeatable 100-question practice exam with 85 scored items, a 210-minute clock and optional breaks after questions 34 and 67. The simulations draw from the same bank as quizzes. Review the scored breakdown and filter by missed, flagged or unscored items. First-attempt statistics use the earliest submitted answer or skip in each family.
 
 ## Guided IRS Forms
 
 Select a form after the worked example to enlarge the highlighted field, zoom, compare related forms or open the original IRS PDF. These are read-only previews of public blank forms. Study hints use the lesson, form, PDF page and highlighted area. No tax information is collected. A form hint is saved to the local Notebook when opened.
 
-The edition manifest in `site/src/form-editions.json` pins the source URL, page count and original PDF checksum. For each cycle, confirm the exam cutoff, verify the edition and review all field references in `site/src/forms.js`. Pages are rendered with Poppler at 216 dpi and stored as lossless WebP files under `site/public/forms`. The build copies only the listed pages. The guided text covers selected fields, not every line of the form.
+The edition manifest in `site/src/form-editions.json` pins the source URL, page count and original PDF checksum. For each cycle, confirm the exam cutoff, verify the edition and review the field references in `site/src/forms.js` and `site/src/form-guides.json`. Pages are rendered with Poppler at 216 dpi and stored as lossless WebP files under `site/public/forms`. The build copies only the listed pages. The guided text covers selected fields, not every line of the form.
 
 ## Sources and Scope
 
@@ -47,3 +47,7 @@ Initial study references for the 2026–2027 cycle, all by Richard D. Edward (20
 - *Enrolled Agent Exam Study Guide, Part 3 – Representation*
 
 This independent study project is for exam preparation. It has no affiliation with the IRS.
+
+## Browser Verification
+
+With the local course running on port 4317 and Playwright with Chromium available, run `node tests/browser.cjs`. If Playwright is installed elsewhere, set `PLAYWRIGHT_PATH` to the package directory. The script uses a clean browser context and checks both display widths, lesson routes, study plans, cases, form zoom and hints, exam breaks, saved answers and score filters. The regular `npm test --prefix site` suite does not require a browser.
