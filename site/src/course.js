@@ -5,6 +5,7 @@ import businesses from './lessons/part2.js'
 import businessFinal from './lessons/business-final.js'
 import representation from './lessons/part3.js'
 import workshops from './lessons/workshops.js'
+import completion from './lessons/completion.js'
 import { guide } from './guide.js'
 export const parts = [
   {
@@ -495,7 +496,7 @@ const pilot = [...lessons]
 const terms = []
 for (const [key, entry] of Object.entries(study.catalog)) sources['map/' + key] = entry
 export const moduleFor = l => study.modules[l.part + '.' + l.unit]
-for (const item of [...individuals, ...businesses, ...businessFinal, ...representation, ...workshops]) {
+for (const item of [...individuals, ...businesses, ...businessFinal, ...representation, ...workshops, ...completion]) {
   const [id, title, lead, recall, sections, [heading, caption, ...flow], example, trap, focus, checks, vocabulary, citations = []] = item
   const [part, unit, number] = id.split('.').map(Number)
   const section = (part === 1 ? 'Unit ' : 'Chapter ') + unit

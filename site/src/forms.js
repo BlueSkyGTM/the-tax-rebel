@@ -2,7 +2,9 @@
 // including the IRS cover notice on Form 8832. Regions are percentages [x, y, width, height].
 import editions from './form-editions.json' with { type: 'json' }
 
+import guides from './form-guides.json' with { type: 'json' }
 const documents = {
+  ...guides.documents,
   f4868: [
     'Form 4868',
     'Extension of Time to File',
@@ -97,6 +99,7 @@ const documents = {
 }
 
 const lessons = {
+  ...guides.lessons,
   '1.1.1': [
     [
       'f4868',

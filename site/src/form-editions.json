@@ -58,5 +58,323 @@
     "url": "https://www.irs.gov/pub/irs-pdf/f8821.pdf",
     "pages": 1,
     "sha256": "8c9561c2059c30866d8e80e8db85e3847d68e6fa74cebf4062d6dadca372799c"
+  },
+  {
+    "id": "f1040sb",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040sb--2025.pdf",
+    "pages": 1,
+    "sha256": "dd1ec3719954532bd219343d81385a2ada3c8e9573fc755a3893f1fbbecc63e2"
+  },
+  {
+    "id": "f1040se",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040se--2025.pdf",
+    "pages": 2,
+    "sha256": "c5e2c8fa0ec5ee9153a0167734df634afe0ea8bb8483040766e5f4b1b12780f3"
+  },
+  {
+    "id": "f8949",
+    "url": "https://www.irs.gov/pub/irs-prior/f8949--2025.pdf",
+    "pages": 2,
+    "sha256": "274513891e4e281d11e14286f14b9df724c24b6030fca0f0681da64fb2e7f525"
+  },
+  {
+    "id": "f1040s1",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040s1--2025.pdf",
+    "pages": 2,
+    "sha256": "8dafec719f6a4716c259a2bdaca546d9bb9e262d1eabef885fe116a7327458fa"
+  },
+  {
+    "id": "f8995",
+    "url": "https://www.irs.gov/pub/irs-prior/f8995--2025.pdf",
+    "pages": 1,
+    "sha256": "55380ad230303e1586ce97f0f224265b8337ad18c9204f0fb7325e95a76b5cde"
+  },
+  {
+    "id": "f1040s8",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040s8--2025.pdf",
+    "pages": 2,
+    "sha256": "6936462d67e2309d14a795aa0b88ef613cc6d79617431cfda3a2edf44aea52db"
+  },
+  {
+    "id": "f8863",
+    "url": "https://www.irs.gov/pub/irs-prior/f8863--2025.pdf",
+    "pages": 2,
+    "sha256": "a251a1cfbd613d5dd81646b276b1cc3562d7efb8bed969491eada7c8eb0d8e00"
+  },
+  {
+    "id": "f1040s3",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040s3--2025.pdf",
+    "pages": 1,
+    "sha256": "008cfd3fe3ebd0860452069b90fd0a3d53dda6dd8a5d870278370aa899a63f82"
+  },
+  {
+    "id": "f8615",
+    "url": "https://www.irs.gov/pub/irs-prior/f8615--2025.pdf",
+    "pages": 1,
+    "sha256": "f1a9ce61a62faa917fd9a565805de69bf132313a6070010dfd77cfb2ca3bcb57"
+  },
+  {
+    "id": "f6251",
+    "url": "https://www.irs.gov/pub/irs-prior/f6251--2025.pdf",
+    "pages": 2,
+    "sha256": "6995bfd29c6fe1b80fdc396c9c4796c7cef58a966070db0346721eae815fea3f"
+  },
+  {
+    "id": "f1040sse",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040sse--2025.pdf",
+    "pages": 2,
+    "sha256": "05bc2b3e1dfca65d8c6fc6d652af4fa3736e953c6575d6e9f82590484677d347"
+  },
+  {
+    "id": "f8960",
+    "url": "https://www.irs.gov/pub/irs-prior/f8960--2025.pdf",
+    "pages": 1,
+    "sha256": "9b323b7166b5845a776f781b8c82eef94ccd998354e88fc33a1051c3b3789731"
+  },
+  {
+    "id": "f1040s2",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040s2--2025.pdf",
+    "pages": 2,
+    "sha256": "64d867b683334cfc533993e37ccb0d143449ec29428a78206be2e4de333941e8"
+  },
+  {
+    "id": "f2210",
+    "url": "https://www.irs.gov/pub/irs-prior/f2210--2025.pdf",
+    "pages": 3,
+    "sha256": "6899ce672648b280bf00ab47200f1b0fbf40368cfbf137df507b945b8577159a"
+  },
+  {
+    "id": "f4506t",
+    "url": "https://www.irs.gov/pub/irs-pdf/f4506t.pdf",
+    "pages": 2,
+    "sha256": "4de7303eee766f31deb9afbb66aa538e8e04909d31307c494b328e69fbbe634e"
+  },
+  {
+    "id": "f8379",
+    "url": "https://www.irs.gov/pub/irs-pdf/f8379.pdf",
+    "pages": 2,
+    "sha256": "a9a780781fbcf664a0140254d70d603b6f59e8619420a3bdffd015b8f71a9bd3"
+  },
+  {
+    "id": "f706",
+    "url": "https://www.irs.gov/pub/irs-prior/f706--2025.pdf",
+    "pages": 5,
+    "sha256": "7cd9b5370e1eb29f89916a00fe4fd762b13f3244926a4d1d0818385e1415885d"
+  },
+  {
+    "id": "f709",
+    "url": "https://www.irs.gov/pub/irs-prior/f709--2025.pdf",
+    "pages": 10,
+    "sha256": "e84d666fa09fccceaac3c5408e4b0fab8528efa8122fb528e8fbe43d2a6273dc"
+  },
+  {
+    "id": "f2555",
+    "url": "https://www.irs.gov/pub/irs-prior/f2555--2025.pdf",
+    "pages": 3,
+    "sha256": "979a90f0f83723a43f7ae8600f38892d5b8e9d85683d357c7c5e4282654fad6a"
+  },
+  {
+    "id": "f8938",
+    "url": "https://www.irs.gov/pub/irs-prior/f8938--2021.pdf",
+    "pages": 2,
+    "sha256": "841fe09a3999c44080ef33f0e476aed45acc8c9e60f034ffdb7f27cf969601ef"
+  },
+  {
+    "id": "f1040x",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040x--2025.pdf",
+    "pages": 2,
+    "sha256": "e4d8d7df37209218d0d63d06e988004306365354873481726e93916accf3013e"
+  },
+  {
+    "id": "fss4",
+    "url": "https://www.irs.gov/pub/irs-prior/fss4--2025.pdf",
+    "pages": 2,
+    "sha256": "23d295529950b05979596cf58d559db6c433a4ec852407b1820265c117cb3ca2"
+  },
+  {
+    "id": "f1040sc",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040sc--2025.pdf",
+    "pages": 2,
+    "sha256": "ddf401dbe060467d39f90ad2abf645df1de31512821a150dc68a3882bbf19716"
+  },
+  {
+    "id": "f8829",
+    "url": "https://www.irs.gov/pub/irs-prior/f8829--2025.pdf",
+    "pages": 1,
+    "sha256": "994834c9eeacdb371f5d75e8ed272bda6e9fd601898af57670b6b2c47665890b"
+  },
+  {
+    "id": "f1065sk1",
+    "url": "https://www.irs.gov/pub/irs-prior/f1065sk1--2025.pdf",
+    "pages": 1,
+    "sha256": "66098d4d48537ce2dac1f093d6351567957896e5843d8c524823b380068f6547"
+  },
+  {
+    "id": "f1120",
+    "url": "https://www.irs.gov/pub/irs-prior/f1120--2025.pdf",
+    "pages": 6,
+    "sha256": "016c7fb4042a565c23a98014b17019af7ddc89e3260dd3f926b84d6688b7be6e"
+  },
+  {
+    "id": "f1120s",
+    "url": "https://www.irs.gov/pub/irs-prior/f1120s--2025.pdf",
+    "pages": 5,
+    "sha256": "c4b7cae7f2283a2e3225523ea001a710109fee34aad909461421025b287cd18d"
+  },
+  {
+    "id": "f7203",
+    "url": "https://www.irs.gov/pub/irs-pdf/f7203.pdf",
+    "pages": 2,
+    "sha256": "e138560a8c5d591f1619544cbf189658e6d4540e13e9b3726b6fcd653cb2ad1d"
+  },
+  {
+    "id": "f3115",
+    "url": "https://www.irs.gov/pub/irs-pdf/f3115.pdf",
+    "pages": 8,
+    "sha256": "cdfcb43e61467926acab03c5da3d7c21111c35b0e6208ee183b4fe2de636cd2c"
+  },
+  {
+    "id": "f4562",
+    "url": "https://www.irs.gov/pub/irs-prior/f4562--2025.pdf",
+    "pages": 3,
+    "sha256": "c05f9d1f5e26b1b21e18b0a13adbbcd3d568bb9f3ca53bd7bba7c795c7799b4a"
+  },
+  {
+    "id": "f8990",
+    "url": "https://www.irs.gov/pub/irs-prior/f8990--2025.pdf",
+    "pages": 3,
+    "sha256": "60eb4a9747a67b859d3b286b21dc678e5a53ef481db38abca7de65f1cef7eaf5"
+  },
+  {
+    "id": "f3800",
+    "url": "https://www.irs.gov/pub/irs-prior/f3800--2025.pdf",
+    "pages": 9,
+    "sha256": "cdfb169a69206370955214883611058e5d31ec89542e14cb7dccebdb7feef555"
+  },
+  {
+    "id": "f4797",
+    "url": "https://www.irs.gov/pub/irs-prior/f4797--2025.pdf",
+    "pages": 2,
+    "sha256": "e8ab787f2caab6a5f22894e4d13585afafaefcbc59428b70e590a84ea8cf9b54"
+  },
+  {
+    "id": "f6252",
+    "url": "https://www.irs.gov/pub/irs-prior/f6252--2025.pdf",
+    "pages": 4,
+    "sha256": "b2d42f3194dc715cc6c3e6ee3d168b5b8fb5cff6afd169940cf93d34a17e6a77"
+  },
+  {
+    "id": "fss8",
+    "url": "https://www.irs.gov/pub/irs-pdf/fss8.pdf",
+    "pages": 5,
+    "sha256": "0c85294053e719d1776b306e297858365da8ef9128d2fc79aa4fc680ef7c4fcc"
+  },
+  {
+    "id": "f941",
+    "url": "https://www.irs.gov/pub/irs-prior/f941--2025.pdf",
+    "pages": 3,
+    "sha256": "efe78a2db0487f66ab233aae0d63b1179c36d15505bc1ed053682320a2a76b62"
+  },
+  {
+    "id": "fw9",
+    "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+    "pages": 6,
+    "sha256": "2d420cbb4123dcf1fb82595b2359cfbb5d81f00b9df9d359fcc7af361d093f53"
+  },
+  {
+    "id": "f1041",
+    "url": "https://www.irs.gov/pub/irs-prior/f1041--2025.pdf",
+    "pages": 3,
+    "sha256": "95540fbdb580102735b89866554bb0b556d37f3e6c8781c677c8398db7908c10"
+  },
+  {
+    "id": "f8554",
+    "url": "https://www.irs.gov/pub/irs-pdf/f8554.pdf",
+    "pages": 3,
+    "sha256": "667e4f4b9b0c16413a57d417d09d44f10adffd134149e4da2c8e553f18d8d046"
+  },
+  {
+    "id": "f23",
+    "url": "https://www.irs.gov/pub/irs-pdf/f23.pdf",
+    "pages": 3,
+    "sha256": "1bc9e43e19a30a63d8aacef90254e98fdb3688b71770851c5f294e33f2174707"
+  },
+  {
+    "id": "f6118",
+    "url": "https://www.irs.gov/pub/irs-pdf/f6118.pdf",
+    "pages": 2,
+    "sha256": "fe86bf18b5685a2bea55db2f4c3d9f42f90d7c958dd9e45f0c24b1b397907a44"
+  },
+  {
+    "id": "f433f",
+    "url": "https://www.irs.gov/pub/irs-pdf/f433f.pdf",
+    "pages": 4,
+    "sha256": "93b5a738c4f5c58a0bf190a75ae0e76a27711b0f288781a60fe65abcaf26214b"
+  },
+  {
+    "id": "f8275",
+    "url": "https://www.irs.gov/pub/irs-pdf/f8275.pdf",
+    "pages": 2,
+    "sha256": "9b4b82e3d0dd4eceac81eec700573481be91cfafc4d7f7e9796fd4dcec5fa164"
+  },
+  {
+    "id": "f911",
+    "url": "https://www.irs.gov/pub/irs-prior/f911--082025.pdf",
+    "pages": 4,
+    "sha256": "b9adc28e6ca66e2dac49f341c60e61a401e52fe854fa8df6b45a515e686d8865"
+  },
+  {
+    "id": "f8995a",
+    "url": "https://www.irs.gov/pub/irs-prior/f8995a--2025.pdf",
+    "pages": 2,
+    "sha256": "3362db81b8ef60cfaa93354858c6c92bac16e63984be0805c6479d272a6ec9aa"
+  },
+  {
+    "id": "f5305sep",
+    "url": "https://www.irs.gov/pub/irs-pdf/f5305sep.pdf",
+    "pages": 2,
+    "sha256": "c40f41f11edcc16a6b100ea1df53643d75c08a37753dc0844770865f0643aaca"
+  },
+  {
+    "id": "f5304sim",
+    "url": "https://www.irs.gov/pub/irs-pdf/f5304sim.pdf",
+    "pages": 6,
+    "sha256": "bba87cb85ba9e99aa1521fe2b0bc5828c53e3c25523ad142b1172c072a7736fc"
+  },
+  {
+    "id": "f1040sf",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040sf--2025.pdf",
+    "pages": 2,
+    "sha256": "c6f7f19e1a4f5729515b2ac4604a06e0c2215043fdf94ad0f914f76396d7ec09"
+  },
+  {
+    "id": "f1040sj",
+    "url": "https://www.irs.gov/pub/irs-prior/f1040sj--2025.pdf",
+    "pages": 2,
+    "sha256": "5c888d02d8f12d997a6f3bcfc07896e28a6914f99b5732610619d60e49dc821f"
+  },
+  {
+    "id": "f12153",
+    "url": "https://www.irs.gov/pub/irs-pdf/f12153.pdf",
+    "pages": 4,
+    "sha256": "1d50cb9fd716fc90c2c5bbdc31c64ea81499a669ec6ef72aaf17b010167c9a1c"
+  },
+  {
+    "id": "f9465",
+    "url": "https://www.irs.gov/pub/irs-prior/f9465--2020.pdf",
+    "pages": 2,
+    "sha256": "512b4947b71ab0e391e500c573fb73669c0079ac0925a0d455bc2a9094548217"
+  },
+  {
+    "id": "f12203",
+    "url": "https://www.irs.gov/pub/irs-pdf/f12203.pdf",
+    "pages": 2,
+    "sha256": "d92c150891917f10eaadd51be9a92af9e9963f8a62c45313639cb6d28f586319"
+  },
+  {
+    "id": "f8879",
+    "url": "https://www.irs.gov/pub/irs-prior/f8879--2021.pdf",
+    "pages": 2,
+    "sha256": "f6c6ef51c0cb91f6f2e805818c755281e8485f768e6999c272ed1e06e9504fea"
   }
 ]
