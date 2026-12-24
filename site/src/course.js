@@ -1,3 +1,6 @@
+import businessCases from './lessons/business-cases.js'
+import individualCases from './lessons/individual-cases.js'
+import records from './lessons/records.js'
 import coverage from './lessons/coverage.js'
 import { alternatives } from './practice.js'
 import study from './study-map.json' with { type: 'json' }
@@ -500,7 +503,7 @@ const terms = [
 ]
 for (const [key, entry] of Object.entries(study.catalog)) sources['map/' + key] = entry
 export const moduleFor = l => study.modules[l.part + '.' + l.unit]
-for (const item of [...individuals, ...businesses, ...businessFinal, ...representation, ...workshops, ...completion, ...coverage]) {
+for (const item of [...individuals, ...businesses, ...businessFinal, ...representation, ...workshops, ...completion, ...coverage, ...records, ...individualCases, ...businessCases]) {
   const [id, title, lead, recall, sections, [heading, caption, ...flow], example, trap, focus, checks, vocabulary, citations = []] = item
   const [part, unit, number] = id.split('.').map(Number)
   const section = (part === 1 ? 'Unit ' : 'Chapter ') + unit

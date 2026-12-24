@@ -23,4 +23,16 @@ The 11 supplemental lessons retain all prior identifiers. Each has a worked case
 
 ## Residual work
 
-Additional depth would help with foreign pensions, publicly traded partnership dispositions, employee stock purchase plans, nonresident itemized deductions, family partnerships, controlled groups, employer health coverage, plan nondiscrimination and prohibited transactions, abusive trusts, farm depreciation and preparer employee records under section 6060. The additions introduce selected rules on complex international reporting and interest adjustments. They do not provide an exhaustive international filing matrix or a daily interest calculation. Check current IRS landing pages against the 2025 cutoff before reusing examples for another cycle.
+The [business follow-up](02-business.md) covers family partnerships, controlled groups, employer health coverage, plan testing, prohibited transactions and farm depreciation. Lessons 2.19.3 and 3.10.7 add trust arrangements and preparer records. See the [release review](README.md) for sources. The additions introduce selected rules on complex international reporting and interest adjustments. They do not provide an exhaustive international filing matrix or a daily interest calculation. Check current IRS landing pages against the 2025 cutoff before reusing examples for another cycle.
+
+
+## Follow-up on Individuals
+
+Added four lessons, four solved changes of facts and twelve graded questions. All nine IRS links in these lessons returned HTTP 200 when checked. Treaty examples assume the facts stated. Actual pension treatment requires the treaty in force for the countries and year involved.
+
+| Lesson | PSI topic and new exercise | Official guidance |
+| --- | --- | --- |
+| 1.2.14 | 2B12. Reconcile a net foreign pension deposit to gross dollars, verify recoverable cost and separate refundable withholding from potential foreign credit. | [Foreign pensions](https://www.irs.gov/businesses/the-taxation-of-foreign-pension-and-annuity-distributions), [currency conversion](https://www.irs.gov/individuals/international-taxpayers/yearly-average-currency-exchange-rates), [qualifying foreign taxes](https://www.irs.gov/individuals/international-taxpayers/foreign-taxes-that-qualify-for-the-foreign-tax-credit) |
+| 1.2.15 | 2C5. Keep separate PTP loss records, reconcile liabilities and ordinary gain to proceeds, and compare a complete sale with retaining one unit. | [2025 Schedule K-1 instructions](https://www.irs.gov/pub/irs-prior/i1065sk1--2025.pdf), [Publication 541](https://www.irs.gov/publications/p541) |
+| 1.2.16 | 2C8. Compare qualifying and early ESPP sales using the same prices. Both results reconcile to $800 total gain before character is allocated. | [Publication 525](https://www.irs.gov/publications/p525), [Form 3922](https://www.irs.gov/forms-pubs/about-form-3922) |
+| 1.3.8 | 3A7. Use the nonresident Schedule A, keep separately taxed income apart and test the U.S.–India treaty exception. | [Form 1040-NR instructions](https://www.irs.gov/instructions/i1040nr), [Publication 519](https://www.irs.gov/publications/p519) |
