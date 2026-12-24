@@ -16,7 +16,7 @@ npm start --prefix site
 
 Open [the local course](http://127.0.0.1:4317/). Keep using the same address and browser profile to retain your progress. The server only exposes the built files under `site/dist`.
 
-Study plans, case progress, notes, saved lessons, guided study hints, quiz sessions, attempt history and missed questions are stored in this browser. Clearing site data removes them. Study hints are written into the course. No API keys are required for this version.
+Study plans, case progress, notes, highlights, saved lessons, saved Pip replies, quiz sessions, attempt history and missed questions are stored in this browser. Clearing site data removes them. Open Notes from the lesson toolbar, or select text within a paragraph to highlight it. Click an underlined term for its definition. Sources offers a starting reference and direct form links. Additional chapter sources stay collapsed.
 
 ## How You'll Study
 
@@ -32,9 +32,17 @@ Use Quick Quiz for five questions or Timed Practice for ten questions at exam pa
 
 ## Guided IRS Forms
 
-Select a form after the worked example to enlarge the highlighted field, zoom, compare related forms or open the original IRS PDF. These are read-only previews of public blank forms. Study hints use the lesson, form, PDF page and highlighted area. No tax information is collected. A form hint is saved to the local Notebook when opened.
+Open form practice after a worked example. Read the highlighted area and choose an answer below it. You can retry, ask Pip about that field, zoom the read-only blank form or open the original PDF. The 111 form decisions do not affect exam scores.
 
 The edition manifest in `site/src/form-editions.json` pins the source URL, page count and original PDF checksum. For each cycle, confirm the exam cutoff, verify the edition and review the field references in `site/src/forms.js` and `site/src/form-guides.json`. Pages are rendered with Poppler at 216 dpi and stored as lossless WebP files under `site/public/forms`. The build copies only the listed pages. The guided text covers selected fields, not every line of the form.
+
+## Ask Pip
+
+Hints, worked examples, quizzes and lesson lookup run locally. Save a reply explicitly to keep it in the Notebook. The conversation itself is held in page memory. Do not submit personal data or real client details. Use the cited source to check any AI response.
+
+For typed questions Pip checks for an already available browser language model. When unavailable, the hosted site uses `site/api/pip.js` to rebuild context from public lesson IDs and recent chat. The plain local static server does not run Vercel Functions. When AI is unavailable, Pip returns a labeled passage or hint from the course.
+
+For hosted AI, configure `OPENROUTER_API_KEY` as a production secret in The Tax Rebel’s Vercel project and redeploy. Pip uses the free router. Without that setting the handler checks for an eligible zero-priced model through Vercel AI Gateway. See [the reader review](records/06-reader.md) for the verification boundary.
 
 ## Sources and Scope
 

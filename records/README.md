@@ -10,6 +10,8 @@ The [pre-audit checkpoint](https://github.com/BlueSkyGTM/the-tax-rebel/tree/cour
 | [4 · Learnability](04-learnability.md) | Provide a solution to each self-check and vary the facts on selected repeat attempts. |
 | [5 · Bloat, accessibility and storage](05-bloat.md) | Keep large form assets on demand. Preserve conflicting drafts and keyboard position. |
 
+The [subsequent reader review](06-reader.md) covers the new lesson layout, Pip, grouped sources and interactive form decisions.
+
 ## Recovery and editorial choices
 
 After the interruption, JavaScript syntax checks passed but only 55 of 114 self-check answers were present. The planned 11 gap lessons and five written records were absent. Comparing exported IDs with the actual course exposed the incomplete work. The release tests compare every solution key with the lesson IDs.

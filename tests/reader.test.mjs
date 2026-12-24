@@ -5,7 +5,8 @@ import { tasks } from '../site/src/form-tasks.js'
 import { lessonForms } from '../site/src/forms.js'
 import { readingList } from '../site/src/reader.js'
 import { pipRequest, localHelp } from '../site/src/pip.js'
-import pip, { prepare } from '../site/api/pip.js'
+import pip from '../site/api/pip.js'
+import { prepare } from '../site/src/pip-context.js'
 
 test('one task per guided stop with a real choice and an explanation', () => {
   const ids = lessons.flatMap((l) =>

@@ -18,7 +18,7 @@ await build({
   minify: true,
   legalComments: 'eof',
 })
-for (const name of ['index.html', 'theme.css']) await copyFile('public/' + name, 'dist/' + name)
+for (const name of ['index.html', 'theme.css', 'reader.css']) await copyFile('public/' + name, 'dist/' + name)
 for (const family of ['source-serif-4', 'dm-sans']) {
   const base = 'node_modules/@fontsource-variable/' + family
   for (const style of family === 'dm-sans' ? ['normal'] : ['normal', 'italic']) {

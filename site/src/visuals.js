@@ -17,7 +17,13 @@ export function calcResult(values) {
   const { total, currentPass, weightedPass } = result
   const score = currentPass && weightedPass ? 'Both day tests met' : 'Day tests incomplete'
   const condition = (ok, text) =>
-    '<span class="' + (ok ? 'pass' : 'fail') + '">' + (ok ? 'Met' : 'Below') + ' · ' + text + '</span>'
+    '<span class="' +
+    (ok ? 'pass' : 'fail') +
+    '">' +
+    (ok ? 'Met' : 'Below') +
+    ' · ' +
+    text +
+    '</span>'
   return `<div class="dayTotal"><strong>${number.format(total)} weighted days</strong><b>${score}</b></div>
  <div class="dayBar" aria-hidden="true"><span style="width:${Math.min((total / 183) * 100, 100)}%"></span></div>
  <div class="dayTotal">${condition(currentPass, '31 current-year days')}${condition(weightedPass, '183 weighted days')}</div>`
@@ -32,9 +38,7 @@ export function visual(g) {
   let body
   if (g.calculator) body = calculator()
   else if (g.flow)
-    body = `<div class="flow">
-<div role="group" aria-label="Choose a scenario">${g.flow.map(([label], idx) => `<button type="button" data-act="branch:${idx}" aria-controls="branchResult" aria-pressed="${idx === 0}">${label}</button>`).join('')}</div>
-<div id="branchResult" aria-live="polite">${g.flow[0][1]}</div></div>`
+    return `<div class="flow"><p>${g.caption}</p><dl aria-label="${g.title}">${g.flow.map(([name, why]) => '<div><dt>' + name + '</dt><dd>' + why + '</dd></div>').join('')}</dl></div>`
   else
     body = `<table class="${g.head.length === 3 ? 'compare' : 'pairs'}" aria-labelledby="graphicTitle"><thead><tr>${g.head.map((v) => '<th scope="col">' + v + '</th>').join('')}</tr></thead><tbody>${g.rows.map(([key, ...cells]) => '<tr><th scope="row">' + key + '</th>' + cells.map((v, idx) => '<td data-caption="' + g.head[idx + 1] + '">' + v + '</td>').join('') + '</tr>').join('')}</tbody></table>`
   return `<figure class="visual"><figcaption id="graphicTitle">${g.title}</figcaption>${body}<p>${g.caption}</p></figure>`

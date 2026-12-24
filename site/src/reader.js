@@ -105,6 +105,7 @@ export function readingList(l) {
   add('primary', title, doc ? lead + '#page=' + doc.focus.page : lead, detail)
   for (const f of forms)
     add('forms', f.name, f.url + '#page=' + f.focus.page, f.title + ' · ' + f.focus.location)
+  if (pinned && lead !== url) add('more', title + ' · Web edition', url)
   for (const key of l.refs) {
     if (key === first) continue
     add(key.startsWith('map/') || grouped.lesson.length >= 2 ? 'more' : 'lesson', ...source(key))

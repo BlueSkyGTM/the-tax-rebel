@@ -1,3 +1,6 @@
+import { highlights } from './highlights.js'
+import { readingList, references, chapterLinks, annotate } from './reader.js'
+import { openPip } from './pip.js'
 import { studyPlan, practiceTools, connections } from './study-tools.js'
 import { domains, exam, lockSection, continueSection, localDay } from './exams.js'
 import { mountCase } from './cases.js'
@@ -6,7 +9,7 @@ import { alternatives, answerOrder, answerLetter, shuffled, selectQuestions } fr
 import { visual, visualText, calcResult } from './visuals.js'
 import { formPreview, openForms } from './form-view.js'
 import { lessonForms } from './forms.js'
-import { prompts, exchange, reviewExchange, withReview } from './tutor.js'
+import { exchange, reviewExchange, withReview } from './tutor.js'
 import {
   createIcons,
   BookOpen,
@@ -35,16 +38,7 @@ import {
   Map,
   Maximize2,
 } from 'lucide'
-import {
-  parts,
-  lessons,
-  questions,
-  moduleFor,
-  source,
-  findLesson,
-  question,
-  glossary,
-} from './course.js'
+import { parts, lessons, questions, findLesson, question, glossary } from './course.js'
 import { createStore, dailyKey, reviewAfter, remaining, grade } from './store.js'
 const icons = {
   BookOpen,
@@ -135,8 +129,7 @@ let part = 1,
   opened = 0,
   route = '',
   param = '',
-  timer,
-  lessonTab = 'notes'
+  timer
 const tabs = [
   ['course', 'Course', 'BookOpen'],
   ['roadmap', 'Roadmap', 'Map'],
@@ -252,22 +245,8 @@ function roadmap() {
   )
 }
 function citations(l) {
-  return `<details class="refs"><summary>Sources and Further Reading</summary><p>${source('map/' + moduleFor(l).primary)[0]} · ${moduleFor(l).locator}</p>${l.refs
-    .map((key) => {
-      const [name, url] = source(key)
-      return (
-        '<a rel="noopener noreferrer" target="_blank" href="' +
-        url +
-        '">' +
-        (url.startsWith('https://www.irs.gov/')
-          ? 'IRS · '
-          : new URL(url).hostname.replace(/^www\./, '') + ' · ') +
-        name +
-        i('ExternalLink') +
-        '</a>'
-      )
-    })
-    .join('')}</details>`
+  const top = readingList(l).primary[0]
+  return `<details class="refs"><summary>Sources · ${top.name}</summary>${references(l)}</details>`
 }
 function transcript(l) {
   return get('guide:' + l.id, [])
@@ -277,12 +256,53 @@ function transcript(l) {
     })
     .join('')
 }
-function tutor(l) {
+let stopHighlights
+const clips = (l) => get('highlights:' + l.id, [])
+function clipList(l, editable = false) {
+  const rows = clips(l)
+  return rows.length
+    ? '<div class="savedClips"><h3>Highlights</h3>' +
+        rows
+          .map(
+            (c, i) =>
+              '<blockquote>' +
+              escape(c.text) +
+              (editable ? button('unclip:' + i, 'Remove', 'textLink') : '') +
+              '</blockquote>',
+          )
+          .join('') +
+        '</div>'
+    : ''
+}
+function bindHighlights(l) {
+  stopHighlights?.()
+  stopHighlights = highlights($('.reading article'), l, {
+    read: () => clips(l),
+    save: (rows) => set('highlights:' + l.id, rows),
+    ask: (ctx) => showPip(l, ctx),
+    notify: message,
+  })
+}
+function showNotes(l) {
   const log = get('guide:' + l.id, [])
-  return `<div class="chat"><p>Choose a prompt for a guided review. These hints come from this lesson and are saved in your Notebook.</p>
- ${transcript(l)}
- ${prompts.map((s, n) => button('guide:' + n, s, 'chip')).join('')}
- ${log.length ? button('clearGuide', 'Clear review', 'textLink') : ''}</div>`
+  modal(
+    'Lesson notes',
+    `<small>${l.id} · ${l.title}</small>${notePanel(l)}${clipList(l, true)}
+ ${log.length ? '<details class="refs"><summary>Saved hints and replies (' + log.length + ')</summary>' + transcript(l) + button('clearGuide', 'Clear hints', 'textLink') + '</details>' : ''}`,
+    'drawer notesDrawer',
+  )
+  $('#note').focus()
+}
+function showPip(l, context = {}) {
+  openPip(l, context, {
+    modal,
+    read: () => get('guide:' + l.id, []),
+    save: (entry) => set('guide:' + l.id, withReview(get('guide:' + l.id, []), entry)),
+    returnForm: () => showForm(l, context.form, context.solved),
+  })
+}
+function showForm(l, initial, previous) {
+  openForms(l.id, modal, (f, solved) => showPip(l, { form: f.id, solved }), initial, previous)
 }
 // Keep stale edits separate from a newer note in another tab.
 const draft = (l) => get('draft:' + l.id)
@@ -305,23 +325,20 @@ function refreshNotes(l) {
   paint()
   $('#note').focus()
 }
-function tools(l) {
-  return `<div class="switch">${button('tab:notes', i('PencilLine') + 'Notes', lessonTab === 'notes' ? 'chosen' : '', 'aria-pressed="' + (lessonTab === 'notes') + '"')}${button('tab:guide', i('MessagesSquare') + 'Study Hints', lessonTab === 'guide' ? 'chosen' : '', 'aria-pressed="' + (lessonTab === 'guide') + '"')}</div>
- ${lessonTab === 'notes' ? notePanel(l) : tutor(l)}`
-}
 function lessonBody(l) {
-  const paragraphs = (sections) =>
-    sections
-      .map(
-        ([heading, ...copy]) =>
-          '<h2>' + heading + '</h2>' + copy.map((text) => '<p>' + text + '</p>').join(''),
-      )
-      .join('')
+  const sections = [...l.steps, ...l.detail]
+  const text = sections
+    .map(
+      ([heading, ...copy], idx) =>
+        `<section class="lessonSection" data-section="${idx}"><h2>${heading}</h2>${copy.map((s) => '<p>' + s + '</p>').join('')}</section>`,
+    )
+    .join('')
   return (
-    `<p class="takeaway" ${shortMode ? '' : 'hidden'}>${l.recall}</p>` +
-    `<div class="fullText" ${shortMode ? 'hidden' : ''}>${paragraphs(l.steps.slice(0, 1))}</div>` +
-    visual(l.graphic) +
-    `<div class="fullText" ${shortMode ? 'hidden' : ''}>${paragraphs([...l.steps.slice(1), ...l.detail])}</div>`
+    `<div class="fullText" ${shortMode ? 'hidden' : ''}>${text}</div>
+ <div class="takeaway" ${shortMode ? '' : 'hidden'}><h2>Key rule</h2><p>${l.recall}</p><h2>Watch for</h2><p>${l.trap}</p></div>` +
+    (l.graphic.flow
+      ? `<details class="comparison" ${shortMode ? 'open' : ''}><summary>${l.graphic.title}</summary>${visual(l.graphic)}</details>`
+      : visual(l.graphic))
   )
 }
 let shortMode = false
@@ -329,39 +346,60 @@ function study(l, syncing) {
   if (!syncing && get('last') !== l.id) set('last', l.id)
   part = l.part
   opened = l.unit - 1
-  const next = lessons[lessons.indexOf(l) + 1]
-  return `<div class="crumb">${link('course', i('ArrowLeft') + 'Course')} / Part ${part} / ${sectionName(part)} ${l.unit} ${button('toNotes', i('PencilLine') + 'Notes', 'toNotes')}</div>
+  const idx = lessons.indexOf(l),
+    prev = lessons[idx - 1],
+    next = lessons[idx + 1]
+  const minutes = Math.max(
+    1,
+    Math.ceil(
+      [l.lead, ...l.steps.flat(), ...l.detail.flat(), l.example].join(' ').split(/\s+/).length /
+        210,
+    ),
+  )
+  return `<div class="readerTools">
+   ${link('course', i('ArrowLeft') + '<span>Course</span>', 'readerBack')}
+   ${button('mark', i('Bookmark') + `<span>${marked(l) ? 'Saved' : 'Save'}</span>`, 'markLesson', 'aria-label="Save lesson" aria-pressed="' + marked(l) + '"')}
+   ${button('resources', i('LibraryBig') + 'Sources')}
+   ${button('toNotes', i('PencilLine') + 'Notes' + (draft(l) != null ? ' •' : ''))}
+   ${button('pip', i('MessagesSquare') + 'Ask Pip', 'pipToggle')}
+ </div>
  <div class="reading"><article>
- <div class="between">${label('Lesson ' + l.unit + '.' + l.number + ' &nbsp; · &nbsp; Tax Year 2025')}${button('mark', i('Bookmark') + (marked(l) ? 'Saved' : 'Save lesson'), 'textLink')}</div>
- <h1>${l.title}</h1><p class="lead">${l.lead}</p>
- <div class="readMode" aria-label="Reading mode">${button('mode:full', 'Full Lesson', '', 'aria-pressed="' + !shortMode + '"')}${button('mode:quick', 'Quick Review', '', 'aria-pressed="' + shortMode + '"')}</div>
+ <div class="chapterLine">${label('Part ' + l.part + ' · ' + sectionName(l.part) + ' ' + l.unit)}${chapterLinks(l, finished)}</div>
+ <h1>${l.title}</h1>
+ <div class="readerMeta"><small>Tax year 2025 · ${minutes} min read</small><div class="readMode" aria-label="Reading mode">${button('mode:full', 'Full lesson', '', 'aria-pressed="' + !shortMode + '"')}${button('mode:quick', 'Quick review', '', 'aria-pressed="' + shortMode + '"')}</div></div>
+ <p class="lead">${l.lead}</p>
  <div id="lessonBody">${lessonBody(l)}</div>
- <div class="callout">${label('Worked Example')}<p>${l.example}</p></div>
+ <section class="example"><h2>Worked example</h2><p>${l.example}</p></section>
  ${formPreview(l.id)}
- <div class="callout trap">${label('Exam Tip')}<p>${l.trap}</p></div>
- ${citations(l)}${connections(l)}
- <section class="quick"><h2>Check Your Understanding</h2><p class="prompt">${l.focus}</p>${solutions[l.id] ? `<details class="refs"><summary>Check my reasoning</summary><p>${solutions[l.id]}</p></details>` : ''}<p>Try ${l.questions.length} questions, then review the explanations for each choice you made.</p>${button('start:' + l.id, 'Start quiz ' + i('ArrowRight'), 'primary')}</section>
- <div class="between endLesson">${button('finish', i(finished(l) ? 'CircleCheck' : 'Circle') + (finished(l) ? 'Completed' : 'Mark complete'), 'ghost')}${next && next.part === part ? link('study/' + next.id, 'Next lesson ' + i('ArrowRight'), 'textLink') : link('roadmap', 'View roadmap ' + i('ArrowRight'), 'textLink')}</div>
- </article><aside>${tools(l)}</aside></div>`
+ <section class="quick"><h2>Check yourself</h2><p class="prompt">${l.focus}</p><details class="solution"><summary>Check my reasoning</summary><p>${solutions[l.id]}</p></details>
+ <div class="between">${button('start:' + l.id, 'Start quiz · ' + l.questions.length + ' questions ' + i('ArrowRight'), 'primary')}${button('finish', i(finished(l) ? 'CircleCheck' : 'Circle') + (finished(l) ? 'Completed' : 'Mark complete'), 'textLink')}</div></section>
+ ${connections(l)}
+ <div class="between endLesson">${prev && prev.part === part ? link('study/' + prev.id, i('ChevronLeft') + 'Previous lesson', 'textLink') : link('roadmap', 'Roadmap', 'textLink')}${next && next.part === part ? link('study/' + next.id, 'Next lesson ' + i('ChevronRight'), 'textLink') : link('practice', 'Practice ' + i('ArrowRight'), 'textLink')}</div>
+ </article></div>`
 }
 function notebook() {
   const saved = lessons.filter(
-    (l) => marked(l) || note(l).trim() || draft(l) != null || get('guide:' + l.id, []).length,
+    (l) =>
+      marked(l) ||
+      clips(l).length ||
+      note(l).trim() ||
+      draft(l) != null ||
+      get('guide:' + l.id, []).length,
   )
   return (
     title(
       'Personal Study',
       'Notebook',
-      'Your saved lessons, notes and guided reviews on this device.',
+      'Your saved lessons, notes, highlights and Pip replies on this device.',
     ) +
     (saved.length
       ? saved
           .map(
             (l) =>
-              `<section class="panel">${label('Part ' + l.part + ' · Lesson ' + l.unit + '.' + l.number)}<h2>${link('study/' + l.id, l.title)}</h2>${draft(l) != null ? '<p>Open this lesson to review a conflicting draft.</p>' : ''}${note(l) ? '<p class="memo">' + escape(note(l)) + '</p>' : ''}${get('guide:' + l.id, []).length ? '<details class="refs"><summary>' + plural(get('guide:' + l.id).length, 'Saved Study Hint') + '</summary>' + transcript(l) + '</details>' : ''}${link('study/' + l.id, 'Open lesson ' + i('ArrowRight'), 'textLink')}</section>`,
+              `<section class="panel">${label('Part ' + l.part + ' · Lesson ' + l.unit + '.' + l.number)}<h2>${link('study/' + l.id, l.title)}</h2>${clipList(l)}${draft(l) != null ? '<p>Open this lesson to review a conflicting draft.</p>' : ''}${note(l) ? '<p class="memo">' + escape(note(l)) + '</p>' : ''}${get('guide:' + l.id, []).length ? '<details class="refs"><summary>' + plural(get('guide:' + l.id).length, 'Saved Study Hint') + '</summary>' + transcript(l) + '</details>' : ''}${link('study/' + l.id, 'Open lesson ' + i('ArrowRight'), 'textLink')}</section>`,
           )
           .join('')
-      : `<div class="panel"><h2>Your First Note Starts in a Lesson</h2><p>Type in the Notes panel or choose Save lesson. Both will bring the lesson here.</p>${link('study/' + (get('last') || lessons[0].id), 'Open lesson ' + i('ArrowRight'), 'primary')}</div>`) +
+      : `<div class="panel"><h2>Your First Note Starts in a Lesson</h2><p>Open Notes in a lesson, highlight a passage or save the lesson. Both will bring the lesson here.</p>${link('study/' + (get('last') || lessons[0].id), 'Open lesson ' + i('ArrowRight'), 'primary')}</div>`) +
     missed()
   )
 }
@@ -400,6 +438,7 @@ function results(q) {
           l.focus,
           note(l),
           draft(l),
+          ...clips(l).map((c) => c.text),
         ].join(' '),
         q,
       ),
@@ -652,7 +691,7 @@ function score(s) {
           ok = q.correct === a,
           l = findLesson(q.lesson)
         return `<div data-result="${ok ? 'right' : 'miss'} ${s.flags?.[id] ? 'flag' : ''} ${s.unscored?.includes(id) ? 'extra' : ''}" class="panel score ${ok ? 'correct' : ''}">${label(j + 1 + (s.flags?.[id] ? ' · Flagged' : '') + (s.unscored?.includes(id) ? ' · Unscored' : '') + ' · ' + (ok ? 'Correct' : 'Review'))}<p class="questionText">${q.prompt}</p><p>Your answer: ${q.answers[a] || 'Skipped'}</p>
-  ${ok ? '' : '<strong>Correct answer: ' + q.answers[q.correct] + '</strong>'}<p>${q.why}</p><div class="actions">${link('study/' + q.lesson, l.title + i('ArrowRight'), 'textLink')}${ok ? '' : button('coach:' + id, i('MessagesSquare') + 'Review With Hints', 'ghost')}</div>${citations(l)}</div>`
+  ${ok ? '' : '<strong>Correct answer: ' + q.answers[q.correct] + '</strong>'}<p>${q.why}</p><div class="actions">${link('study/' + q.lesson, l.title + i('ArrowRight'), 'textLink')}${ok ? '' : button('coach:' + id, i('MessagesSquare') + 'Review with Pip', 'ghost')}</div>${citations(l)}</div>`
       })
       .join('')
   )
@@ -668,7 +707,6 @@ function render(scroll = true, syncing = false) {
   clearInterval(timer)
   if (dialog.open) dialog.close()
   ;[route, param] = location.hash.slice(1).split('/')
-  if (scroll) lessonTab = location.hash.endsWith('/hints') ? 'guide' : 'notes'
   const l = findLesson(param)
   const s = get('test')
   displayedTest = JSON.stringify(s)
@@ -701,6 +739,12 @@ function render(scroll = true, syncing = false) {
       ? 'The Tax Rebel · An Enrolled Agent Blueprint'
       : (route === 'study' ? l.title : route[0].toUpperCase() + route.slice(1)) + ' · The Tax Rebel'
   if ($('#caseWork')) mountCase($('#caseWork'), Number(param) - 1, { get, set, modal, temporary })
+  stopHighlights?.()
+  stopHighlights = null
+  if (route === 'study') {
+    annotate($('#lessonBody'))
+    bindHighlights(l)
+  }
   if ($('#qty')) quantities()
   if (s && (s.end || route === 'test')) {
     timer = setInterval(tick, 500)
@@ -710,9 +754,9 @@ function render(scroll = true, syncing = false) {
   if (scroll) {
     window.scrollTo(0, 0)
     main.focus({ preventScroll: true })
-    if (route === 'study' && lessonTab === 'guide') {
-      $('aside').scrollIntoView({ block: 'nearest' })
-      $('.chat').scrollTop = $('.chat').scrollHeight
+    if (route === 'study' && location.hash.endsWith('/hints')) {
+      const last = get('guide:' + l.id, []).at(-1)
+      showPip(l, { question: last?.question })
     }
   }
 }
@@ -811,17 +855,45 @@ document.addEventListener('click', (e) => {
   }
   const refocus = () => document.querySelector('[data-act="' + target.dataset.act + '"]')?.focus()
   switch (act) {
-    case 'form':
-      openForms(l.id, modal, (entry) => {
-        const key = 'guide:' + l.id
-        set(key, withReview(get(key, []), entry))
-        if (lessonTab === 'guide') {
-          $('aside').innerHTML = tools(l)
-          paint()
-          $('.chat').scrollTop = $('.chat').scrollHeight
-        }
-      })
+    case 'unclip':
+      set(
+        'highlights:' + param,
+        clips(l).filter((_, i) => i !== n),
+      )
+      $('.savedClips').outerHTML = clipList(l, true)
+      $('.savedClips button, #note')?.focus()
+      bindHighlights(l)
       break
+    case 'form':
+      showForm(l)
+      break
+    case 'resources':
+      modal('Lesson sources', references(l), 'drawer sourcesDrawer')
+      break
+    case 'define': {
+      const g = glossary[n]
+      modal(
+        g.term,
+        '<p>' +
+          g.definition +
+          '</p>' +
+          (l.id === g.lesson
+            ? ''
+            : link('study/' + g.lesson, 'Read ' + findLesson(g.lesson).title, 'textLink')),
+      )
+      break
+    }
+    case 'pip': {
+      const section = [...document.querySelectorAll('.lessonSection')]
+        .filter(
+          (el) =>
+            el.getBoundingClientRect().top <= innerHeight * 0.45 &&
+            el.getBoundingClientRect().bottom > 80,
+        )
+        .at(-1)
+      showPip(l, section ? { section: Number(section.dataset.section) } : {})
+      break
+    }
     case 'device':
       modal(
         'Your Study Profile',
@@ -871,18 +943,13 @@ document.addEventListener('click', (e) => {
       document.querySelectorAll('.days input').forEach((field) => (field.value = 120))
       updateDays()
       break
-    case 'branch':
-      document
-        .querySelectorAll('.flow button')
-        .forEach((b) => b.setAttribute('aria-pressed', b === target))
-      $('#branchResult').textContent = l.graphic.flow[n][1]
-      break
     case 'mode':
       shortMode = val === 'quick'
       document
         .querySelectorAll('.readMode button')
         .forEach((b) => b.setAttribute('aria-pressed', b === target))
       $('#lessonBody .takeaway').hidden = !shortMode
+      if ($('.comparison')) $('.comparison').open = shortMode
       document.querySelectorAll('#lessonBody .fullText').forEach((block) => {
         block.hidden = shortMode
       })
@@ -913,7 +980,7 @@ document.addEventListener('click', (e) => {
       modal(
         'Discard this draft?',
         '<p>The saved note will stay unchanged.</p><div class="actions">' +
-          button('close', 'Keep draft', 'ghost') +
+          button('toNotes', 'Keep draft', 'ghost') +
           button('confirmDiscardDraft', 'Discard draft', 'primary') +
           '</div>',
       )
@@ -924,52 +991,30 @@ document.addEventListener('click', (e) => {
       const copy = draft(l)
       if (act === 'appendDraft' && copy) {
         if (!set('note:' + param, [note(l), copy].filter(Boolean).join('\n\n')) && storage) {
-          refreshNotes(l)
+          showNotes(l)
           $('#saved').textContent = 'This tab only. Draft retained.'
           break
         }
       }
       set('draft:' + param, null)
-      refreshNotes(l)
+      showNotes(l)
       break
     }
     case 'toNotes':
-      lessonTab = 'notes'
-      $('aside').innerHTML = tools(l)
-      paint()
-      $('#note').focus()
-      $('aside').scrollIntoView({ block: 'center' })
-      break
-    case 'tab':
-      lessonTab = val
-      $('aside').innerHTML = tools(l)
-      paint()
-      refocus()
-      break
-    case 'guide':
-      set('guide:' + param, withReview(get('guide:' + param, []), exchange(l, n)))
-      $('aside').innerHTML = tools(l)
-      paint()
-      $('.chat').scrollTop = $('.chat').scrollHeight
-      const reply = $('.chat p:last-of-type')
-      reply.tabIndex = -1
-      reply.focus()
+      showNotes(l)
       break
     case 'clearGuide':
       modal(
         'Clear Saved Study Hints?',
         '<p>This only clears the hints for this lesson. Your notes will stay here.</p><div class="actions">' +
-          button('close', 'Keep hints', 'ghost') +
+          button('toNotes', 'Keep hints', 'ghost') +
           button('confirmClear', 'Clear hints', 'primary') +
           '</div>',
       )
       break
     case 'confirmClear':
-      dialog.close()
       set('guide:' + param, [])
-      $('aside').innerHTML = tools(l)
-      paint()
-      $('[data-act="tab:guide"]').focus()
+      showNotes(l)
       break
     case 'start':
       start(val)
@@ -1038,7 +1083,7 @@ window.addEventListener('storage', (e) => {
   if (e.key.endsWith(':last') && route !== 'course') return
   if (route === 'study' && !e.key.endsWith(':' + param)) return
   if (route === 'glossary' || (route === 'roadmap' && e.key.includes(':test'))) return
-  if (document.activeElement === $('#note')) {
+  if (dialog.open && document.activeElement === $('#note')) {
     if (e.key.endsWith(':note:' + param) && note(findLesson(param)) !== noteBase)
       $('#saved').textContent =
         'Another tab changed this note. New edits will be kept as a separate draft.'

@@ -1,10 +1,33 @@
 import { glossary, question } from './course.js'
 import { lessonForms } from './forms.js'
 import { tasks } from './form-tasks.js'
-import { prompts, exchange } from './tutor.js'
+import { prepare } from './pip-context.js'
+import { shuffled } from './practice.js'
+import { exchange, reviewExchange } from './tutor.js'
 import { readingList } from './reader.js'
 
 const threads = new Map()
+let retryAfter = 0
+async function onDevice(body) {
+  // Use a browser model only if it is already installed. Never initiate a download.
+  if (!globalThis.LanguageModel || (await LanguageModel.availability()) !== 'available') return
+  const messages = prepare(body)
+  if (!messages) return
+  const signal = AbortSignal.timeout(15000)
+  const session = await LanguageModel.create({ initialPrompts: [messages[0]], signal })
+  try {
+    const answer = await session.prompt(
+      messages
+        .slice(1)
+        .map((m) => m.role + ': ' + m.content)
+        .join('\n'),
+      { signal },
+    )
+    return answer?.trim()
+  } finally {
+    session.destroy()
+  }
+}
 const words = (s) =>
   s
     .toLowerCase()
@@ -17,12 +40,19 @@ const words = (s) =>
         ),
     ) || []
 export function localHelp(l, text, formId) {
-  const form = lessonForms(l.id).find((f) => f.id === formId)
+  const form = lessonForms(l.id).find(
+    (f) => f.id === formId || text.toLowerCase().includes(f.name.toLowerCase()),
+  )
   if (form && /form|box|line|help|field|check|start|amount/i.test(text))
     return form.name + ' · ' + form.focus.location + '\n' + form.focus.hint
+  if (/\b(example|illustrate|walkthrough)\b/i.test(text)) return l.example
+  if (/\b(trap|mistake|pitfall)\b/i.test(text)) return l.trap
+  if (/\b(summary|summarize|recap|key idea)\b/i.test(text)) return l.recall
   const term = glossary.find(
     (g) =>
-      text.toLowerCase().includes(g.term.toLowerCase()) ||
+      (' ' + text.toLowerCase().replace(/[?.,!]/g, ' ') + ' ').includes(
+        ' ' + g.term.toLowerCase() + ' ',
+      ) ||
       (/\([A-Z]{2,}\)/.test(g.term) &&
         words(text).includes(g.term.match(/\(([A-Z]{2,})\)/)[1].toLowerCase())),
   )
@@ -50,6 +80,8 @@ export function pipRequest(l, context, messages) {
     form: form?.id,
     question: q?.lesson === l.id ? q.id : undefined,
     section: context.section,
+    paragraph: context.paragraph,
+    quiz: context.quiz,
     messages: messages
       .filter((m) => m.remote)
       .slice(-9)
@@ -57,7 +89,9 @@ export function pipRequest(l, context, messages) {
   }
 }
 export function openPip(l, context, { modal, save, read, returnForm }) {
-  const threadKey = [l.id, context.form, context.question, context.section].join(':')
+  const threadKey = [l.id, context.form, context.question, context.section, context.paragraph].join(
+    ':',
+  )
   const log = threads.get(threadKey) || []
   threads.set(threadKey, log)
   const start = readingList(l).primary[0]
@@ -72,7 +106,7 @@ export function openPip(l, context, { modal, save, read, returnForm }) {
   <form class="pipComposer"><label for="pipInput">Ask about this lesson</label>
   <textarea rows="2" maxlength="1000" id="pipInput" placeholder="What changes if…?" required></textarea>
   <div class="between"><button type="button" class="textLink" data-clear>Clear chat</button><button class="primary">Send to Pip</button></div>
-  <small>Sending uses an external AI service via Vercel. Questions may be retained. Use fictional details only. Check tax rules in the source.</small>
+  <small>Typed questions may go to an AI provider via Vercel and be retained. Use fictional details only. Verify replies in the source.</small>
   </form>
   ${f ? '<button class="textLink" data-back>← Return to form</button>' : ''}</div>`,
     'drawer pipDrawer',
@@ -83,21 +117,51 @@ export function openPip(l, context, { modal, save, read, returnForm }) {
     composer = root.querySelector('form')
   const last = read().at(-1)
   const ask = context.question ? question(context.question) : null
-  const intro = f
-    ? f.name + ' · ' + f.focus.location + '\n' + tasks[l.id + '/' + f.id][0]
-    : ask
-      ? ask.prompt + '\n' + last.reply
-      : context.section != null
-        ? 'Let’s work through “' +
-          [...l.steps, ...l.detail][context.section][0] +
-          '”. Which part is unclear?'
-        : 'What are you trying to figure out? I can help you find the rule, work through an example or test your reasoning.'
+  const focus =
+    context.paragraph != null
+      ? [...l.steps, ...l.detail][context.section]?.[context.paragraph + 1]
+      : null
+  const intro = focus
+    ? '“' + focus + '”\n\nWhich part should we work through?'
+    : f
+      ? f.name + ' · ' + f.focus.location + '\n' + tasks[l.id + '/' + f.id][0]
+      : ask
+        ? ask.prompt + '\n' + last.reply
+        : context.section != null
+          ? 'Let’s work through “' +
+            [...l.steps, ...l.detail][context.section][0] +
+            '”. Which part is unclear?'
+          : 'What are you trying to figure out? I can help you find the rule, work through an example or test your reasoning.'
   function draw() {
     logEl.replaceChildren()
     for (const m of [{ role: 'assistant', text: intro }, ...log]) {
       const el = document.createElement('div')
       el.className = m.role === 'user' ? 'bubble' : 'pipReply'
       el.textContent = m.text
+      if (m.quiz) {
+        const q = question(m.quiz)
+        const box = document.createElement('div')
+        box.className = 'pipQuiz'
+        for (const idx of m.order) {
+          const option = document.createElement('button')
+          option.textContent = q.answers[idx]
+          option.disabled = m.selected != null
+          if (option.disabled) {
+            option.setAttribute('aria-pressed', String(idx === m.selected))
+            if (idx === q.correct) option.className = 'answerKey'
+          }
+          option.onclick = () => {
+            m.selected = idx
+            add(
+              q.prompt + ' My choice was ' + q.answers[idx],
+              (idx === q.correct ? 'Correct. ' : 'Check the highlighted answer. ') + q.why,
+              'Lesson',
+            )
+          }
+          box.appendChild(option)
+        }
+        el.appendChild(box)
+      }
       if (m.origin) {
         const b = document.createElement('button')
         b.className = 'saveReply'
@@ -124,14 +188,28 @@ export function openPip(l, context, { modal, save, read, returnForm }) {
     (b) =>
       (b.onclick = () => {
         const index = Number(b.dataset.tip)
+        const lastQuiz = log.findLast((m) => m.quiz)
+        if (index === 3) {
+          const previous = lastQuiz ? l.questions.findIndex((q) => q.id === lastQuiz.quiz) : -1
+          const q = l.questions[(previous + 1) % l.questions.length]
+          log.push(
+            { role: 'user', text: 'Quiz me' },
+            { role: 'assistant', text: q.prompt, quiz: q.id, order: shuffled([0, 1, 2, 3]) },
+          )
+          if (log.length > 20) log.splice(0, log.length - 20)
+          draw()
+          return
+        }
         const reply =
-          index === 0 && f
-            ? f.focus.hint
-            : index === 0 && ask
-              ? last.reply
-              : index === 0 && context.section != null
-                ? [...l.steps, ...l.detail][context.section].slice(1).join(' ')
-                : exchange(l, index).reply
+          index === 0 && lastQuiz && lastQuiz.selected == null
+            ? reviewExchange(l, lastQuiz.quiz, undefined).reply
+            : index === 0 && f
+              ? f.focus.hint
+              : index === 0 && ask
+                ? last.reply
+                : index === 0 && context.section != null
+                  ? [...l.steps, ...l.detail][context.section].slice(1).join(' ')
+                  : exchange(l, index).reply
         log.push({ role: 'user', text: b.textContent })
         add(b.textContent, reply, 'Lesson')
       }),
@@ -165,26 +243,40 @@ export function openPip(l, context, { modal, save, read, returnForm }) {
     pending.textContent = 'Pip is reading the lesson…'
     logEl.appendChild(pending)
     logEl.scrollTop = logEl.scrollHeight
-    const controls = root.querySelectorAll('button,textarea')
+    const controls = root.querySelectorAll('button:enabled,textarea')
     controls.forEach((b) => (b.disabled = true))
     try {
+      const quiz = log.findLast((m) => m.quiz)?.quiz
+      const body = pipRequest(l, { ...context, quiz }, log)
+      const device = await onDevice(body).catch(() => null)
+      if (device) {
+        add(text, device, 'On-device AI', true)
+        return
+      }
+      if (retryAfter > Date.now()) throw Error()
       const response = await fetch('/api/pip', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(pipRequest(l, context, log)),
+        body: JSON.stringify(body),
         signal: AbortSignal.timeout(23000),
       })
-      if (!response.ok) throw Error()
+      if (!response.ok) {
+        if (response.status === 503) retryAfter = Date.now() + 60000
+        throw Error()
+      }
       const { reply } = await response.json()
       if (!reply) throw Error()
       add(text, reply, 'AI', true)
     } catch {
       log.at(-1).remote = false
-      add(
-        text,
-        'Live chat is unavailable. From this course — ' + localHelp(l, text, context.form),
-        'Lesson',
-      )
+      const quiz = log.findLast((m) => m.quiz)
+      const help =
+        quiz && quiz.selected == null
+          ? reviewExchange(l, quiz.quiz, undefined).reply
+          : ask && !quiz
+            ? last.reply
+            : localHelp(l, text, context.form)
+      add(text, help, 'Lesson · AI offline')
     } finally {
       controls.forEach((b) => (b.disabled = false))
       if (root.isConnected) input.focus()
