@@ -15,7 +15,8 @@ export default [
       ],
       [
         "Price the Decision",
-        "Under the model SEP, apply the same contribution percentage to eligible compensation. In 2025 count at most $350,000 of employee compensation. The ordinary contribution ceiling is the smaller of 25% of compensation or $70,000. Contributions vest immediately. The employer can choose zero in a later year. An eligible individual may make a separate regular IRA contribution subject to the IRA rules."
+        "Under the model SEP, apply the same contribution percentage to eligible compensation. In 2025 count at most $350,000 of employee compensation. The ordinary contribution ceiling is the smaller of 25% of compensation or $70,000. Contributions vest immediately. The employer can choose zero in a later year. An eligible individual may make a separate regular IRA contribution subject to the IRA rules.",
+        "Check the employer’s filing calendar before ruling out the plan. A SEP can generally be set up for the year through the employer’s return due date, including extensions. For a sole proprietor with a valid extension to October 15, 2026, a September 2026 adoption can still cover 2025. Use 2025 compensation and service in the five preceding years to decide whom the plan must cover."
       ]
     ],
     [
@@ -504,7 +505,9 @@ export default [
       ],
       [
         "Compare the Consequences",
-        "A timely Collection Due Process (CDP) request generally suspends levy for the matter and pauses the collection limitations period. A determination generally has a 30-day Tax Court petition period. A late request may qualify for an equivalent hearing within its separate window. Its decision ordinarily lacks the CDP route to court. The Collection Appeals Program (CAP) offers quick review of certain collection actions, generally after a manager conference. You cannot seek judicial review of a CAP decision."
+        "A timely Collection Due Process (CDP) request generally suspends levy for the matter and pauses the collection limitations period. A determination generally has a 30-day Tax Court petition period. A late request may qualify for an equivalent hearing within its separate window. Its decision ordinarily lacks the CDP route to court. The Collection Appeals Program (CAP) offers quick review of certain collection actions, generally after a manager conference. You cannot seek judicial review of a CAP decision.",
+        "For a proposed levy handled by a revenue officer, a CAP appeal uses Form 9423. To keep collection from resuming after a manager conference, tell the officer or manager within two business days and have the form postmarked within three. If the conference ends Thursday and there are no holidays, notify by Monday and postmark by Tuesday. Waiting until Tuesday to do both misses the first step.",
+        "The starting event changes if nobody calls back. After two business days without contact from the manager or a designee, follow up or submit Form 9423 directly. Record the request date and lack of contact in block 15. Aim for receipt or postmark within four business days of the original conference request. After an actual seizure, first appeal to the manager within ten business days of the seizure notice. Publication 1660, page 3, separates these situations."
       ]
     ],
     [
@@ -596,7 +599,8 @@ export default [
       ],
       [
         "Evaluate a Compromise",
-        "Doubt as to liability disputes whether the debt is correct. Doubt as to collectibility concerns ability to pay. Effective tax administration can address hardship or exceptional circumstances even if collection is possible. For a collectibility offer, analyze realizable equity and future income. Check filing and payment eligibility and open bankruptcy before choosing a package."
+        "Doubt as to liability disputes whether the debt is correct. Doubt as to collectibility concerns ability to pay. Effective tax administration can address hardship or exceptional circumstances even if collection is possible. For a collectibility offer, analyze realizable equity and future income. Check filing and payment eligibility and open bankruptcy before choosing a package.",
+        "Consider a client who accepts a $35,000 assessment but has little equity and cannot pay the full balance over time. For an individual collectibility offer, start with Form 656 and document the household finances on Form 433-A (OIC) in the Form 656-B booklet. The financial statement supports the amount proposed. Submitting the statement alone leaves the offer itself missing."
       ],
       [
         "Price the Offer and Protect the Client",
@@ -678,7 +682,9 @@ export default [
         "An IRS collection status that can suspend active collection when payment is not currently feasible."
       ]
     ],
-    []
+    [
+      ["Form 656-B · Offer Package", "https://www.irs.gov/pub/irs-pdf/f656b.pdf"]
+    ]
   ],
   [
     "3.8.1",
@@ -989,7 +995,8 @@ export default [
       ],
       [
         "Choose the Forum",
-        "A timely deficiency petition generally permits review before payment. An ordinary income tax refund suit generally requires full payment and a proper administrative refund claim first. Do not confuse a written protest with a court petition. An EA’s IRS practice rights alone do not authorize Tax Court representation."
+        "A timely deficiency petition generally permits review before payment. An ordinary income tax refund suit generally requires full payment and a proper administrative refund claim first. Do not confuse a written protest with a court petition. An EA’s IRS practice rights alone do not authorize Tax Court representation.",
+        "A taxpayer disputing an income tax deficiency of $50,000 or less for each year may request small tax case procedures with the Tax Court’s concurrence. Compare two years of $32,000 each. The combined $64,000 does not disqualify the case because the limit applies each year. The choice affects what happens after the decision. Neither party can appeal a small tax case decision and it sets no precedent for another case."
       ]
     ],
     [
@@ -1071,7 +1078,8 @@ export default [
       [
         "Examination and Appeal Rights",
         "https://www.irs.gov/pub/irs-pdf/p3498.pdf#page=4"
-      ]
+      ],
+      ["Section 7463 · Small Tax Cases", "https://www.law.cornell.edu/uscode/text/26/7463"]
     ]
   ],
   [
@@ -1283,7 +1291,8 @@ export default [
       ],
       [
         "Resolve a Rejection",
-        "Read the reject code, verify source documents, notify the taxpayer and correct and retransmit when permitted. Obtain the new acknowledgment. If a timely attempted individual electronic return must instead go on paper, check the IRS rejected-return procedure. Generally use the later of the due date including extensions or ten calendar days after IRS rejection notification. Include the explanation and rejection evidence, sign the return and retain mailing proof. This rule does not postpone tax payment."
+        "Read the reject code, verify source documents, notify the taxpayer and correct and retransmit when permitted. Obtain the new acknowledgment. If a timely attempted individual electronic return must instead go on paper, check the IRS rejected-return procedure. Generally use the later of the due date including extensions or ten calendar days after IRS rejection notification. Include the explanation and rejection evidence, sign the return and retain mailing proof. This rule does not postpone tax payment.",
+        "For a timely submitted Form 1040, the ordinary electronic correction period runs five calendar days after the filing due date. A timely April 12 submission rejected April 13 with an April 15 deadline generally has through April 20 for electronic correction. If paper is required instead, ten calendar days from the April 13 notification gives April 23. Keep the rejection notice so you can explain which date started each count."
       ],
       [
         "Route Paper Attachments",
@@ -1373,7 +1382,9 @@ export default [
       [
         "Electronic Filing Questions",
         "https://www.irs.gov/faqs/electronic-filing-e-file"
-      ]
+      ],
+      ["IRS Manual · Electronic Corrections", "https://www.irs.gov/irm/part3/irm_03-042-005r"],
+      ["Publication 1345 · Rejected Returns", "https://www.irs.gov/pub/irs-pdf/p1345.pdf#page=29"]
     ]
   ],
   [
