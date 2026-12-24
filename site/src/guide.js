@@ -21,6 +21,11 @@ export const guide = {
     },
     detail: [
       [
+        'Trace a First Return',
+        'Follow one paycheck through the 2025 Form 1040. A single filer under 65 has $40,000 of wages and no other income or adjustments. Total income on line 9 and adjusted gross income on line 11a both equal $40,000. With only the $15,750 standard deduction, taxable income on line 15 is $24,250.',
+        'Use taxable income to look up the tax. Subtract eligible nonrefundable credits and add any other taxes to reach total tax on line 24. Now compare payments on line 33, including withholding and applicable refundable credits. If payments exceed total tax by $300, line 34 shows a $300 overpayment. If payments fall short by $300, line 37 shows $300 owed.',
+      ],
+      [
         'Choose the Right Test',
         'For the usual gross income test, include taxable income before deductions. A person born before January 2, 1961 counts as 65 or older for 2025. The separate-return threshold is just five dollars, even though the basic standard deduction for that status is much larger.',
       ],

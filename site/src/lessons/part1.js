@@ -15,7 +15,7 @@ export default [
     "A weekend differential can be generous without qualifying as federally required overtime.",
     "How would your calculation change if the employer paid double time voluntarily?",
     [
-      ["Which payment to an eligible server can qualify as a tip?",["Fixed banquet fee","Voluntary credit card gratuity","Shift bonus","Hourly wage"],1,"The customer chose the amount. A compulsory banquet fee remains wages when distributed.","Who decided what to pay?"],
+      ["Which payment to an eligible server can qualify as a tip?",["Mandatory banquet charge","Voluntary card tip","Late-shift bonus","Regular hourly pay"],1,"The customer chose the amount. A compulsory banquet fee remains wages when distributed.","Who decided what to pay?"],
       ["An eligible single worker earns $27 per hour for 120 federally required overtime hours at 1.5 times regular pay. The $27 is the overtime rate. What qualifies before phaseout?",["$3,240","$1,620","$2,160","$1,080"],3,"Regular pay is $18. The premium is $9 × 120. Half the gross overtime check would overstate it.","Recover the regular rate first."],
       ["A single worker has $7,000 eligible tips and $152,999 modified AGI. What deduction remains?",["$6,800","$6,700","$7,000","$4,001"],0,"Two complete thousands reduce the amount by $200. The last $999 has no effect.","Read the rounding direction on Schedule 1-A."]
     ],
@@ -45,7 +45,7 @@ export default [
     [
       ["A filer has $1,450 taxable interest and $1,400 ordinary dividends. No other Schedule B trigger exists. Which amount compels Schedule B?",["The $2,850 total","Interest alone","Neither category","Dividends alone"],2,"Each category has its own more-than-$1,500 test. Combining them creates a false trigger.","Compare like receipts together."],
       ["A $900 nondividend distribution arrives on shares with $650 remaining basis. What is the immediate capital gain?",["$250","$650","$900","$0"],0,"The first $650 exhausts basis. Only the remaining $250 is gain.","Reduce basis as far as zero."],
-      ["An investor holds eligible common stock for exactly 60 qualifying days within the required window. How is its cash dividend treated?",["Exempt interest","Qualified dividend","Return of capital","Ordinary dividend without preferred rates"],3,"The common-stock rule requires more than 60 qualifying days. Exactly 60 falls short.","Pay attention to the strict inequality."]
+      ["An investor holds eligible common stock for exactly 60 qualifying days within the required window. How is its cash dividend treated?",["Tax-exempt interest","Qualified dividend","Return of capital","Nonqualified dividend"],3,"The common-stock rule requires more than 60 qualifying days. Exactly 60 falls short.","Pay attention to the strict inequality."]
     ],
     [
       ["Ex-Dividend Date","The date on or after which a new buyer generally loses the right to the upcoming dividend."]
@@ -300,7 +300,7 @@ export default [
     "How would a lower AGI change the deductible portion of the same medical bills?",
     [
       ["A separate filer pays $24,000 eligible SALT with $270,000 modified AGI. What is the deduction?",["$14,000","$17,000","$20,000","$24,000"],1,"Subtract 30% of $20,000 from $40,000 and halve $34,000. Starting at $20,000 would double the effective reduction.","Follow the worksheet order for MFS."],
-      ["Which use of a qualifying home equity loan can produce deductible mortgage interest?",["Paying college tuition","Buying a family car","Paying credit cards","Building a room on the secured home"],3,"The addition substantially improves the home securing the loan. Personal spending fails this use test.","Trace where the funds went."],
+      ["Which use of a qualifying home equity loan can produce deductible mortgage interest?",["Paying college tuition","Buying a family car","Refinancing credit card debt","Adding a room to that home"],3,"The addition substantially improves the home securing the loan. Personal spending fails this use test.","Trace where the funds went."],
       ["At $80,000 AGI a filer pays $9,000 eligible expenses and receives $2,000 insurance reimbursement. What qualifies?",["$1,000","$3,000","$7,000","$9,000"],0,"Net expenses of $7,000 exceed the $6,000 floor by $1,000.","Remove reimbursements before comparing."]
     ],
     [
@@ -328,7 +328,7 @@ export default [
     "Which additional records would you request for a gift of closely held shares?",
     [
       ["An eligible public charity receives long-held listed stock worth $9,000 with $2,000 basis. Limits do not bind. What generally applies?",["$2,000 deduction","$7,000 deduction","$9,000 deduction with Form 8283","No deduction without appraisal"],2,"Long-term listed shares generally use fair value and qualify for the appraisal exception. The noncash reporting form still applies.","Distinguish information reporting from valuation proof."],
-      ["A donor gives $400 cash once and keeps only a canceled check. What is missing?",["A qualified appraisal","A contemporaneous written acknowledgment","Form 4684","An inventory valuation"],1,"One contribution reached $250. Payment evidence alone is insufficient.","Use the threshold for each individual contribution."],
+      ["A donor gives $400 cash once and keeps only a canceled check. What is missing?",["An independent qualified appraisal","A timely written acknowledgment","A signed casualty loss statement","A detailed inventory valuation"],1,"One contribution reached $250. Payment evidence alone is insufficient.","Use the threshold for each individual contribution."],
       ["An ordinary qualifying disaster causes $14,000 measured loss. Reimbursement is $3,000. AGI is $75,000. What remains after both floors?",["$3,400","$3,500","$10,900","$6,400"],0,"The uninsured loss is $11,000. One $100 reduction and $7,500 AGI floor leave $3,400.","Count events before subtracting the AGI floor."]
     ],
     [
@@ -432,7 +432,7 @@ export default [
       ["Screen the Return","Require earned income, eligible residency, timely employment-valid SSNs for the taxpayer and any joint spouse and the children counted, and no Form 2555. Investment income over $11,950 disqualifies the return in 2025. Include tax-exempt interest in that investment income test. A worker without a qualifying child generally needs age 25 through 64, a U.S. home over half the year and independence from another taxpayer’s claim."],
       ["Test the Child and Household","Check relationship, age, U.S. residence for more than half the year and joint-return restrictions. Apply tie-breakers if several people qualify. The dependency test of the child’s own support does not govern EITC. Form 8332 does not transfer this credit.","For a married taxpayer filing separately, require a qualifying child living with the taxpayer more than half the year and either living apart from the spouse the last six months or a written separation agreement or separate maintenance decree with different households at year-end."],
       ["Compare Both Income Measures","Both earned income and AGI must be below the applicable limit. In order of zero, one, two and three or more children, 2025 nonjoint ceilings are $19,104, $50,434, $57,310 and $61,555. Joint ceilings are $26,214, $57,554, $64,430 and $68,675. Use the EIC table for the actual credit."],
-      ["Document the Reasoning","Paid preparers use Form 8867 for EITC, the child and other dependent credit group, American opportunity credit and head of household. Complete calculations, ask reasonable follow-ups and record answers. Keep required evidence for three years from the latest applicable date. For returns filed in 2026 each due diligence failure can cost $650."]
+      ["Document the Reasoning","Paid preparers use Form 8867 for EITC, the child and other dependent credit group, American opportunity credit and head of household. Complete calculations, ask reasonable follow-ups and record answers. Keep required evidence for three years from the latest applicable date. For returns filed in calendar 2025, the penalty is $635 for each covered benefit with a due diligence failure. Use the calendar year of filing to select the penalty amount."]
     ],
     ["Compare Maximum Credits","The income table determines how much of the maximum is available.",["No Children","Up to $649."],["One Child","Up to $4,328."],["Two Children","Up to $7,152."],["Three or More","Up to $8,046."]],
     "A separated mother lives with her child all year and apart from her spouse from June onward. She files separately with $49,000 wages and $2,000 taxable interest. Her marital facts pass the special rule and her investment income is within limits. AGI of $51,000 still fails the $50,434 one-child test.",
@@ -441,13 +441,14 @@ export default [
     [
       ["A worker has $10,000 taxable interest and $2,000 exempt municipal interest. What happens to EITC eligibility?",["Only taxable interest counts","The credit is halved","Investment income disqualifies the worker","Exempt interest increases earned income"],2,"The combined $12,000 exceeds $11,950. The cutoff eliminates eligibility.","The investment worksheet includes some exempt amounts."],
       ["A separate filer lives with a qualifying child all year and apart from the spouse from July 1 onward. Which conclusion fits?",["The separation test can be met","MFS automatically bars the credit","A divorce is required","Both spouses must sign Form 8332"],0,"Living apart the entire last six months can satisfy this condition. The remaining EITC tests still apply.","Check the last six months rather than the whole marriage."],
-      ["A paid preparer fails due diligence on HOH and EITC for a return filed in 2026. The only education credit is lifetime learning. What potential penalty applies for the two failures?",["$650","$1,950","$2,600","$1,300"],3,"Two covered categories times $650 gives $1,300. Lifetime learning is outside this checklist.","Count covered categories once each."]
+      ["A paid preparer fails due diligence on HOH and EITC for a return filed in March 2025. The only education credit is lifetime learning. What potential penalty applies for the two failures?",["$635","$1,905","$2,540","$1,270"],3,"Two covered categories at $635 each give $1,270. Lifetime learning is outside this checklist.","Count covered categories once each."]
     ],
     [
       ["Earned Income Credit","A refundable credit for eligible workers determined by earned income, AGI, filing status and qualifying children."]
     ],
     [
       ["Publication 596","https://www.irs.gov/pub/irs-prior/p596--2025.pdf"],
+      ["Calendar 2025 Preparer Penalties, Page 22","https://www.irs.gov/pub/irs-drop/rp-23-34.pdf#page=22"],
       ["Form 8867 Instructions","https://www.irs.gov/pub/irs-prior/i8867--2025.pdf"]
     ]
   ],
@@ -517,9 +518,9 @@ export default [
     "1.4.2",
     "Alternative Minimum Tax",
     "A large incentive stock option exercise can create a second tax calculation before the employee receives any sale proceeds. Trace the adjustment and the later basis consequences.",
-    "Build alternative minimum taxable income, subtract the available exemption and compare tentative minimum tax with the regular tax measure.",
+    "Build alternative minimum taxable income (AMTI), subtract the available exemption and compare tentative minimum tax with the regular tax measure.",
     [
-      ["Identify Adjustments","Form 6251 starts from regular-return figures and changes specific items. Add back the standard deduction when used or disallowed Schedule A taxes for an itemizer. Check specified private activity bond interest, differences in depreciation and incentive stock options. Avoid adding both standard and itemized deductions."],
+      ["Identify Adjustments","Form 6251 adjusts regular-return figures to calculate alternative minimum taxable income (AMTI). Add back the standard deduction when used or disallowed Schedule A taxes for an itemizer. Check specified private activity bond interest, differences in depreciation and incentive stock options. Avoid adding both standard and itemized deductions."],
       ["Calculate the Option Spread","For vested incentive option shares held beyond year-end, the excess of market value at exercise over exercise price generally increases AMTI. Track the resulting AMT basis separately. A same-year disposition can remove the exercise adjustment."],
       ["Apply the Exemption","For 2025 the exemption is $88,100 single or HOH, $137,000 jointly or qualifying surviving spouse and $68,500 MFS. Phaseout generally reduces it by 25% of AMTI over $626,350, or $1,252,700 for joint and qualifying surviving returns. Consult the separate-filer worksheet for additional rules."],
       ["Compare the Tax Amounts","On ordinary excess after exemption apply 26% through $239,100, $119,550 MFS, then 28%. Preserve preferential rates through Part III where applicable. Account for the AMT foreign tax credit. Only positive excess of tentative minimum tax over the regular measure creates AMT. Deferral adjustments may generate a later minimum tax credit on Form 8801."]
@@ -588,7 +589,7 @@ export default [
     [
       ["A single person has $190,000 wages and $32,000 net investment income. MAGI is $222,000. What is NIIT?",["$1,216","$198","$836","$0"],2,"The $22,000 MAGI excess limits the 3.8% base. Applying it to all $32,000 overstates tax.","Compare the two possible bases."],
       ["Joint spouses earn $150,000 each with separate employers. What Additional Medicare liability applies?",["$450","$0","$900","$2,700"],0,"Combined wages exceed the joint threshold by $50,000 even though neither employer had to withhold extra.","Use household wages for liability."],
-      ["A qualifying surviving spouse has $230,000 wages and $10,000 dividends. MAGI is $240,000. Which taxes apply?",["Both","NIIT only","Neither","Additional Medicare only"],3,"Wages exceed $200,000. MAGI remains below the $250,000 NIIT threshold for this status.","Look up the status separately on each form."]
+      ["A qualifying surviving spouse has $230,000 wages and $10,000 dividends. MAGI is $240,000. Which taxes apply?",["Both taxes","Net Investment Income Tax only","Neither tax","Additional Medicare Tax only"],3,"Wages exceed $200,000. MAGI remains below the $250,000 NIIT threshold for this status.","Look up the status separately on each form."]
     ],
     [
       ["Net Investment Income Tax","A 3.8% tax on the lesser of net investment income or the applicable positive MAGI excess."]
@@ -646,7 +647,7 @@ export default [
     [
       ["A joint return shows exactly $150,000 prior AGI and $11,000 prior tax for a full year. What prior-year target applies?",["$12,100","$9,900","$15,000","$11,000"],3,"The 110% rule requires AGI over $150,000. Equality keeps the 100% amount.","Test the boundary exactly."],
       ["A calendar-year filer makes the second regular 2025 payment on June 16. How is it treated?",["One day late","Timely","One month late","A third payment"],1,"June 15 fell on Sunday. The 2025 due date moved to Monday.","Check the actual Form 1040-ES calendar."],
-      ["A consultant earns most income in December. What can align installments with that timing?",["Schedule AI of Form 2210","Form 4868","Schedule D","Form 8379"],0,"Annualization reflects when income arose. A filing extension does not change installment dates.","Look for the annualized income method."]
+      ["A consultant earns most income in December. What can align installments with that timing?",["Form 2210, Schedule AI","Form 4868, extension","Schedule D, capital gains","Form 8379, injured spouse"],0,"Annualization reflects when income arose. A filing extension does not change installment dates.","Look for the annualized income method."]
     ],
     [
       ["Required Annual Payment","The amount used to calculate timely estimated installments under the applicable current or prior tax rules."]
@@ -673,8 +674,8 @@ export default [
     "When can a decade-old purchase invoice still matter on a current return?",
     [
       ["A contractor receives $490 business income in cash with no form. How much enters gross receipts?",["$0","$490","$600","Only the amount above $600"],1,"The full earned amount enters receipts. The payer’s filing threshold is separate.","Identify whose obligation is being tested."],
-      ["A payment card settlement totals $800 in five transactions. Does the third-party network threshold exempt the processor?",["Yes, under $20,000","Yes, fewer than 201 sales","Only if all are online","No, payment cards have a separate rule"],3,"The combined amount and count test concerns third-party networks. Payment card transactions have no comparable minimum.","Identify the settlement channel."],
-      ["A building purchased in 2008 is sold in 2025. When may the purchase records generally be discarded for federal basis purposes?",["After 2011","When depreciation begins","After the disposition return’s limitation period expires","Immediately at closing"],2,"The purchase price supports 2025 gain. The original purchase year alone cannot determine retention.","Find the last return affected."]
+      ["A payment card settlement totals $800 in five transactions. Does the third-party network threshold exempt the processor?",["Yes, receipts are under $20,000","Yes, there are fewer than 201 sales","Only if all the sales were online","No, card settlements are separate"],3,"The combined amount and count test concerns third-party networks. Payment card transactions have no comparable minimum.","Identify the settlement channel."],
+      ["A building purchased in 2008 is sold in 2025. When may the purchase records generally be discarded for federal basis purposes?",["When the purchase year closes","When depreciation begins","When the sale year’s limitations period ends","When the buyer takes title at closing"],2,"The purchase price supports 2025 gain. The original purchase year alone cannot determine retention.","Find the last return affected."]
     ],
     [
       ["Backup Withholding","Federal tax a payer must withhold on specified payments when a reporting or identification condition applies."]
@@ -789,7 +790,7 @@ export default [
     "What election might matter most if the surviving spouse already owns a growing business?",
     [
       ["An heir collects $9,000 earned but unavailable to a cash-method decedent before death. What generally happens?",["The inheritance exemption covers it","It receives market-value basis","The heir reports IRD","The final return always includes it"],2,"The right existed but the cash-method taxpayer could not yet receive it. The recipient reports IRD.","Ask whether the amount was available before death."],
-      ["An estate below the ordinary filing threshold wants to preserve unused exclusion for the surviving spouse. What generally accomplishes this?",["Form 709","A portability election on Form 706","Form 1041 alone","A joint final Form 1040"],1,"The transfer of unused exclusion generally requires an estate return election.","Locate the transfer tax return."],
+      ["An estate below the ordinary filing threshold wants to preserve unused exclusion for the surviving spouse. What generally accomplishes this?",["A gift tax return on Form 709","A portability election on Form 706","A final estate return on Form 1041","A joint final Form 1040"],1,"The transfer of unused exclusion generally requires an estate return election.","Locate the transfer tax return."],
       ["An executor finds lower aggregate asset values six months later but no decrease in combined estate and GST tax. Is alternate valuation available?",["No, both reductions are required","Yes, any decline suffices","Yes, if heirs consent","Yes, automatically after six months"],0,"The combined tax test fails even though gross value fell.","Test aggregate value and tax separately."]
     ],
     [

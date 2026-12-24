@@ -23,7 +23,7 @@ test('three volumes and a stable reference for every item', () => {
     assert.ok(parts[l.part - 1].units[l.unit - 1])
     assert.ok(l.refs.length && l.questions.length)
     for (const ref of l.refs)
-      assert.ok(['www.irs.gov', 'www.law.cornell.edu'].includes(new URL(source(ref)[1]).hostname))
+      assert.ok(['www.irs.gov', 'www.law.cornell.edu','www.ustaxcourt.gov','public-inspection.federalregister.gov','uscode.house.gov'].includes(new URL(source(ref)[1]).hostname))
   }
   for (const q of questions) {
     assert.ok(findLesson(q.lesson))
@@ -82,13 +82,13 @@ test('exam clock uses an absolute deadline and unanswered items count as misses'
   assert.deepEqual(grade(quiz, question), { right: 1, total: 2, percent: 50 })
 })
 
-test('every pilot lesson includes a review, full reading, visual, sources and three questions', () => {
-  assert.equal(lessons.length, 9)
-  assert.equal(questions.length, 27)
+test('every module has lessons with readings, visuals, sources and at least three questions', () => {
+  assert.equal(new Set(lessons.map(l=>l.part+'.'+l.unit)).size,39)
+  assert.ok(lessons.length>=114 && questions.length>=358)
   const titles = [...parts.flatMap((p) => [p.name, ...p.units]), ...glossary.map((g) => g.term)]
   for (const l of lessons) {
     assert.ok(l.recall && l.detail.length && l.section && l.focus && l.trap && l.example)
-    assert.equal(l.questions.length, 3)
+    assert.ok(l.questions.length>=3,l.id)
     assert.ok(visual(l.graphic).includes(l.graphic.title))
     assert.ok(l.graphic.calculator || l.graphic.rows?.length || l.graphic.flow?.length)
     titles.push(

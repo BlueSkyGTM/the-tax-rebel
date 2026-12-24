@@ -18,13 +18,13 @@ test('every guided stop has an IRS source, matching page and bounded highlight',
   const used = new Set()
   for (const lesson of lessons) {
     const forms = lessonForms(lesson.id)
-    assert.ok(forms.length)
+    // Some procedures have no corresponding fillable form.
     for (const f of forms) {
       used.add(f.id)
       const edition = editions.find((doc) => doc.id === f.id)
       assert.equal(edition.pages, f.pages.length)
       assert.match(edition.sha256, /^[0-9a-f]{64}$/)
-      assert.match(f.url, /^https:\/\/www\.irs\.gov\/pub\/irs-(prior|pdf)\/\w+(--2025)?\.pdf$/)
+      assert.match(f.url, /^https:\/\/www\.irs\.gov\/pub\/irs-(prior|pdf)\/\w+(--(?:0[1-9]|1[012])?20\d\d)?\.pdf$/)
       for (const [x, y, w, h] of f.focus.regions)
         assert.ok(x >= 0 && y >= 0 && w > 0 && h > 0 && x + w <= 100 && y + h <= 100)
       const sel = { id: f.id, page: f.focus.page, note: 'never include', hint: 'wrong' }
@@ -40,6 +40,7 @@ test('every guided stop has an IRS source, matching page and bounded highlight',
       }
     }
   }
+  assert.ok(lessons.filter(l=>lessonForms(l.id).length).length>=107)
   assert.equal(used.size, editions.length)
   await Promise.all(
     editions.flatMap((f) =>

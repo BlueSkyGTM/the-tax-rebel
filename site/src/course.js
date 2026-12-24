@@ -1,3 +1,4 @@
+import coverage from './lessons/coverage.js'
 import { alternatives } from './practice.js'
 import study from './study-map.json' with { type: 'json' }
 import individuals from './lessons/part1.js'
@@ -409,8 +410,8 @@ lesson(
       'One spouse itemizes on a separate return. What is generally true of the other spouse filing separately?',
       [
         'Must file jointly',
-        'Can take half the base',
-        'Cannot take the standard deduction',
+        'Can claim half the usual amount',
+        'Loses the standard deduction',
         'Must claim a dependent',
       ],
       2,
@@ -493,10 +494,13 @@ lesson(
 // Keep legacy IDs intact. In particular, old notebook and glossary records use
 // pilot lesson order, which differs from the complete reading order.
 const pilot = [...lessons]
-const terms = []
+const terms = [
+  {term:'Alternative Minimum Taxable Income (AMTI)',definition:'The income base after the adjustments and preferences used to figure alternative minimum tax, before the AMT exemption.',lesson:'1.4.2'},
+  {term:'Collection Appeals Program (CAP)',definition:'An expedited IRS process for challenging certain collection actions. A CAP determination has no direct route to judicial review under CAP.',lesson:'3.7.2'}
+]
 for (const [key, entry] of Object.entries(study.catalog)) sources['map/' + key] = entry
 export const moduleFor = l => study.modules[l.part + '.' + l.unit]
-for (const item of [...individuals, ...businesses, ...businessFinal, ...representation, ...workshops, ...completion]) {
+for (const item of [...individuals, ...businesses, ...businessFinal, ...representation, ...workshops, ...completion, ...coverage]) {
   const [id, title, lead, recall, sections, [heading, caption, ...flow], example, trap, focus, checks, vocabulary, citations = []] = item
   const [part, unit, number] = id.split('.').map(Number)
   const section = (part === 1 ? 'Unit ' : 'Chapter ') + unit
@@ -511,7 +515,7 @@ for (const item of [...individuals, ...businesses, ...businessFinal, ...represen
   lessons.push({ id, part, unit, number, title, lead, recall, section, refs,
     steps: sections.slice(0, 2), detail: sections.slice(2), example, trap, focus, questions,
     graphic: {title: heading, caption, flow} })
-  for (const [term, definition] of vocabulary) terms.push({term, definition, lesson: id})
+  for (const [term, definition] of vocabulary) terms.push({term:term==='Collection Due Process'?'Collection Due Process (CDP)':term, definition, lesson: id})
 }
 lessons.sort((a,b) => a.part-b.part || a.unit-b.unit || a.number-b.number)
 for (const lesson of lessons) {

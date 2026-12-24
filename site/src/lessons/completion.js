@@ -7,7 +7,7 @@ export default [
     [
       [
         "Read the Adoption Agreement",
-        "A simplified employee pension lets an employer contribute to traditional IRAs for eligible workers. Find the written plan. It can admit people sooner than the statutory limits. Under the most restrictive ordinary terms for 2025, check age 21, service in at least three of the preceding five years and at least $750 of current compensation. Check permitted exclusions separately, including certain collectively bargained workers and nonresident aliens without U.S. source compensation from the employer."
+        "A simplified employee pension (SEP) lets an employer contribute to traditional SEP IRAs for eligible workers. If the plan allows it, a worker can choose a Roth SEP IRA. Find the written plan. It can admit people sooner than the statutory limits. Under the most restrictive ordinary terms for 2025, check age 21, service in at least three of the preceding five years and at least $750 of current compensation. Check permitted exclusions separately, including certain collectively bargained workers and nonresident aliens without U.S. source compensation from the employer."
       ],
       [
         "Count Years of Service",
@@ -23,7 +23,7 @@ export default [
       "Use the strictest permitted terms and assume no exclusions.",
       [
         "Seasonal",
-        "Age 24, paid $900 and worked one day in each of three prior years. Include this worker."
+        "Age 24, paid $900 in 2025 and worked one day in each of 2020, 2021 and 2024. All three years fall within the five-year window. Include this worker."
       ],
       [
         "New Hire",
@@ -295,11 +295,11 @@ export default [
     [
       [
         "Unpack the Settlement",
-        "A cash-method farmer generally includes crop insurance when received. For damage or destruction of crops, an election may allow qualifying proceeds received in the year of damage to move to the following year if the income would normally have been reported that following year. Obtain prior sales records, the insurer’s allocation and the damage date. A decline in market price alone does not qualify."
+        "A cash-method farmer generally includes crop insurance when received. To defer proceeds for physical crop damage, the farmer must receive them in the damage year and show that normal practice would put more than 50% of the damaged crops’ income in a later tax year. A valid election moves the eligible proceeds to the year immediately after the damage. Obtain prior sales records, the insurer’s allocation and the damage date. A decline in market price alone does not qualify."
       ],
       [
         "Document the Election",
-        "Use the Schedule F insurance lines to reconcile total receipts to the taxable amount. Attach the required statement identifying the crops, cause and date of damage, normal reporting practice, payments and carriers. Apply the election consistently to covered proceeds of the same business. Different rules govern certain weather-related livestock sales. Never assume a disaster payment automatically postpones income."
+        "In the damage year, report total insurance proceeds on Schedule F line 6a and the taxable portion on line 6b. Check line 6c and attach the election statement to that return. Give the farmer’s name and address and state the election under section 451(f) and Regulation 1.451-6. Identify the damaged crops, cause and dates of damage and explain how normal practice meets the more-than-50% test. List payments by crop with dates, amounts and insurer names. In the following year, report deferred proceeds on line 6d. Apply the election consistently to covered proceeds of the same business. Different rules govern certain weather-related livestock sales. Never assume a disaster payment automatically postpones income."
       ],
       [
         "Test Income Averaging Separately",
@@ -322,7 +322,7 @@ export default [
         "Compare the Schedule J result with ordinary tax before electing."
       ]
     ],
-    "The insurer allocates $15,000 to damaged crops normally sold next year and $4,000 to price decline. Lee uses cash accounting, receives the payment in the damage year and makes a valid election. Reconcile $19,000 received to $4,000 included now and $15,000 next year.",
+    "Lee uses cash accounting and receives $19,000 in the damage year. The insurer attributes $15,000 to hail damage and $4,000 to a price decline. Lee normally reports 70% of the affected crop’s income in the next year, so the timing test is met. With a valid election, Lee includes $4,000 now and all $15,000 of the damage payment next year.",
     "Schedule J spreads a tax calculation. A valid crop insurance election changes when income enters the return.",
     "If $21,000 is elected on Schedule J, how much is considered in each base year?",
     [
@@ -339,16 +339,16 @@ export default [
         "Read the loss description."
       ],
       [
-        "Which record best supports the usual year of crop sales?",
+        "A cash-method farmer receives hail insurance proceeds in the damage year. Which normal reporting pattern meets the income timing test for deferral?",
         [
-          "Land appraisal",
-          "Prior settlement statements",
-          "Current insurance premium",
-          "Loan maturity schedule"
+          "50% of crop income in the next year",
+          "55% of crop income in the next year",
+          "45% of crop income in the next year",
+          "All crop income in the damage year"
         ],
         1,
-        "Historical settlement dates show when the farmer usually markets the crop.",
-        "Look for evidence of actual sales timing."
+        "The farmer must normally report more than half of the affected crop’s income in a later year. Prior sales records can support the 55% pattern. Exactly 50% falls short.",
+        "Compare the usual share reported after the damage year with one half."
       ],
       [
         "An eligible farmer elects $36,000 under Schedule J. What share is used in each base year?",
@@ -492,7 +492,7 @@ export default [
     "3.7.2",
     "Preserving Collection Review",
     "The notice offers a hearing. The client has already called about a payment plan. Treat those as two open tasks with separate evidence of completion.",
-    "A timely Collection Due Process request can preserve judicial review. Read the actual notice before choosing a hearing or administrative appeal.",
+    "A timely Collection Due Process (CDP) request can preserve judicial review. Read the actual notice before choosing a hearing or administrative appeal.",
     [
       [
         "Calendar the Right Event",
@@ -504,7 +504,7 @@ export default [
       ],
       [
         "Compare the Consequences",
-        "A timely CDP request generally suspends levy for the matter and pauses the collection limitations period. A determination generally has a 30-day Tax Court petition period. A late request may qualify for an equivalent hearing within its separate window. Its decision ordinarily lacks the CDP route to court. CAP offers quick review of certain collection actions, generally after a manager conference, without judicial review of that CAP decision."
+        "A timely Collection Due Process (CDP) request generally suspends levy for the matter and pauses the collection limitations period. A determination generally has a 30-day Tax Court petition period. A late request may qualify for an equivalent hearing within its separate window. Its decision ordinarily lacks the CDP route to court. The Collection Appeals Program (CAP) offers quick review of certain collection actions, generally after a manager conference. You cannot seek judicial review of a CAP decision."
       ]
     ],
     [
@@ -957,7 +957,7 @@ export default [
         [
           "The balance feels too high",
           "We request a different examiner",
-          "Invoice 8 documents a repair to the existing roof",
+          "Invoice 8 shows a roof repair",
           "We would prefer to pay next year"
         ],
         2,
@@ -1480,7 +1480,7 @@ export default [
     [
       [
         "Build the Safeguards",
-        "A written information security plan should identify who coordinates safeguards, what sensitive information exists, how risks are assessed and what controls address them. Include employee training, service provider oversight, secure disposal, tested backups, access reviews and a response process. Reassess when systems, staffing or risks change."
+        "Tax preparation firms must maintain a written information security plan. Identify who coordinates safeguards, what sensitive information exists, how risks are assessed and what controls address them. Include employee training, service provider oversight, secure disposal, tested backups, access reviews and a response process. Reassess when systems, staffing or risks change."
       ],
       [
         "Verify Before Disclosure",
@@ -1488,7 +1488,7 @@ export default [
       ],
       [
         "Respond and Record",
-        "Use the incident plan to contain exposure with qualified technical help and preserve evidence. Contact the local IRS Stakeholder Liaison promptly for a tax professional data loss. Coordinate with state tax agencies, legal advisers, insurers and other authorities as applicable. Determine notification requirements from the facts and governing law. Record actions, responsible people and times."
+        "Use the incident plan to contain exposure with qualified technical help and preserve evidence. Contact the local IRS Stakeholder Liaison promptly for a tax professional data loss. Coordinate with state tax agencies, legal advisers, insurers and other authorities as applicable. Determine notification requirements from the facts and governing law. Preserve original messages and access logs. Record actions, responsible people and times."
       ]
     ],
     [
@@ -1512,51 +1512,51 @@ export default [
     "What if the office learns another employee already sent the files?",
     [
       [
-        "An unexpected email requests a full return. What best verifies the request?",
+        "An email from a familiar client address asks the firm to send a return to a new address. Which check independently verifies the request?",
         [
-          "Reply to the message",
-          "Call a verified client number",
-          "Use the new signature block",
-          "Trust the familiar logo"
+          "Ask for confirmation in the same email thread",
+          "Call the client at a number verified before the email",
+          "Compare the sender address with last year’s messages",
+          "Call the direct number supplied in the new message"
         ],
         1,
         "A known contact channel provides independent confirmation. The same email may be controlled by someone else.",
         "Choose a channel independent of the request."
       ],
       [
-        "Which IRS contact should a tax professional promptly alert to client data theft?",
+        "A tax firm confirms theft of client data. Which IRS contact should receive the firm’s initial breach report?",
         [
           "Local Stakeholder Liaison",
-          "Tax Court clerk",
-          "Appeals settlement officer",
-          "Refund status hotline"
+          "Practitioner Priority Service",
+          "IRS e-Help Desk",
+          "Identity Protection Specialized Unit"
         ],
         0,
-        "The IRS directs tax professionals to their Stakeholder Liaison for a data breach.",
+        "The local Stakeholder Liaison routes the report to the IRS data breach team. The e-Help Desk can help the firm obtain a replacement EFIN later.",
         "Use the professional data-loss reporting route."
       ],
       [
-        "Which practice best permits attribution of access to a particular worker?",
+        "Several preparers use the same workstation. Which control lets the access log identify who opened a client file?",
         [
-          "One shared office login",
-          "A shared recovery code",
-          "A common inbox password",
-          "Individual staff credentials"
+          "Encryption of the workstation drive",
+          "Automatic locking after inactivity",
+          "A log of the workstation’s IP address",
+          "Individual accounts with unique credentials"
         ],
         3,
-        "Individual accounts allow access to be traced and withdrawn for the appropriate person.",
+        "Individual accounts tie file activity to a worker. An IP address may identify the shared workstation, but several people use it.",
         "Consider the audit trail after a departure."
       ],
       [
-        "After a suspected disclosure, which action protects the incident record?",
+        "A suspicious message may have led to a disclosure. Which record best lets investigators reconstruct what happened and when?",
         [
-          "Erase the mailbox",
-          "Overwrite the access log",
-          "Preserve relevant evidence",
-          "Discard the original message"
+          "The help desk ticket and a screenshot of the message",
+          "The client list and the latest permissions report",
+          "The original message, access logs and dated response notes",
+          "The backup inventory and the last security review"
         ],
         2,
-        "Preservation supports investigation and accurate notifications. Coordinate containment with the response lead.",
+        "The original message preserves sender and routing details. Logs show account activity and dated notes identify the response steps. A screenshot can omit those details.",
         "Think about what investigators will need."
       ]
     ],
