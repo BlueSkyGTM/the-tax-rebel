@@ -74,31 +74,56 @@ export default async function pip(req, res) {
   try {
     const messages = prepare(req.body)
     if (!messages) return send(400, { error: 'Check the lesson and message.' })
-    const token = req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN
+    const router = process.env.OPENROUTER_API_KEY
+    const token = router || req.headers['x-vercel-oidc-token'] || process.env.VERCEL_OIDC_TOKEN
     if (!token) return unavailable('identity')
     const signal = AbortSignal.timeout(20000)
-    const models = await fetch(gateway + '/models', { signal })
-    const pricing = (await models.json()).data.find((entry) => entry.id === model)?.pricing
-    if (
-      !pricing ||
-      !('input' in pricing) ||
-      !('output' in pricing) ||
-      !Object.values(pricing).every((v) => v === '0' || v === 0)
+    if (!router) {
+      const models = await fetch(gateway + '/models', { signal })
+      const pricing = (await models.json()).data.find((entry) => entry.id === model)?.pricing
+      if (
+        !pricing ||
+        !('input' in pricing) ||
+        !('output' in pricing) ||
+        !Object.values(pricing).every((v) => v === '0' || v === 0)
+      )
+        return unavailable('model-price')
+    }
+    const upstream = await fetch(
+      (router ? 'https://openrouter.ai/api/v1' : gateway) + '/chat/completions',
+      {
+        method: 'POST',
+        headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
+        signal,
+        body: JSON.stringify({
+          model: router ? 'openrouter/free' : model,
+          messages,
+          max_tokens: 1400,
+          temperature: 0.3,
+        }),
+      },
     )
-      return unavailable('model-price')
-    const upstream = await fetch(gateway + '/chat/completions', {
-      method: 'POST',
-      headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
-      signal,
-      body: JSON.stringify({ model, messages, max_tokens: 1400, temperature: 0.3 }),
-    })
-    if (!upstream.ok) return unavailable('gateway-' + upstream.status)
+    if (!upstream.ok) {
+      const reason = (await upstream.json().catch(() => ({}))).error?.message || ''
+      const category = /payment method|credit card/i.test(reason)
+        ? 'payment-method'
+        : /free tier|free plan/i.test(reason)
+          ? 'free-tier'
+          : /restricted|not allowed|policy/i.test(reason)
+            ? 'policy'
+            : /credit|balance/i.test(reason)
+              ? 'credits'
+              : /permission|scope|authorized/i.test(reason)
+                ? 'authorization'
+                : 'upstream'
+      return unavailable((router ? 'router-' : 'gateway-') + upstream.status + '-' + category)
+    }
     const choice = (await upstream.json()).choices?.[0]
     const reply = choice?.message?.content
     if (typeof reply !== 'string' || !reply.trim() || reply.includes('<think>'))
-      return unavailable(choice?.finish_reason==='length'?'length':'empty')
+      return unavailable(choice?.finish_reason === 'length' ? 'length' : 'empty')
     return send(200, { reply: reply.trim().slice(0, 1600) })
   } catch (error) {
-    return unavailable(error.name==='TimeoutError'?'timeout':'service')
+    return unavailable(error.name === 'TimeoutError' ? 'timeout' : 'service')
   }
 }
