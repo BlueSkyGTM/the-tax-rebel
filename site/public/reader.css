@@ -130,14 +130,9 @@
 .study .defined {
   display: inline;
   font: inherit;
-  color: inherit;
-  border-bottom: 1px dashed var(--purple);
+  color: var(--purple);
   line-height: 1.2;
   text-align: left;
-}
-.study .defined:hover,
-.study .defined:focus {
-  color: var(--purple);
 }
 .study .example {
   border-left: 3px solid var(--gold);
