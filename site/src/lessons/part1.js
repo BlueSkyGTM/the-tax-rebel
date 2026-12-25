@@ -696,7 +696,7 @@ export default [
     "Identify the event date, eligibility changes, basis records and payments that need updating.",
     [
       ["Revisit the Household","A marriage generally changes filing choices based on December 31 status. Compare combined tax, joint liability, credit restrictions and withholding. A child’s birth can change credits and care needs. A child born during the year generally meets the time test if the home was the child’s home for more than half the time alive, allowing qualifying temporary absences."],
-      ["Document a Separation","Establish custody by nights and test special rules before accepting a state decree. A post-2008 decree alone generally cannot release a child to a noncustodial parent. Use Form 8332 or a qualifying equivalent. The release can move the dependent claim and child-related tax credit. HOH, EITC and dependent care tests remain with the qualifying custodial household.","Property transferred between spouses or incident to divorce generally carries basis without current gain. Obtain improvement and depreciation records. Check exceptions such as a nonresident alien transferee."],
+      ["Document a Separation","Establish custody by nights and test special rules before accepting a state decree. A post-2008 decree alone generally cannot release a child to a noncustodial parent. Use Form 8332 or a qualifying equivalent. The release can move the dependent claim and child-related tax credit. HOH, EITC and dependent care tests remain with the qualifying custodial household.","Use Part I of Form 8332 for the current year and Part II to list future years. A release can cover more than one year. The noncustodial parent attaches a copy for each year the release is used. Read the years on the form before carrying last year’s claim forward.","A parent wants to undo an earlier release and gives the other parent a copy of the signed Part III revocation in November 2024. The earliest affected return is 2025. The rule looks to the year after notice or a reasonable effort to give notice. Keep proof of delivery or attempted delivery and attach a copy of the revocation each year the child is claimed because of it.","Property transferred between spouses or incident to divorce generally carries basis without current gain. Obtain improvement and depreciation records. Check exceptions such as a nonresident alien transferee."],
       ["Review Employment and Retirement","A job change can create excess Social Security withholding across employers. Compare a direct rollover with a payout, update Form W-4 or pension withholding and test estimates after a move into consulting. A sale of employer stock or a large conversion can also affect benefit taxation."],
       ["Plan After a Death","Check joint filing for the death year, the two subsequent qualifying surviving spouse years and the child and home requirements. Revisit beneficiary designations, basis at death and whether an estate return for portability merits attention."]
     ],
@@ -715,7 +715,8 @@ export default [
     [
       ["Publication 504","https://www.irs.gov/pub/irs-prior/p504--2025.pdf"],
       ["Publication 501","https://www.irs.gov/pub/irs-prior/p501--2025.pdf"],
-      ["Publication 559","https://www.irs.gov/pub/irs-prior/p559--2025.pdf"]
+      ["Publication 559","https://www.irs.gov/pub/irs-prior/p559--2025.pdf"],
+      ["Form 8332 · Release and Revocation", "https://www.irs.gov/pub/irs-pdf/f8332.pdf"]
     ]
   ],
   [

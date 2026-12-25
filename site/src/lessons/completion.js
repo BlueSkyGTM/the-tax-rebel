@@ -108,7 +108,9 @@ export default [
       ],
       [
         "Compare the Funding Promises",
-        "An ordinary SEP uses employer contributions. A SIMPLE IRA permits employee salary reductions and generally requires a matching or nonelective employer contribution. Ordinarily an employer with 100 or fewer employees earning at least $5,000 in the prior year can qualify if it maintains no other plan, subject to exceptions. Test individual eligibility separately. The usual employee test looks for $5,000 in any two preceding years and a reasonable expectation of $5,000 this year."
+        "An ordinary SEP uses employer contributions. A SIMPLE IRA permits employee salary reductions and generally requires a matching or nonelective employer contribution. Ordinarily an employer with 100 or fewer employees earning at least $5,000 in the prior year can qualify if it maintains no other plan, subject to exceptions. Test individual eligibility separately. The usual employee test looks for $5,000 in any two preceding years and a reasonable expectation of $5,000 this year.",
+        "For a standard SIMPLE IRA, ask whether the employer chose to match deferrals or fund eligible employees regardless of their elections. With the ordinary match, the employer pays one dollar per dollar deferred up to 3% of pay. On $50,000 of compensation the cap is $1,500. A $900 deferral earns a $900 match. A $2,000 deferral earns $1,500. An employee deferring nothing receives no match.",
+        "With the usual 2% nonelective option, the same eligible worker receives $1,000 even with no deferral. Count no more than $350,000 of compensation under this option in 2025. Check which formula the employer actually adopted before applying the ordinary rates. Publication 560 describes the permitted variations."
       ],
       [
         "Choose the Plan Structure",
@@ -190,7 +192,9 @@ export default [
         "A rate adjusted for the way an owner’s contribution reduces eligible self-employment earnings."
       ]
     ],
-    []
+    [
+      ["Publication 560 · SIMPLE IRA Contributions", "https://www.irs.gov/pub/irs-prior/p560--2025.pdf#page=16"]
+    ]
   ],
   [
     "2.23.1",
