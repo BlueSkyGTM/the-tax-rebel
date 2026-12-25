@@ -204,7 +204,8 @@ export default [
       ],
       [
         "Follow the Landowner’s Payment",
-        "An individual receiving crop or livestock shares without material participation generally uses Form 4835. Its result flows to Schedule E. Ordinary fixed cash rent for farmland without substantial services generally goes directly to Schedule E. The tenant’s own operations stay separate. Keep the agreement and dated evidence of actual duties."
+        "An individual receiving crop or livestock shares without material participation generally uses Form 4835. Its result flows to Schedule E. Ordinary fixed cash rent for farmland without substantial services generally goes directly to Schedule E. The tenant’s own operations stay separate. Keep the agreement and dated evidence of actual duties.",
+        "Keep separate dates for receiving and selling the crop. A landlord without material participation receives wheat as rent in October, stores it and sells it in January for $12,600. Report the $12,600 on Form 4835 for the sale year, when the wheat becomes money. Had the landlord fed that wheat to livestock instead, use its fair market value when fed. When the lease requires material participation and the landlord actually provides it, net farm earnings generally enter the self-employment tax calculation."
       ],
       [
         "Reconcile the Sales Ledger",
@@ -286,7 +287,9 @@ export default [
         "Rent based on a share of agricultural production or its proceeds."
       ]
     ],
-    []
+    [
+      ["Publication 225 · Crop Shares", "https://www.irs.gov/pub/irs-prior/p225--2025.pdf#page=11"]
+    ]
   ],
   [
     "2.23.2",
@@ -694,7 +697,8 @@ export default [
     [
       [
         "Scope the Request",
-        "A correspondence examination generally addresses specified issues in writing. An office examination brings records to an IRS office. A field examination often involves a revenue agent reviewing books and operations on site. Confirm the period, return, response date, representative authority and method of delivery. A matching notice can propose a change without being a full examination."
+        "A correspondence examination generally addresses specified issues in writing. An office examination brings records to an IRS office. A field examination often involves a revenue agent reviewing books and operations on site. Confirm the period, return, response date, representative authority and method of delivery. A matching notice can propose a change without being a full examination.",
+        "An agent inspecting inventory at the business may use Form 4564, Information Document Request, to ask for year-end counts and invoices. Translate each request into a specific file and a person responsible. For a December 31 count, a January report alone leaves a gap. Reconcile purchases and shipments between the two dates, attach the underlying records and show how the total agrees with the return."
       ],
       [
         "Build an Evidence Schedule",
@@ -780,7 +784,9 @@ export default [
         "An examiner’s request identifying records or explanations needed to examine specific issues."
       ]
     ],
-    []
+    [
+      ["IRS Examination Manual · Form 4564", "https://www.irs.gov/irm/part4/irm_04-010-002r"]
+    ]
   ],
   [
     "3.8.2",

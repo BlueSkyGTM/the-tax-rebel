@@ -476,7 +476,8 @@ export default [
       ],
       [
         "Apply the Convention",
-        "Start with business basis, subtract any section 179 deduction, then subtract any special depreciation allowance. For ordinary five- and seven-year machinery using 200% declining balance and the half-year convention, Table A-1 gives first-year rates of 20% and 14.29%. Check the mid-quarter test across applicable property before selecting that table."
+        "Start with business basis, subtract any section 179 deduction, then subtract any special depreciation allowance. For ordinary five- and seven-year machinery using 200% declining balance and the half-year convention, Table A-1 gives first-year rates of 20% and 14.29%. Check the mid-quarter test across applicable property before selecting that table.",
+        "To read Table A-1, stay in the column for the asset’s recovery period and move down one row each year. A new tractor with $25,000 of five-year basis under the half-year convention gets $5,000 in year one. Year two gives 32% of the initial $25,000, or $8,000. You can check the table by applying the full declining balance rate of 40% to the $20,000 remaining. Applying 32% to the reduced basis would count the first year twice."
       ]
     ],
     [

@@ -856,7 +856,8 @@ export default [
       ],
       [
         "Verify Combat Service",
-        "Qualifying combat zone service during part of a month can qualify the entire month. Eligible enlisted members and warrant officers generally exclude qualifying active duty pay. Other commissioned officers face a ceiling based on the highest enlisted pay plus qualifying hostile fire or imminent danger pay. Combat pay generally remains subject to Social Security and Medicare taxes. Check the election to count all of a person’s nontaxable combat pay for earned income credit purposes."
+        "Qualifying combat zone service during part of a month can qualify the entire month. Eligible enlisted members and warrant officers generally exclude qualifying active duty pay. Other commissioned officers face a ceiling based on the highest enlisted pay plus qualifying hostile fire or imminent danger pay. Combat pay generally remains subject to Social Security and Medicare taxes.",
+        "On a joint return, each spouse makes an independent earned income credit election for all of that spouse’s nontaxable combat pay. If the spouses received $6,000 and $2,500, compare four possible additions to earned income. They can count zero, $2,500, $6,000 or $8,500. They cannot pick $4,000 to maximize the credit. Run the credit calculation for each choice because more earned income can raise or reduce the credit."
       ],
       [
         "Reconcile Reported Tips",
@@ -938,7 +939,8 @@ export default [
       [
         "Form 1040 Instructions · Schedule 2",
         "https://www.irs.gov/instructions/i1040gi"
-      ]
+      ],
+      ["Publication 596 · Combat Pay Election", "https://www.irs.gov/pub/irs-prior/p596--2025.pdf#page=20"]
     ]
   ],
   [

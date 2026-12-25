@@ -294,7 +294,8 @@ export default [
       ],
       [
         "Use the Nonresident Schedule",
-        "On Schedule A (Form 1040-NR), generally include state and local income taxes paid or withheld on effectively connected earnings. The 2025 limit generally starts at $40,000, or $20,000 for married filing separately, with a reduction at higher modified AGI. Personal medical bills and personal residence property taxes do not belong in this calculation. Certain gifts to qualifying U.S. charities and eligible casualty or theft losses can qualify without a direct connection to business earnings. Check substantiation and applicable limits."
+        "On Schedule A (Form 1040-NR), generally include state and local income taxes paid or withheld on effectively connected earnings. The 2025 limit generally starts at $40,000, or $20,000 for married filing separately, with a reduction at higher modified AGI. Personal medical bills and personal residence property taxes do not belong in this calculation. Certain gifts to qualifying U.S. charities and eligible casualty or theft losses can qualify without a direct connection to business earnings. Check substantiation and applicable limits.",
+        "Start with the line printed on the return. Schedule A for Form 1040-NR, line 1a, asks for state and local income taxes connected with the U.S. business. There is no general sales tax election on that line. A worker who paid $1,800 of state income tax on connected wages and $2,200 of personal sales tax starts with $1,800, even though the sales tax was larger."
       ],
       [
         "Check the Treaty Exception",

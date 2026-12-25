@@ -11,7 +11,8 @@ export default [
       ],
       [
         "Read the Agreement and Test It",
-        "Identify the grantor, trustee and beneficiaries. Check who can revoke the arrangement, direct the trustee or benefit from the assets. If the grantor is treated as owner of the entire trust under the grantor trust rules, its income is generally taxed to that grantor. Trusts can also have portions with different owners."
+        "Identify the grantor, trustee and beneficiaries. Check who can revoke the arrangement, direct the trustee or benefit from the assets. If the grantor is treated as owner of the entire trust under the grantor trust rules, its income is generally taxed to that grantor. Trusts can also have portions with different owners.",
+        "Trace who can take the property back. If the settlor alone can revoke the entire trust and reclaim every asset, section 676 generally treats the settlor as owner of all of it. A trustee who earns $8,000 of interest and pays $2,000 to a beneficiary leaves the settlor reporting $8,000. If the power covers only one account, identify the income of that portion and test the rest separately."
       ],
       [
         "Follow Each Payment",
@@ -93,7 +94,8 @@ export default [
       [
         "Section 676",
         "https://www.law.cornell.edu/uscode/text/26/676"
-      ]
+      ],
+      ["Section 676 · Power to Revoke", "https://www.law.cornell.edu/uscode/text/26/676"]
     ]
   ],
   [
