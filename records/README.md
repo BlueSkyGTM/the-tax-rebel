@@ -47,3 +47,5 @@ Each run avoids repeated question families. Separate runs can overlap with one a
 [Reading and question review](07-reading.md) follows all 2,473 uncertain matches, describes the revisions and records the 15-question follow-up.
 
 [Collection lessons and repeat exams](08-collection.md) records the source checks, pilot decisions, new practice coverage and repeat forecasts.
+
+[Remaining lesson and reference review](09-followup.md) records the dispositions for the 907 items from the December 24 snapshot, numerical checks, corrections and remaining assumptions.

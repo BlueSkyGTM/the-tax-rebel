@@ -1,5 +1,6 @@
 import practiceSet from './lessons/practice-set.js'
 import { extendCollection } from './collection.js'
+import decisions from './lessons/decisions.js'
 import applications from './lessons/applications.js'
 import reasoning from './lessons/reasoning.js'
 import businessCases from './lessons/business-cases.js'
@@ -530,15 +531,22 @@ for (const lesson of lessons) {
   // Append for stable section IDs. The reader places each passage beside its rule.
   lesson.outlineSize = lesson.steps.length + lesson.detail.length
   lesson.after = []
-  for (const [id, after, passage, title, url] of applications) {
-    if (id !== lesson.id) continue
-    const key = 'application/' + id + '/' + lesson.after.length
-    sources[key] = [title, url]
-    lesson.refs.push(key)
-    lesson.after.push(after - 1)
-    lesson.detail.push([title, passage])
+  lesson.passageSources = {}
+  function appendPassages(rows, prefix) {
+    for (const [id, after, passage, title, url] of rows) {
+      if (id !== lesson.id) continue
+      const key = prefix + '/' + id + '/' + lesson.after.length
+      sources[key] = [title, url]
+      lesson.refs.push(key)
+      lesson.passageSources[lesson.steps.length + lesson.detail.length] = { title, url }
+      lesson.after.push(after - 1)
+      lesson.detail.push([title, passage])
+    }
   }
+  // Preserve saved positions from both earlier releases.
+  appendPassages(applications, 'application')
   extendCollection(lesson, sources, terms)
+  appendPassages(decisions, 'decision')
   lesson.questions.push(...practiceSet.filter(q => q.lesson === lesson.id))
   const unit = moduleFor(lesson)
   const seen = new Set()

@@ -41,7 +41,7 @@ export function highlights(root, l, { read, save, ask, notify }) {
   widget.className = 'quoteTools'
   widget.hidden = true
   widget.innerHTML =
-    '<button type="button">Highlight</button><button type="button">Ask Pip</button>'
+    '<button type="button">Highlight</button><button type="button">Ask Pip</button><a target="_blank" rel="noopener noreferrer" hidden>Source ↗</a>'
   root.appendChild(widget)
   function repaint() {
     const ranges = read()
@@ -51,7 +51,7 @@ export function highlights(root, l, { read, save, ask, notify }) {
       CSS.highlights.set('study-clips', new Highlight(...ranges))
   }
   repaint()
-  const [mark, pip] = widget.children
+  const [mark, pip, source] = widget.children
   let clip
   function update() {
     const s = getSelection()
@@ -68,6 +68,13 @@ export function highlights(root, l, { read, save, ask, notify }) {
     before.setEnd(r.startContainer, r.startOffset)
     clip = { paragraph: index, start: before.toString().length, text: r.toString() }
     const section = p.closest('[data-section]')
+    const ref = l.passageSources[section?.dataset.section]
+    source.hidden = !ref
+    if (ref) {
+      source.href = ref.url
+      source.title = ref.title
+      source.setAttribute('aria-label', 'Open ' + ref.title + ' in a new tab')
+    }
     pip.hidden = !section
     pip.onclick = () => {
       hide()

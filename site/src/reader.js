@@ -86,7 +86,26 @@ export function readingSections(l) {
     }
     offset += weights[i]
   }
-  return (layouts[l.id] || sequence).map((entry) => {
+  // Custom layouts split a few old sections. Place later additions only
+  // after the last piece of their parent, leaving existing order intact.
+  const layout = layouts[l.id]
+  const position = (entry) => (Array.isArray(entry) ? entry[0] : entry)
+  const arranged = layout
+    ? layout.flatMap((entry, i) => {
+        const parent = position(entry)
+        if (layout.slice(i + 1).some((other) => position(other) === parent)) return [entry]
+        return [
+          entry,
+          ...sequence.filter(
+            (idx) =>
+              idx >= l.outlineSize &&
+              l.after[idx - l.outlineSize] === parent &&
+              !layout.includes(idx),
+          ),
+        ]
+      })
+    : sequence
+  return arranged.map((entry) => {
     const [idx, ...positions] = Array.isArray(entry) ? entry : [entry]
     const indices = positions.length ? positions : sections[idx].slice(1).map((_, i) => i)
     const heading = headings

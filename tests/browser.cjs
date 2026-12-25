@@ -69,6 +69,20 @@ const assert = require('node:assert/strict')
       assert.equal(await p.locator('.readingList details[open]').count(), 0)
       await p.keyboard.press('Escape')
       await p.evaluate(() => {
+        const para = Array.from(document.querySelectorAll('.lessonSection p')).find((el) =>
+          el.innerText.includes('receipts from design work'),
+        )
+        const range = new Range()
+        range.selectNodeContents(para)
+        getSelection().removeAllRanges()
+        getSelection().addRange(range)
+      })
+      const source = p.locator('.quoteTools a:visible')
+      await source.waitFor()
+      assert.match(await source.getAttribute('href'), /p501--2025.pdf$/)
+      const bounds = await source.boundingBox()
+      assert.ok(bounds.x + bounds.width <= width)
+      await p.evaluate(() => {
         const node = document.querySelector('.lessonSection p').firstChild
         const range = new Range()
         range.setStart(node, 0)

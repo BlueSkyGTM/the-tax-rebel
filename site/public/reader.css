@@ -499,6 +499,7 @@ html:has(.drawer[open]) {
   border-radius: 10px;
   overflow: hidden;
 }
+.quoteTools a,
 .quoteTools button {
   padding: 11px 16px;
   font-weight: 600;
@@ -508,6 +509,19 @@ html:has(.drawer[open]) {
 .quoteTools button + button {
   border-left: 1px solid var(--rule);
   color: var(--purple);
+}
+.quoteTools a {
+  border-left: 1px solid var(--rule);
+  color: var(--fg);
+  text-decoration: none;
+  align-self: center;
+  white-space: nowrap;
+}
+@media (max-width: 390px) {
+  .quoteTools a,
+  .quoteTools button {
+    padding-inline: 9px;
+  }
 }
 .savedClips blockquote {
   margin: 15px 0 24px;

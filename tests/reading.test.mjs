@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { lessons, findLesson } from '../site/src/course.js'
+import decisions from '../site/src/lessons/decisions.js'
 import applications from '../site/src/lessons/applications.js'
 import { readingSections, readingList } from '../site/src/reader.js'
 import { prepare } from '../site/src/pip-context.js'
@@ -34,12 +35,13 @@ test('reader preserves each original paragraph and worked case while grouping ch
   }
 })
 test('each teaching addition has one home, a source in the drawer and a paragraph in Pip', () => {
-  for (const [id, after, text, title, url] of applications) {
+  for (const [id, after, text, title, url] of [...applications, ...decisions]) {
     const l = findLesson(id)
     assert.ok(Number.isInteger(after) && after > 0 && after <= l.outlineSize, id)
     const matches = readingSections(l).filter((s) => s.copy.includes(text))
     assert.equal(matches.length, 1, id)
     const section = matches[0].idx
+    assert.deepEqual(l.passageSources[section], { title, url }, id)
     assert.equal(l.after[section - l.outlineSize], after - 1)
     assert.ok(
       Object.values(readingList(l))
@@ -79,4 +81,33 @@ test('short answer follow-up evidence occurs verbatim at the cited lesson positi
     for (const [key, quote] of evidence)
       assert.ok(quote && lines.get(key)?.includes(quote), number + ' ' + key)
   })
+})
+
+test('every chapter has new decision practice without duplicating the original prose', () => {
+  const all = new Set(applications.map((row) => row[2]))
+  for (const l of lessons) {
+    const rows = decisions.filter((row) => row[0] === l.id)
+    if (!l.collection) assert.ok(rows.length, l.id)
+    for (const [, , copy] of rows) {
+      assert.ok(!all.has(copy), l.id)
+      all.add(copy)
+    }
+  }
+})
+
+test('separate the exam-year rules from current procedures and ambiguous question keys', () => {
+  const check = (id, ...terms) => {
+    const copy = readingSections(findLesson(id))
+      .flatMap((s) => s.copy)
+      .join(' ')
+    for (const word of terms) assert.ok(copy.includes(word), id + ' ' + word)
+  }
+  check('1.1.7', '$5,100', '$10,200')
+  check('1.2.3', '$84,000', 'remaining or inclusive')
+  check('1.3.1', 'otherwise allowable', '2% floor')
+  check('1.4.2', '$68,500', '$119,550', '$40,029')
+  check('2.3.2', 'March 16, 2026', '$2,040')
+  check('2.11.2', 'incidental mailing', 'independent business relationship')
+  check('3.6.2', 'Sunday', 'January 11')
+  check('3.10.3', 'removed that limit in 2026', 'three eligible accounts')
 })
