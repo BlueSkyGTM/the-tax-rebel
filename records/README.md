@@ -43,3 +43,5 @@ Each run avoids repeated question families. Separate runs can overlap with one a
 [Blind test, source checks and retest](blind/README.md) covers the three scored outlines, 45 harder questions and the follow-up on 13 revised lessons.
 
 [Question bank review and remaining lessons](depth/README.md) adds the triage script, source decisions, blind attempts and follow-ups for the previously uncited lessons.
+
+[Reading and question review](07-reading.md) follows all 2,473 uncertain matches, describes the revisions and records the 15-question follow-up.

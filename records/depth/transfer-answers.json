@@ -1,0 +1,243 @@
+[
+  {
+    "number": 1,
+    "status": "direct",
+    "answer": "Each reports $78,000 ÷ 2 = $39,000 of wages. The spouse who earned the separate interest reports $39,900 including the $900. The other reports $39,000. Both attach Form 8958.",
+    "evidence": [
+      [
+        "1.1.2/8",
+        "Usually each spouse reports half the community income plus their own separate income and attaches Form 8958."
+      ]
+    ]
+  },
+  {
+    "number": 2,
+    "status": "direct",
+    "answer": "The tax-free fraction is $18,000 ÷ ($81,000 + $9,000) = 20%. The withdrawal recovers $1,800 of basis, leaving $9,000 − $1,800 = $7,200 taxable and $18,000 − $1,800 = $16,200 of basis to carry forward.",
+    "evidence": [
+      [
+        "1.2.3/6",
+        "divide available after-tax basis by the combined year-end traditional, SEP and SIMPLE IRA balances plus that year’s counted distributions and conversions"
+      ],
+      [
+        "1.2.3/6",
+        "Recover $1,200 of basis, report $4,800 taxable and carry $10,800 of basis forward."
+      ]
+    ]
+  },
+  {
+    "number": 3,
+    "status": "direct",
+    "answer": "At age 73 the applicable factor is 26.5. The required withdrawal is $265,000 ÷ 26.5 = $10,000. The valid QCD covers $6,000 of it, leaving $4,000.",
+    "evidence": [
+      [
+        "1.2.3/7",
+        "divide the adjusted December 31, 2024 balance by the factor for the owner’s age in 2025. At 73, the Uniform Lifetime Table gives 26.5."
+      ],
+      [
+        "1.2.3/9",
+        "A QCD counts toward the year’s required withdrawal."
+      ]
+    ]
+  },
+  {
+    "number": 4,
+    "status": "direct",
+    "answer": "For 2025, the age-62 employee can defer $16,500 + $5,250 = $21,750 in an ordinary SIMPLE IRA or $23,500 + $11,250 = $34,750 in a regular 401(k). The 401(k) allows $13,000 more.",
+    "evidence": [
+      [
+        "2.22.2/4",
+        "The ordinary 2025 SIMPLE IRA deferral limit is $16,500."
+      ],
+      [
+        "2.22.2/4",
+        "Someone turning 60 through 63 during 2025 can use a $5,250 catch-up instead of the ordinary catch-up."
+      ],
+      [
+        "2.22.2/5",
+        "Compare the same 62-year-old in a regular 401(k) allowing catch-ups. With sufficient pay and no other deferrals, the 2025 employee ceiling is $23,500 plus $11,250, or $34,750."
+      ]
+    ]
+  },
+  {
+    "number": 5,
+    "status": "direct",
+    "answer": "The owner’s ordinary share is 40% × $75,000 = $30,000. The guaranteed payment covers the $36,000 − $30,000 = $6,000 shortfall. The owner gets $36,000 total, leaving $75,000 − $36,000 = $39,000 for the others.",
+    "evidence": [
+      [
+        "2.3.2/6",
+        "On $80,000 before the guarantee, that partner’s ordinary share is $20,000. Only the $4,000 shortfall is a guaranteed payment. The partner receives $24,000 in total and the other partners divide $56,000."
+      ]
+    ]
+  },
+  {
+    "number": 6,
+    "status": "direct",
+    "answer": "Net purchases are $12,000 − $1,200 − $600 = $10,200. With no opening inventory, adding $300 freight gives $10,500 available for sale. Subtracting $2,500 ending inventory leaves $8,000 cost of goods sold.",
+    "evidence": [
+      [
+        "2.2.1/5",
+        "Its trade discount takes $1,000 off the invoice and the supplier credits another $500 for a return. That leaves $8,500 of net purchases."
+      ],
+      [
+        "2.2.1/5",
+        "Add $300 of freight to bring the goods to the shop."
+      ],
+      [
+        "2.2.1/5",
+        "the cost assigned to unsold goods stays in closing inventory."
+      ]
+    ]
+  },
+  {
+    "number": 7,
+    "status": "direct",
+    "answer": "Exclude the $4,000 personal check. The first $7,800 in cash is below the threshold. The second installment two weeks later brings cash for that purchase to $7,800 + $2,500 = $10,300. File Form 8300 for $10,300 within 15 days of the second payment.",
+    "evidence": [
+      [
+        "2.17.1/7",
+        "Count currency for Form 8300."
+      ],
+      [
+        "2.17.1/7",
+        "A personal check drawn on the customer’s own account stays out of the cash total."
+      ],
+      [
+        "2.17.1/6",
+        "For installments count the first payment and later payments within one year of it."
+      ],
+      [
+        "2.17.1/6",
+        "A business receiving more than $10,000 in cash in one transaction or related transactions generally files Form 8300 within 15 days of crossing the threshold."
+      ]
+    ]
+  },
+  {
+    "number": 8,
+    "status": "direct",
+    "answer": "The corporation treats the debt-free land as sold for $96,000 and recognizes $96,000 − $36,000 = $60,000 gain. The shareholder exchanges investment stock for that value and has $96,000 − $75,000 = $21,000 capital gain. The new land basis is $96,000.",
+    "evidence": [
+      [
+        "2.6.2/5",
+        "§336 generally makes the corporation compute gain or loss separately on each distributed asset as if sold at fair value."
+      ],
+      [
+        "2.6.2/5",
+        "Land with $55,000 basis distributed free of debt at $81,000 produces $26,000 corporate gain."
+      ],
+      [
+        "2.6.2/5",
+        "an individual receiving only that land for investment stock with $70,000 basis generally reports $11,000 capital gain and takes $81,000 land basis."
+      ]
+    ]
+  },
+  {
+    "number": 9,
+    "status": "direct",
+    "answer": "The May seller held shares during 2025, so the corporation must furnish her Schedule K-1 by the actual filing date, February 12, 2026. The ordinary Form 1120-S deadline is Monday, March 16, 2026, since March 15 is a Sunday.",
+    "evidence": [
+      [
+        "2.7.1/5",
+        "Furnish Schedule K-1 to everyone who held shares during the year by the day the corporation files."
+      ],
+      [
+        "2.7.1/5",
+        "For a calendar 2025 return that moves from Sunday, March 15 to Monday, March 16, 2026."
+      ]
+    ]
+  },
+  {
+    "number": 10,
+    "status": "direct",
+    "answer": "No. The EA has 65 + 9 = 74 hours, but the three ethics hours above six cannot fill the gap in federal tax education. The shortfall is 66 − 65 = 1 federal tax hour.",
+    "evidence": [
+      [
+        "3.2.4/5",
+        "For a full cycle, plan for 66 qualifying federal tax hours and six ethics hours."
+      ],
+      [
+        "3.2.4/2",
+        "Excess ethics hours cannot replace federal tax education"
+      ]
+    ]
+  },
+  {
+    "number": 11,
+    "status": "direct",
+    "answer": "Give the completed copy by presentation for signature on May 3, 2026. The extended October 2026 due date falls in the later July 2026–June 2027 return period. Keep office records available for three years from its close, through June 30, 2030.",
+    "evidence": [
+      [
+        "3.3.3/5",
+        "Give the client a completed copy no later than presentation for signature."
+      ],
+      [
+        "3.3.3/5",
+        "the July-to-June return period ends June 30, 2026. Keep the records available for three years after that, through June 30, 2029."
+      ],
+      [
+        "3.3.3/5",
+        "A due date including extensions in a later return period shifts the starting point to the close of that later period."
+      ]
+    ]
+  },
+  {
+    "number": 12,
+    "status": "direct",
+    "answer": "No. Emailing existing sales receipts to an EA for return preparation does not shield the underlying transaction records. A confidential request for tax advice would require its own privilege analysis.",
+    "evidence": [
+      [
+        "3.5.1/5",
+        "Separate the request for advice from the records used to prepare the return."
+      ],
+      [
+        "3.5.1/5",
+        "the client cannot shield those facts by sending them to an EA."
+      ],
+      [
+        "3.5.1/5",
+        "isolate any confidential request for tax advice and evaluate that communication on its own"
+      ]
+    ]
+  },
+  {
+    "number": 13,
+    "status": "direct",
+    "answer": "Since the taxpayer did not ask for another inspection of the same year’s books, the IRS ordinarily must investigate and then notify the taxpayer in writing why the additional inspection is necessary.",
+    "evidence": [
+      [
+        "3.8.1/5",
+        "Ordinarily the taxpayer must request the additional inspection or the IRS must investigate and give written notice explaining that another inspection is necessary."
+      ]
+    ]
+  },
+  {
+    "number": 14,
+    "status": "direct",
+    "answer": "No. The summons alone gives the examiner no seizure authority. The government may seek an order compelling production from the U.S. district court where the witness resides or is found.",
+    "evidence": [
+      [
+        "3.8.1/7",
+        "the summons alone gives the examiner no power to seize them."
+      ],
+      [
+        "3.8.1/7",
+        "The government can seek an enforcement order in the US district court where the witness lives or is found."
+      ],
+      [
+        "3.8.1/7",
+        "The court can compel attendance, testimony or production."
+      ]
+    ]
+  },
+  {
+    "number": 15,
+    "status": "direct",
+    "answer": "Yes. Total income or AGI must change by more than $50 to trigger the first test, so exactly $50 does not cross it. A change of more than $14 in total tax, federal income tax withheld, refund or amount owed independently triggers a new declaration. The $15 refund decrease crosses that threshold.",
+    "evidence": [
+      [
+        "3.10.2/4",
+        "Obtain a new declaration if total income or AGI changes by more than $50, or if total tax, federal income tax withheld, refund or amount owed changes by more than $14."
+      ]
+    ]
+  }
+]

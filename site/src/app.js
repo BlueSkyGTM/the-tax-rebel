@@ -1,5 +1,5 @@
 import { highlights } from './highlights.js'
-import { readingList, references, chapterLinks, annotate } from './reader.js'
+import { readingSections, readingList, references, chapterLinks, annotate } from './reader.js'
 import { openPip } from './pip.js'
 import { studyPlan, practiceTools, connections } from './study-tools.js'
 import { domains, exam, lockSection, continueSection, localDay } from './exams.js'
@@ -326,18 +326,17 @@ function refreshNotes(l) {
   $('#note').focus()
 }
 function lessonBody(l) {
-  const sections = [...l.steps, ...l.detail]
-  const text = sections
+  const text = readingSections(l)
     .map(
-      ([heading, ...copy], idx) =>
-        `<section class="lessonSection" data-section="${idx}"><h2>${heading}</h2>${copy.map((s) => '<p>' + s + '</p>').join('')}</section>`,
+      ({ heading, copy, idx, indices }) =>
+        `<div class="lessonSection" data-section="${idx}">${heading ? '<h2>' + heading + '</h2>' : ''}${copy.map((s, i) => '<p data-paragraph="' + indices[i] + '">' + s + '</p>').join('')}</div>`,
     )
     .join('')
   return (
     `<div class="fullText" ${shortMode ? 'hidden' : ''}>${text}</div>
- <div class="takeaway" ${shortMode ? '' : 'hidden'}><h2>Key rule</h2><p>${l.recall}</p><h2>Watch for</h2><p>${l.trap}</p></div>` +
+ <div class="takeaway" ${shortMode ? '' : 'hidden'}><p>${l.recall}</p><p>${l.trap}</p></div>` +
     (l.graphic.flow
-      ? `<details class="comparison" ${shortMode ? 'open' : ''}><summary>${l.graphic.title}</summary>${visual(l.graphic)}</details>`
+      ? `<figure class="comparison"><figcaption>${l.graphic.title}</figcaption>${visual(l.graphic)}</figure>`
       : visual(l.graphic))
   )
 }
@@ -352,8 +351,15 @@ function study(l, syncing) {
   const minutes = Math.max(
     1,
     Math.ceil(
-      [l.lead, ...l.steps.flat(), ...l.detail.flat(), l.example].join(' ').split(/\s+/).length /
-        210,
+      [
+        l.lead,
+        ...readingSections(l).flatMap((s) => s.copy),
+        visualText(l.graphic),
+        l.example,
+        l.reasoning,
+      ]
+        .join(' ')
+        .split(/\s+/).length / 210,
     ),
   )
   return `<div class="readerTools">
@@ -369,9 +375,9 @@ function study(l, syncing) {
  <div class="readerMeta"><small>Tax year 2025 · ${minutes} min read</small><div class="readMode" aria-label="Reading mode">${button('mode:full', 'Full lesson', '', 'aria-pressed="' + !shortMode + '"')}${button('mode:quick', 'Quick review', '', 'aria-pressed="' + shortMode + '"')}</div></div>
  <p class="lead">${l.lead}</p>
  <div id="lessonBody">${lessonBody(l)}</div>
- <section class="example"><h2>Worked example</h2><p>${l.example}</p></section>
+ <section class="example" aria-label="Worked example" data-saved-position="${l.outlineSize - 0.5}" data-section="${l.steps.length + l.detail.length}"><strong>Worked example</strong><p>${l.example}</p><p class="reasoning" ${shortMode ? 'hidden' : ''}>${l.reasoning}</p></section>
  ${formPreview(l.id)}
- <section class="quick"><h2>Check yourself</h2><p class="prompt">${l.focus}</p><details class="solution"><summary>Check my reasoning</summary><p>${solutions[l.id]}</p></details>
+ <section class="quick" aria-label="Check yourself"><p class="prompt">${l.focus}</p><details class="solution"><summary>Check my reasoning</summary><p>${solutions[l.id]}</p></details>
  <div class="between">${button('start:' + l.id, 'Start quiz · ' + l.questions.length + ' questions ' + i('ArrowRight'), 'primary')}${button('finish', i(finished(l) ? 'CircleCheck' : 'Circle') + (finished(l) ? 'Completed' : 'Mark complete'), 'textLink')}</div></section>
  ${connections(l)}
  <div class="between endLesson">${prev && prev.part === part ? link('study/' + prev.id, i('ChevronLeft') + 'Previous lesson', 'textLink') : link('roadmap', 'Roadmap', 'textLink')}${next && next.part === part ? link('study/' + next.id, 'Next lesson ' + i('ChevronRight'), 'textLink') : link('practice', 'Practice ' + i('ArrowRight'), 'textLink')}</div>
@@ -434,6 +440,7 @@ function results(q) {
           visualText(l.graphic),
           ...lessonForms(l.id).map((f) => [f.name, f.title, f.focus.location].join(' ')),
           l.example,
+          l.reasoning,
           l.trap,
           l.focus,
           note(l),
@@ -949,7 +956,7 @@ document.addEventListener('click', (e) => {
         .querySelectorAll('.readMode button')
         .forEach((b) => b.setAttribute('aria-pressed', b === target))
       $('#lessonBody .takeaway').hidden = !shortMode
-      if ($('.comparison')) $('.comparison').open = shortMode
+      $('.reasoning').hidden = shortMode
       document.querySelectorAll('#lessonBody .fullText').forEach((block) => {
         block.hidden = shortMode
       })

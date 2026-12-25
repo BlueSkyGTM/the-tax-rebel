@@ -1,7 +1,20 @@
 // Keep exact quoted text alongside the paragraph for reattachment after a reload.
 const paragraphs = '.lessonSection p,.example p,.lead'
+// Existing clips use the original outline order, even when the page groups related ideas.
+function savedOrder(root) {
+  const key = (p) =>
+    Number(
+      p.closest('[data-saved-position]')?.dataset.savedPosition ??
+        p.closest('[data-section]')?.dataset.section ??
+        -1,
+    )
+  return [...root.querySelectorAll(paragraphs)].sort(
+    (a, b) =>
+      key(a) - key(b) || Number(a.dataset.paragraph ?? 0) - Number(b.dataset.paragraph ?? 0),
+  )
+}
 function attach(root, clip) {
-  const p = root.querySelectorAll(paragraphs)[clip.paragraph]
+  const p = savedOrder(root)[clip.paragraph]
   if (!p || p.textContent.slice(clip.start, clip.start + clip.text.length) !== clip.text)
     return null
   const nodes = document.createTreeWalker(p, NodeFilter.SHOW_TEXT)
@@ -46,7 +59,7 @@ export function highlights(root, l, { read, save, ask, notify }) {
     widget.hidden = true
     if (!s?.rangeCount || s.isCollapsed || document.querySelector('dialog[open]')) return
     const r = s.getRangeAt(0)
-    const all = [...root.querySelectorAll(paragraphs)]
+    const all = savedOrder(root)
     const index = all.findIndex((p) => p.contains(r.startContainer) && p.contains(r.endContainer))
     if (index < 0 || !s.toString().trim()) return
     const p = all[index]
@@ -60,7 +73,7 @@ export function highlights(root, l, { read, save, ask, notify }) {
       hide()
       ask({
         section: Number(section.dataset.section),
-        paragraph: [...section.querySelectorAll('p')].indexOf(p),
+        paragraph: Number(p.dataset.paragraph ?? [...section.querySelectorAll('p')].indexOf(p)),
       })
     }
     const rect = r.getBoundingClientRect()

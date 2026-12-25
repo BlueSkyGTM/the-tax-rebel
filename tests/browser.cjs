@@ -42,6 +42,11 @@ const assert = require('node:assert/strict')
         )
       }
       await go('study/1.1.1')
+      await p.click('[data-act="mode:quick"]')
+      assert.equal(await p.locator('.reasoning:visible,.fullText:visible').count(), 0)
+      assert.equal(await p.locator('.takeaway:visible').count(), 1)
+      await p.click('[data-act="mode:full"]')
+      assert.equal(await p.locator('.reasoning:visible,.fullText:visible').count(), 2)
       assert.equal(await p.locator('#note:visible').count(), 0)
       await p.click('[data-act=toNotes]')
       await p.fill('#note', 'Keep my <private> note here')
@@ -113,6 +118,9 @@ const assert = require('node:assert/strict')
             const solution = document.querySelector('.quick details p')
             if (
               !solution?.textContent ||
+              !document.querySelector('.example .reasoning')?.innerText ||
+              !document.querySelector('#lessonBody figure')?.offsetHeight ||
+              document.querySelectorAll('.fullText h2').length > 2 ||
               document.documentElement.scrollWidth > innerWidth + 1 ||
               document.querySelector('.reading').innerText.includes('undefined') ||
               !document.querySelector('[data-act="start:' + id + '"]')

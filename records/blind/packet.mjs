@@ -18,6 +18,7 @@ for (const l of lessons) {
   ;[...l.steps, ...l.detail].forEach((s, i) => put(i + 1, ...s))
   put('graphic', l.graphic)
   put('example', l.example)
+  if (l.reasoning) put('reasoning', l.reasoning)
   put('trap', l.trap)
   put('check', l.focus, solutions[l.id])
   for (const f of lessonForms(l.id)) {

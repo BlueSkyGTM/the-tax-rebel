@@ -1,3 +1,5 @@
+import applications from './lessons/applications.js'
+import reasoning from './lessons/reasoning.js'
 import businessCases from './lessons/business-cases.js'
 import individualCases from './lessons/individual-cases.js'
 import records from './lessons/records.js'
@@ -522,6 +524,18 @@ for (const item of [...individuals, ...businesses, ...businessFinal, ...represen
 }
 lessons.sort((a,b) => a.part-b.part || a.unit-b.unit || a.number-b.number)
 for (const lesson of lessons) {
+  lesson.reasoning = reasoning[lesson.id]
+  // Append for stable section IDs. The reader places each passage beside its rule.
+  lesson.outlineSize = lesson.steps.length + lesson.detail.length
+  lesson.after = []
+  for (const [id, after, passage, title, url] of applications) {
+    if (id !== lesson.id) continue
+    const key = 'application/' + id + '/' + lesson.after.length
+    sources[key] = [title, url]
+    lesson.refs.push(key)
+    lesson.after.push(after - 1)
+    lesson.detail.push([title, passage])
+  }
   const unit = moduleFor(lesson)
   const seen = new Set()
   lesson.refs = [...lesson.refs, ...[unit.primary, ...unit.supporting].map(k => 'map/' + k)].filter(key => {

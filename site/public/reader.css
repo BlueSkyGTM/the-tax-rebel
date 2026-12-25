@@ -144,18 +144,23 @@
   padding-left: 22px;
   margin: 32px 0;
 }
-.study .example h2 {
+.study .example > strong {
   color: var(--gold);
-  font-size: 22px;
+  font:
+    620 16px/1.4 DM,
+    sans-serif;
 }
 .comparison {
-  margin: 28px 0;
-  background: linear-gradient(115deg, #172a24, #191a22);
-  border: 1px solid #82e0b12b;
-  border-radius: 12px;
-  padding: 15px 20px;
+  margin: 32px 0;
+  padding: 20px 0 0;
+  border-block: 1px solid var(--rule);
 }
-.comparison summary,
+.comparison figcaption {
+  font:
+    600 19px/1.4 DM,
+    sans-serif;
+}
+.comparison figcaption,
 .solution summary {
   color: var(--green);
   line-height: 1.4;
@@ -213,6 +218,7 @@
   border-radius: 0;
   padding: 0;
   margin: 34px 0;
+  padding-top: 12px;
 }
 .quick .between,
 .endLesson {

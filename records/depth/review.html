@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tax Rebel · Private question review</title>
+  <style>
+    :root {
+      font:
+        16px/1.5 system-ui,
+        sans-serif;
+      color: #202727;
+      background: #f6f6f1;
+    }
+    body {
+      margin: 30px auto;
+      max-width: 1000px;
+      padding: 0 4%;
+    }
+    h1 {
+      font: 600 clamp(30px, 6vw, 45px)/1.1 Georgia;
+      margin: 0.5em 0;
+    }
+    small,
+    output {
+      color: #506360;
+    }
+    small {
+      letter-spacing: 0.1em;
+      font-weight: 600;
+    }
+    p {
+      max-width: 72ch;
+    }
+    a {
+      color: #12634a;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: #f6f6f1;
+      padding: 14px 0;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      border-bottom: 2px solid #22483c;
+    }
+    input,
+    select {
+      min-width: 0;
+      padding: 9px;
+      border: 1px solid #c0c7bf;
+      border-radius: 7px;
+      color: inherit;
+      background: white;
+      font: inherit;
+    }
+    input {
+      flex: 1 1 210px;
+    }
+    main > details {
+      border-bottom: 1px solid #d2d9ce;
+      padding: 12px 3px;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+    }
+    summary span {
+      float: right;
+      color: #526962;
+      font-size: 0.85rem;
+      margin-left: 16px;
+    }
+    article {
+      padding: 14px 18px;
+      border-left: 3px solid #87ae94;
+      margin: 10px 0 20px;
+      background: white;
+      overflow-wrap: anywhere;
+    }
+    article p {
+      margin: 6px 0;
+    }
+    article details {
+      margin: 12px 0;
+      font-size: 0.94rem;
+    }
+    article details p {
+      color: #45514e;
+    }
+    output {
+      flex-basis: 100%;
+    }
+    @media (max-width: 645px) {
+      nav {
+        position: static;
+      }
+      select {
+        flex: 1;
+      }
+      summary span {
+        float: none;
+        display: block;
+        margin: 0;
+      }
+    }
+  </style>
+  <body>
+    <small>THE TAX REBEL &nbsp; / &nbsp; PRIVATE EDITORIAL REVIEW</small>
+    <h1>Question review</h1>
+    <p>
+      Each group tests one decision. Expand it to compare the original search result, reviewer’s
+      reasoning and lesson evidence. A possible gap needs verification. Revised topics stay open
+      until a fresh test establishes coverage.
+    </p>
+    <nav>
+      <select id="status" aria-label="Review status"></select>
+      <select id="part" aria-label="Part">
+        <option value="">All parts</option>
+        <option value="1">Individuals</option>
+        <option value="2">Businesses</option>
+        <option value="3">Representation</option>
+      </select>
+      <input
+        type="search"
+        id="query"
+        placeholder="Topic, lesson or part-number"
+        aria-label="Search"
+      />
+      <output aria-live="polite"></output>
+    </nav>
+    <main></main>
+    <script>
+      const { rows, passages, added } = /*REVIEW*/ null
+      const labels = {
+        open: 'All open',
+        gap: 'Possible gap',
+        partial: 'Partial',
+        uncertain: 'Uncertain',
+        retest: 'Revised · retest',
+        supported: 'Supported',
+        all: 'All entries',
+      }
+      const $ = (s) => document.querySelector(s)
+      const matches = (r, status) =>
+        status === 'all' || (status === 'open' ? r.status !== 'supported' : r.status === status)
+      for (const [key, label] of Object.entries(labels)) {
+        const n = rows.filter((r) => matches(r, key)).length
+        $('#status').add(new Option(label + ' (' + n + ')', key))
+      }
+      function el(parent, tag, text) {
+        const node = document.createElement(tag)
+        node.textContent = text || ''
+        parent.append(node)
+        return node
+      }
+      function link(parent, text, url) {
+        const a = el(parent, 'a', text)
+        a.href = url
+        a.target = '_blank'
+        a.rel = 'noopener noreferrer'
+      }
+      function show(group, items) {
+        for (const row of items) {
+          const article = el(group, 'article')
+          const label = el(
+            article,
+            'b',
+            'P' +
+              row.part +
+              ' · ' +
+              row.number +
+              '   /   ' +
+              row.match +
+              ' match to ' +
+              row.first +
+              ' → ',
+          )
+          link(
+            label,
+            'Lesson ' + row.lesson,
+            'https://the-tax-rebel.vercel.app/#study/' + row.lesson,
+          )
+          el(article, 'p', row.reason)
+          if (row.evidence.length) {
+            const old = el(article, 'details')
+            el(old, 'summary', 'Original passages · ' + row.evidence.join(', '))
+            for (const k of row.evidence) el(old, 'p', k + '   ' + passages[k])
+          }
+          for (const k of row.updates) {
+            const d = el(article, 'details')
+            el(d, 'summary', 'Revision in ' + k + ' · ' + row.verdict + ' at baseline')
+            el(d, 'p', added[k].copy)
+            link(d, added[k].title, added[k].url)
+          }
+        }
+      }
+      function render() {
+        const term = $('#query').value.toLowerCase().trim()
+        const part = $('#part').value
+        const results = rows.filter(
+          (r) =>
+            matches(r, $('#status').value) &&
+            (!part || part == r.part) &&
+            (!term ||
+              [r.part + '-' + r.number, r.decision, r.lesson, r.reason, ...r.evidence, ...r.updates]
+                .join(' ')
+                .toLowerCase()
+                .includes(term)),
+        )
+        const groups = new Map()
+        for (const r of results) {
+          const k = [r.part, r.decision, r.status].join('|')
+          if (!groups.has(k)) groups.set(k, [])
+          groups.get(k).push(r)
+        }
+        $('output').textContent =
+          results.length.toLocaleString('en-US') +
+          ' entries in ' +
+          groups.size +
+          ' groups by part, decision and status'
+        const main = $('main')
+        main.replaceChildren()
+        for (const g of [...groups.values()].sort(
+          (a, b) => b.length - a.length || a[0].decision.localeCompare(b[0].decision),
+        )) {
+          const r = g[0],
+            d = el(main, 'details'),
+            s = el(d, 'summary')
+          el(s, 'span', labels[r.status] + ' · ' + g.length)
+          s.append('Part ' + r.part + '   /   ' + r.decision)
+          d.addEventListener('toggle', () => {
+            if (d.open && !d.querySelector('article')) show(d, g)
+          })
+        }
+        if (!results.length) el(main, 'p', 'No matching entries. Try another filter.')
+      }
+      $('nav').addEventListener('input', render)
+      render()
+    </script>
+  </body>
+</html>

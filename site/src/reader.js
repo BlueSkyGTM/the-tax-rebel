@@ -1,6 +1,84 @@
 import { lessons, glossary, source, moduleFor } from './course.js'
 import { lessonForms } from './forms.js'
 
+// Positions remain the same in saved highlights, Pip and the evidence packet.
+const order = {
+  '1.1.1': [0, 4, 5, 1, 6, 7, 3, 2, 8],
+  '1.1.2': [0, 3, 1, 2, 4, 5, 6],
+  '1.1.3': [0, 3, 4, 5, 1, 6, 2],
+  '1.1.4': [0, 3, 4, 1, 2, 5],
+  '1.1.5': [3, 0, 4, 1, 2, 5],
+  '1.1.6': [3, 4, 0, 1, 2, 5, 6],
+  '1.1.7': [0, 4, 1, 3, 2, 5, 6],
+  '2.1.1': [3, 0, 1, 4, 2, 5, 6, 7],
+  '3.1.1': [3, 0, 4, 5, 1, 2, 6, 7, 8],
+}
+const transitions = {
+  '1.2.2': { 1: 'What the dividend statement tells you' },
+  '1.2.3': { 3: 'Taking money out early', '3/1': 'How much must come out this year?' },
+  '1.2.9': { 2: 'When a divorce agreement controls' },
+  '1.4.7': { 1: 'Military pay and moving costs' },
+  '1.5.2': { 2: 'When employment or retirement changes' },
+  '1.6.1': { 2: 'What belongs in the gross estate?', 8: 'Deductions, tax and payment deadlines' },
+  '1.6.2': { 4: 'When a gift skips a generation' },
+  '2.2.1': { 3: 'Is this a business or a hobby?' },
+  '2.3.2': { 1: 'How much loss can the partner use?' },
+  '2.5.2': { 2: 'What happens when the shares are sold?' },
+  '2.6.2': { 2: 'How much stock does the owner still control?' },
+  '2.7.1': { 2: 'Timing the election and the return' },
+  '2.22.2': { 2: 'Comparing a 401(k) with a SIMPLE IRA' },
+  '3.2.4': { 2: 'Renewal and changes in practice' },
+  '3.3.3': { 2: 'Which records must the preparer keep?' },
+  '3.5.1': { 2: 'What can the client safely disclose?' },
+  '3.6.2': { 2: 'When a refund is still available' },
+  '3.8.1': { 1: 'What evidence can the examiner obtain?' },
+  '1.1.1': { 1: 'When income falls below the threshold', 3: 'From the paycheck to the return' },
+  '1.1.2': { 1: 'Who kept up the home?' },
+  '1.1.3': { 1: 'When the child test fails' },
+  '1.1.4': { 1: 'Which year controls the PIN?' },
+  '1.1.5': { 1: 'Weighing three years of travel' },
+  '1.1.6': { 0: 'Following a loss into the new year' },
+  '1.1.7': { 2: 'What itemizing would save' },
+  '2.1.1': { 2: 'What changes for the business?' },
+  '2.12.2': { 3: 'What remains for bonus depreciation?' },
+  '2.12.3': { 3: 'When the vehicle is a heavy SUV' },
+  '2.13.2': { 3: 'Which buildings qualify?' },
+  '2.14.1': { 3: 'Calculating the interest limit' },
+  '2.14.2': { 3: 'How the type of business affects the deduction' },
+  '2.14.3': { 3: 'Combining credits on the return' },
+  '2.16.1': { 2: 'When a statute settles the question' },
+  '2.16.2': { 3: 'Reconciling deposits and returns' },
+  '2.17.1': { 3: 'When a processor handles the payment' },
+  '2.17.2': { 2: 'How long the records matter' },
+  '2.18.1': { 3: 'Where the differences appear on the return' },
+  '2.19.1': { 2: 'The estate as a separate taxpayer' },
+  '2.19.2': { 3: 'From the trust to the beneficiary' },
+  '2.20.2': { 2: 'Why an estate might file anyway' },
+  '2.21.1': { 3: 'What an exempt organization still files' },
+  '3.1.1': { 1: 'What can this representative do?', 7: 'When someone acts for the taxpayer' },
+}
+export function readingSections(l) {
+  const sections = [...l.steps, ...l.detail]
+  const outline = order[l.id] || Array.from({ length: l.outlineSize }, (_, i) => i)
+  const sequence = outline.flatMap((idx) => [
+    idx,
+    ...l.after.flatMap((parent, i) => (parent === idx ? [l.outlineSize + i] : [])),
+  ])
+  // Keep related cases together in the longer readings. The IRA outline combines
+  // early withdrawals and required withdrawals in one saved section.
+  const layouts = {
+    '1.2.3': [0, 4, 1, 5, 2, [3, 0, 3, 4], 9, 10, [3, 1, 2], 6, 7, 8],
+    '1.6.1': [0, 1, 4, 2, 5, 6, 9, 10, 11, 8, 7, 3, 12],
+    '1.6.2': [0, 1, 2, 3, 7, 4, 5, 6],
+  }
+  return (layouts[l.id] || sequence).map((entry) => {
+    const [idx, ...positions] = Array.isArray(entry) ? entry : [entry]
+    const indices = positions.length ? positions : sections[idx].slice(1).map((_, i) => i)
+    const heading = transitions[l.id]?.[positions[0] ? idx + '/' + positions[0] : idx]
+    return { idx, indices, heading, copy: indices.map((i) => sections[idx][i + 1]) }
+  })
+}
+
 const topics = {
   575: 'Pensions and annuity income',
   4681: 'Canceled debts, foreclosures and repossessions',

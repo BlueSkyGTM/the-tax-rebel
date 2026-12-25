@@ -39,13 +39,16 @@ const words = (s) =>
           w,
         ),
     ) || []
+function tutorSections(l) {
+  return [...l.steps, ...l.detail, ['Worked example', l.example, l.reasoning]]
+}
 export function localHelp(l, text, formId) {
   const form = lessonForms(l.id).find(
     (f) => f.id === formId || text.toLowerCase().includes(f.name.toLowerCase()),
   )
   if (form && /form|box|line|help|field|check|start|amount/i.test(text))
     return form.name + ' · ' + form.focus.location + '\n' + form.focus.hint
-  if (/\b(example|illustrate|walkthrough)\b/i.test(text)) return l.example
+  if (/\b(example|illustrate|walkthrough)\b/i.test(text)) return l.example + '\n\n' + l.reasoning
   if (/\b(trap|mistake|pitfall)\b/i.test(text)) return l.trap
   if (/\b(summary|summarize|recap|key idea)\b/i.test(text)) return l.recall
   const term = glossary.find(
@@ -58,13 +61,7 @@ export function localHelp(l, text, formId) {
   )
   if (term) return term.term + '\n' + term.definition
   const keys = new Set(words(text))
-  const sections = [
-    ...l.steps,
-    ...l.detail,
-    ['Worked example', l.example],
-    ['Key idea', l.recall],
-    ['Watch for', l.trap],
-  ]
+  const sections = [...tutorSections(l), ['Key idea', l.recall], ['Watch for', l.trap]]
   const score = ([h, ...parts]) =>
     words(h + ' ' + parts.join(' ')).reduce((n, v) => n + (keys.has(v) ? 1 : 0), 0)
   const best = sections.sort((a, b) => score(b) - score(a))[0]
@@ -118,9 +115,7 @@ export function openPip(l, context, { modal, save, read, returnForm }) {
   const last = read().at(-1)
   const ask = context.question ? question(context.question) : null
   const focus =
-    context.paragraph != null
-      ? [...l.steps, ...l.detail][context.section]?.[context.paragraph + 1]
-      : null
+    context.paragraph != null ? tutorSections(l)[context.section]?.[context.paragraph + 1] : null
   const intro = focus
     ? '“' + focus + '”\n\nWhich part should we work through?'
     : f
@@ -129,7 +124,7 @@ export function openPip(l, context, { modal, save, read, returnForm }) {
         ? ask.prompt + '\n' + last.reply
         : context.section != null
           ? 'Let’s work through “' +
-            [...l.steps, ...l.detail][context.section][0] +
+            tutorSections(l)[context.section][0] +
             '”. Which part is unclear?'
           : 'What are you trying to figure out? I can help you find the rule, work through an example or test your reasoning.'
   function draw() {
@@ -208,7 +203,7 @@ export function openPip(l, context, { modal, save, read, returnForm }) {
               : index === 0 && ask
                 ? last.reply
                 : index === 0 && context.section != null
-                  ? [...l.steps, ...l.detail][context.section].slice(1).join(' ')
+                  ? tutorSections(l)[context.section].slice(1).join(' ')
                   : exchange(l, index).reply
         log.push({ role: 'user', text: b.textContent })
         add(b.textContent, reply, 'Lesson')

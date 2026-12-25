@@ -23,10 +23,10 @@ export function prepare(body) {
       return null
     messages.push({ role: m.role, content: m.content })
   }
-  const sections = [...l.steps, ...l.detail]
+  const sections = [...l.steps, ...l.detail, ['Worked example', l.example, l.reasoning]]
   const f = lessonForms(l.id).find((x) => x.id === body.form)
   const q = question(body.question)
-  const context = [l.title, l.lead, ...sections.flat(), l.example, l.trap, l.focus]
+  const context = [l.title, l.lead, l.trap, l.focus]
   if (f)
     context.push('Active form', f.name, f.focus.location, tasks[l.id + '/' + f.id][0], f.focus.hint)
   if (q?.lesson === l.id) context.push('Missed question', q.prompt, q.hint || l.recall)
@@ -41,6 +41,7 @@ export function prepare(body) {
     context.push('Selected paragraph', sections[body.section][body.paragraph + 1])
   if (body.quiz && question(body.quiz)?.lesson === l.id)
     context.push('Practice prompt', question(body.quiz).prompt)
+  context.push(...sections.flat())
   return [
     {
       role: 'system',
