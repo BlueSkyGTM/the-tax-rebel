@@ -1,8 +1,12 @@
 // Run from the repository root after verify.mjs. No browser trips to a grading service.
 import { readFileSync } from 'node:fs'
 import { lessons } from '../../site/src/course.js'
+const depth = process.argv.includes('--depth')
 const read = (p, name, ext = 'tsv') =>
-  readFileSync(new URL(name + '-' + p + '.' + ext, import.meta.url), 'utf8')
+  readFileSync(
+    new URL((depth ? '../depth/' : '') + name + '-' + p + '.' + ext, import.meta.url),
+    'utf8',
+  )
     .trimEnd()
     .split('\n')
 const escape = (s) =>
@@ -12,8 +16,10 @@ const escape = (s) =>
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;')
 const rows = {}
-const titles = ['', 'Individuals', 'Businesses', 'Representation', 'Harder cases', 'Retest']
-for (let p = 1; p <= 5; p++) {
+const titles = depth
+  ? ['', 'Individuals', 'Businesses', 'Representation', 'Retest', 'Bank follow-up', 'Bank retest']
+  : ['', 'Individuals', 'Businesses', 'Representation', 'Harder cases', 'Retest']
+for (let p = 1; p < titles.length; p++) {
   let facts
   const keys = read(p, 'key'),
     answers = read(p, 'answers')
@@ -22,15 +28,21 @@ for (let p = 1; p <= 5; p++) {
     const prompt = line.match(/^(\d+)\. (.+)/)
     if (!prompt) continue
     const [, n, q] = prompt
-    const [, status, key, link] = keys[n - 1].split('\t')
+    const [, status, key, link, target, original] = keys[n - 1].split('\t')
     const [, , answer, refs] = answers[n - 1].split('\t')
-    rows[p + '-' + n] = { p, n, status, q, facts, key, link, answer, refs }
+    rows[p + '-' + n] = { p, n, status, q, facts, key, link, target, original, answer, refs }
   }
 }
 const gaps = Object.values(rows)
   .filter((x) => x.status === 'gap')
   .sort((a, b) => b.p - a.p || a.n - b.n)
-const matches = new Map(gaps.map((x, i) => [x, rows['5-' + (i + 1)]]))
+const matches = depth
+  ? new Map(
+      Object.values(rows)
+        .filter((x) => x.p === 4 || x.p === 6)
+        .map((x) => [rows[x.original], x]),
+    )
+  : new Map(gaps.map((x, i) => [x, rows['5-' + (i + 1)]]))
 function review(x) {
   const { answer, key, link, refs } = x
   return (
@@ -64,8 +76,15 @@ function summary(x) {
 function block(x) {
   const match = matches.get(x)
   let detail = review(x)
+  if (depth && x.status === 'gap' && x.refs !== '-')
+    detail +=
+      '<p><b>Reviewer</b> ' +
+      (x.n === '27'
+        ? 'The ordinary Schedule A election does not establish what the nonresident schedule permits.'
+        : 'The original passage required all of one person’s pay. It left joint filers’ independent elections unstated.') +
+      '</p>'
   if (match) {
-    const id = match.refs.split('/')[0]
+    const id = match.target || match.refs.split('/')[0]
     const lesson = lessons.find((l) => l.id === id)
     detail +=
       '<section><span>Retest · ' +
@@ -90,6 +109,7 @@ function block(x) {
     x.p +
     '"><summary><span>' +
     titles[x.p] +
+    (x.target ? ' · Lesson ' + x.target : '') +
     ' · ' +
     x.n +
     ' / ' +
@@ -110,9 +130,13 @@ header>p{max-width:65ch}.bar{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8
 select,input{padding:10px 12px;border:1px solid #a4b4a6;border-radius:6px;min-width:0;background:white;color:#143930;font:inherit}input{flex:1 1 170px}
 details{margin:10px 0;background:white;border:1px solid #ccd8ce;border-radius:10px;overflow-wrap:anywhere}summary,.evidence{padding:18px 22px}summary{cursor:pointer}.evidence{border-top:1px solid #ccd8ce}
 .facts,.ref,aside,output{color:#495e57;font-size:14px}section{background:#edf6ee;padding:16px;margin-top:18px;border-radius:6px}section span{color:#236350}aside div{border-left:2px solid #9aaea4;padding-left:12px;margin:10px 0}strong{font-size:18px}output{display:block}
-</style><header><span>The Tax Rebel · 24 December 2026</span><h1>What could the course answer?</h1>
-<p>250 of 254 valid core prompts and 24 of 45 harder prompts had supported answers. The 25 gaps led to changes in 13 lessons. A fresh reader answered all 25 follow-ups with evidence.</p>
-<p>Open a gap to compare the original attempt with the new question and its supporting passage. Scores measure open-book retrieval and application. One ambiguous business prompt was excluded.</p></header>
+</style><header><span>The Tax Rebel · 24 December 2026</span><h1>${depth ? 'Could the lessons support the answer?' : 'What could the course answer?'}</h1>
+${
+  depth
+    ? '<p>The 51 previously uncited lessons supported 90 of 102 answers. The reader flagged 10 missing rules and review found two more unsupported answers. A fresh candidate supported all 16 follow-ups after changes to 13 lessons. A separate check of recurring bank topics identified four more gaps and two prompts that supplied the rates. We revised three further lessons and retested all six decisions.</p><p>Open a gap to compare the evidence before and after revision. The retest also checks four earlier inferences. These are open-book results.</p>'
+    : `<p>250 of 254 valid core prompts and 24 of 45 harder prompts had supported answers. The 25 gaps led to changes in 13 lessons. A fresh reader answered all 25 follow-ups with evidence.</p>
+<p>Open a gap to compare the original attempt with the new question and its supporting passage. Scores measure open-book retrieval and application. One ambiguous business prompt was excluded.</p>`
+}</header>
 <div class="bar"><select aria-label="Result" id="filter"><option value="gap">Missing evidence</option><option value="inferred">Reasoned inference</option><option value="direct">Direct support</option><option value="void">Excluded</option><option value="">All results</option></select>
 <select aria-label="Exam" id="part"><option value="">All sets</option>${titles
   .slice(1)

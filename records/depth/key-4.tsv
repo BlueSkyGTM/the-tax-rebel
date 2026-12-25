@@ -1,0 +1,16 @@
+1	direct	60 no	https://www.irs.gov/pub/irs-prior/p550--2025.pdf#page=28	1.2.2	1-5
+2	direct	more than 90 of 181 yes	https://www.irs.gov/pub/irs-prior/p550--2025.pdf#page=28	1.2.2	1-6
+3	direct	3200 from 401k	https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs	1.2.3	1-7
+4	direct	no 400	https://www.irs.gov/pub/irs-prior/i1040nr--2025.pdf#page=39	1.3.8	1-27
+5	direct	zero student under 18	https://www.irs.gov/pub/irs-prior/p926--2025.pdf#page=6	1.4.5	1-34
+6	direct	0 1800 3400 5200 independent election	https://www.irs.gov/pub/irs-prior/p596--2025.pdf#page=20	1.4.7	1-36
+7	direct	zero blank	https://www.irs.gov/pub/irs-prior/i1040sc--2025.pdf#page=4	2.1.2	2-1
+8	inferred	zero	https://www.irs.gov/businesses/small-businesses-self-employed/when-to-get-a-new-ein	2.1.2	2-2
+9	direct	sale year 4835	https://www.irs.gov/pub/irs-prior/p225--2025.pdf#page=11	2.23.1	2-39
+10	direct	no substantiation records cooperation	https://www.law.cornell.edu/uscode/text/26/7491	3.5.3	3-3
+11	direct	no section 274d	https://www.law.cornell.edu/uscode/text/26/274	3.5.3	3-4
+12	inferred	field 4564	https://www.irs.gov/irm/part4/irm_04-010-002r	3.8.1	3-11
+13	direct	estate in inclusion year	https://www.irs.gov/pub/irs-prior/p559--2025.pdf#page=17	1.6.1	1-40
+14	direct	16000 grantor controls all	https://www.law.cornell.edu/uscode/text/26/676	2.19.3	2-31
+15	direct	17600 original basis 55000	https://www.irs.gov/pub/irs-prior/p946--2025.pdf#page=71	2.23.5	2-42
+16	direct	14039 follow letter instead	https://www.irs.gov/newsroom/when-to-file-an-identity-theft-affidavit	3.6.3	3-5
