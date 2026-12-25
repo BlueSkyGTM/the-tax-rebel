@@ -1,3 +1,5 @@
+import practiceSet from './lessons/practice-set.js'
+import { extendCollection } from './collection.js'
 import applications from './lessons/applications.js'
 import reasoning from './lessons/reasoning.js'
 import businessCases from './lessons/business-cases.js'
@@ -536,6 +538,8 @@ for (const lesson of lessons) {
     lesson.after.push(after - 1)
     lesson.detail.push([title, passage])
   }
+  extendCollection(lesson, sources, terms)
+  lesson.questions.push(...practiceSet.filter(q => q.lesson === lesson.id))
   const unit = moduleFor(lesson)
   const seen = new Set()
   lesson.refs = [...lesson.refs, ...[unit.primary, ...unit.supporting].map(k => 'map/' + k)].filter(key => {

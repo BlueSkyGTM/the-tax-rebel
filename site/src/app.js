@@ -1,3 +1,4 @@
+import { ruleTable, walkthrough, evidenceLink } from './collection-view.js'
 import { highlights } from './highlights.js'
 import { readingSections, readingList, references, chapterLinks, annotate } from './reader.js'
 import { openPip } from './pip.js'
@@ -161,7 +162,7 @@ function dailyPanel() {
   <p class="questionText">${q.prompt}</p>
   ${
     done
-      ? `<p tabindex="-1" class="feedback ${q.correct === answer ? 'good' : ''}">${q.correct === answer ? 'Correct!' : 'Answer: ' + q.answers[q.correct] + '.'} ${q.why}</p>${link('study/' + q.lesson, 'Review lesson ' + i('ArrowRight'), 'textLink')}`
+      ? `<p tabindex="-1" class="feedback ${q.correct === answer ? 'good' : ''}">${q.correct === answer ? 'Correct!' : 'Answer: ' + q.answers[q.correct] + '.'} ${q.why}</p>${q.cite ? evidenceLink(q.cite) : ''}${link('study/' + q.lesson, 'Review lesson ' + i('ArrowRight'), 'textLink')}`
       : `<div class="answers">${q.answers.map((a, n) => button('daily:' + n, `<b>${'ABCD'[n]}</b>${a}`, 'choice')).join('')}</div>`
   }</section>`
 }
@@ -329,15 +330,17 @@ function lessonBody(l) {
   const text = readingSections(l)
     .map(
       ({ heading, copy, idx, indices }) =>
-        `<div class="lessonSection" data-section="${idx}">${heading ? '<h2>' + heading + '</h2>' : ''}${copy.map((s, i) => '<p data-paragraph="' + indices[i] + '">' + s + '</p>').join('')}</div>`,
+        `<div class="lessonSection" data-section="${idx}">${heading ? '<h2>' + heading + '</h2>' : ''}${copy.map((s, i) => '<p data-paragraph="' + indices[i] + '">' + s + '</p>').join('')}</div>${walkthrough(l.collection?.examples[idx])}`,
     )
     .join('')
   return (
     `<div class="fullText" ${shortMode ? 'hidden' : ''}>${text}</div>
  <div class="takeaway" ${shortMode ? '' : 'hidden'}><p>${l.recall}</p><p>${l.trap}</p></div>` +
-    (l.graphic.flow
-      ? `<figure class="comparison"><figcaption>${l.graphic.title}</figcaption>${visual(l.graphic)}</figure>`
-      : visual(l.graphic))
+    (l.collection
+      ? ruleTable(l)
+      : l.graphic.flow
+        ? `<figure class="comparison"><figcaption>${l.graphic.title}</figcaption>${visual(l.graphic)}</figure>`
+        : visual(l.graphic))
   )
 }
 let shortMode = false
@@ -354,7 +357,7 @@ function study(l, syncing) {
       [
         l.lead,
         ...readingSections(l).flatMap((s) => s.copy),
-        visualText(l.graphic),
+        ...(l.collection?.studyText || [visualText(l.graphic)]),
         l.example,
         l.reasoning,
       ]
@@ -438,6 +441,7 @@ function results(q) {
           l.recall,
           l.detail.flat().join(' '),
           visualText(l.graphic),
+          ...(l.collection?.studyText || []),
           ...lessonForms(l.id).map((f) => [f.name, f.title, f.focus.location].join(' ')),
           l.example,
           l.reasoning,
@@ -526,6 +530,11 @@ function start(kind) {
     )
   const mock = /^exam[123]$/.test(kind) ? Number(kind.at(-1)) : null
   const paper = mock ? exam(mock, attempts()) : null
+  if (paper?.blocked)
+    return modal(
+      'Full exam unavailable',
+      '<p>There are too few questions in ' + paper.blocked + '. Choose a shorter practice set.</p>',
+    )
   const isReview = kind === 'review'
   const quick = kind === 'quick' || kind === 'timed'
   const isSet = quick || kind === 'practice'
@@ -698,7 +707,7 @@ function score(s) {
           ok = q.correct === a,
           l = findLesson(q.lesson)
         return `<div data-result="${ok ? 'right' : 'miss'} ${s.flags?.[id] ? 'flag' : ''} ${s.unscored?.includes(id) ? 'extra' : ''}" class="panel score ${ok ? 'correct' : ''}">${label(j + 1 + (s.flags?.[id] ? ' · Flagged' : '') + (s.unscored?.includes(id) ? ' · Unscored' : '') + ' · ' + (ok ? 'Correct' : 'Review'))}<p class="questionText">${q.prompt}</p><p>Your answer: ${q.answers[a] || 'Skipped'}</p>
-  ${ok ? '' : '<strong>Correct answer: ' + q.answers[q.correct] + '</strong>'}<p>${q.why}</p><div class="actions">${link('study/' + q.lesson, l.title + i('ArrowRight'), 'textLink')}${ok ? '' : button('coach:' + id, i('MessagesSquare') + 'Review with Pip', 'ghost')}</div>${citations(l)}</div>`
+  ${ok ? '' : '<strong>Correct answer: ' + q.answers[q.correct] + '</strong>'}<p>${q.why}</p><div class="actions">${q.cite ? evidenceLink(q.cite) : ''}${link('study/' + q.lesson, l.title + i('ArrowRight'), 'textLink')}${ok ? '' : button('coach:' + id, i('MessagesSquare') + 'Review with Pip', 'ghost')}</div>${citations(l)}</div>`
       })
       .join('')
   )

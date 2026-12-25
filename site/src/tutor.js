@@ -16,7 +16,7 @@ export function tutorContext(id, review, selection) {
     summary: l.recall,
     lead: l.lead,
     steps: [...l.steps, ...l.detail],
-    visual: visualText(l.graphic),
+    visual: [visualText(l.graphic), ...(l.collection?.studyText || [])].join('\n'),
     example: l.example + '\n\n' + l.reasoning,
     trap: l.trap,
     focus: l.focus,

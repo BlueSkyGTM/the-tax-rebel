@@ -41,6 +41,15 @@ const assert = require('node:assert/strict')
           new RegExp(values.length + ' of ' + values.length),
         )
       }
+      await go('study/3.7.3')
+      assert.equal(await p.locator('.walkthrough:visible').count(), 2)
+      const rows = await p.locator('.ruleSheet tbody tr').count()
+      assert.ok(rows > 0)
+      assert.equal(await p.locator('.ruleSheet .evidenceLink').count(), rows)
+      await p.click('[data-act="mode:quick"]')
+      assert.equal(await p.locator('.walkthrough:visible').count(), 0)
+      assert.equal(await p.locator('.ruleSheet:visible').count(), 1)
+      await p.click('[data-act="mode:full"]')
       await go('study/1.1.1')
       await p.click('[data-act="mode:quick"]')
       assert.equal(await p.locator('.reasoning:visible,.fullText:visible').count(), 0)
@@ -120,6 +129,7 @@ const assert = require('node:assert/strict')
               !solution?.textContent ||
               !document.querySelector('.example .reasoning')?.innerText ||
               !document.querySelector('#lessonBody figure')?.offsetHeight ||
+              !document.querySelector('.fullText h2')?.textContent ||
               document.querySelectorAll('.fullText h2').length > 2 ||
               document.documentElement.scrollWidth > innerWidth + 1 ||
               document.querySelector('.reading').innerText.includes('undefined') ||
@@ -157,6 +167,14 @@ const assert = require('node:assert/strict')
     await p.fill('#pipInput', 'Can I get an example?')
     await p.press('#pipInput', 'Enter')
     await p.getByText('Lesson · AI offline', { exact: false }).waitFor()
+    await p.keyboard.press('Escape')
+    await p.click('[data-act=pip]')
+    await p.fill('#pipInput', 'Why is the sky blue?')
+    await p.press('#pipInput', 'Enter')
+    const fallback = p.locator('.pipLog .pipReply').last()
+    await fallback.filter({ hasText: 'AI is unavailable right now.' }).waitFor()
+    assert.match(await fallback.innerText(), /Check the lesson source/)
+    assert.match(await fallback.locator('.evidenceLink').getAttribute('href'), /^https:\/\//)
     await p.keyboard.press('Escape')
     await p.unroute('**/api/pip')
     await p.evaluate(() => localStorage.clear())

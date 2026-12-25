@@ -551,3 +551,122 @@ html:has(.drawer[open]) {
   color: var(--green);
   opacity: 1;
 }
+
+/* Short steps stay beside the decision they illustrate. */
+.study .walkthrough,
+.study .ruleSheet {
+  margin: 32px 0;
+  font-size: 16px;
+  line-height: 1.55;
+}
+.study .walkthrough {
+  padding: 3px 0 3px 21px;
+  border-left: 2px solid var(--gold);
+}
+.study .walkthrough p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+.walkthrough p:last-child {
+  margin-bottom: 0;
+}
+.study .walkthrough figcaption,
+.study .ruleSheet figcaption {
+  font: 620 21px/1.3 var(--display);
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+.walkthrough ol {
+  padding-left: 1.4em;
+}
+.walkthrough li {
+  padding: 10px 0;
+  border-block-start: 1px solid var(--rule);
+}
+.walkthrough li::marker {
+  color: var(--gold);
+}
+.walkthrough span {
+  display: block;
+  color: #d1d0d8;
+}
+.walkthrough b {
+  color: var(--green);
+  font-weight: 550;
+}
+.study .ruleSheet figcaption {
+  color: var(--green);
+}
+.ruleSheet table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+}
+.ruleSheet th,
+.ruleSheet td {
+  padding: 12px 10px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule);
+  overflow-wrap: anywhere;
+}
+.ruleSheet th:first-child {
+  padding-left: 0;
+  width: 25%;
+}
+.ruleSheet th:last-child {
+  width: 25%;
+}
+.ruleSheet thead {
+  color: var(--muted);
+  font-size: 14px;
+}
+.evidenceLink {
+  color: var(--purple);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.evidenceLink:hover {
+  text-decoration: underline;
+}
+@media (max-width: 650px) {
+  .ruleSheet :is(table, tbody, tr, td, th) {
+    display: block;
+  }
+  .ruleSheet thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .ruleSheet tr {
+    padding: 13px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .ruleSheet th,
+  .ruleSheet td {
+    padding: 2px 0;
+    border: 0;
+  }
+  .ruleSheet th:first-child {
+    width: auto;
+  }
+  .study .walkthrough {
+    padding-left: 14px;
+  }
+}
+.examChoices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(235px, 100%), 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.examChoices button {
+  width: 100%;
+}
+.examChoices small {
+  display: block;
+  color: var(--muted);
+  line-height: 1.4;
+  margin-top: 8px;
+}

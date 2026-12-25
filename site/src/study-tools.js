@@ -1,6 +1,6 @@
 import { parts, findLesson, relatedLessons } from './course.js'
 import { caseList } from './cases.js'
-import { localDay, schedule, firstLook } from './exams.js'
+import { localDay, schedule, firstLook, examAvailability } from './exams.js'
 
 export function studyPlan(plan, part, finished, row, reviewCount) {
   const chosen = plan?.part || part
@@ -31,7 +31,23 @@ export function practiceTools(session, history, part) {
     <section class="panel"><h2>Full Practice Exam</h2>
     <p>100 questions · 3½ hours · two optional 10-minute breaks. Each section locks after review. The timer keeps running if you leave.</p>
     <p>85 questions count toward your practice score. We reveal the 15 unscored items afterward. Sets use the lesson bank, so you may see familiar questions.</p>
-    ${session ? '<a href="#test" class="textLink">Resume your current set →</a>' : '<div class="actions">' + parts.map((p, k) => '<button class="ghost" data-act="start:exam' + (k + 1) + '">Part ' + (k + 1) + ' · ' + p.name + '</button>').join('') + '</div>'}</section>
+    ${
+      session
+        ? '<a href="#test" class="textLink">Resume your current set →</a>'
+        : '<div class="examChoices">' +
+          parts
+            .map((p, k) => {
+              const { blocked, repeats } = examAvailability(k + 1, history)
+              const note = blocked
+                ? 'Too few questions in ' + blocked + '. Choose a shorter set.'
+                : repeats
+                  ? repeats + ' of 100 revisit question families you’ve seen.'
+                  : '100 unseen question families available.'
+              return `<div><button class="ghost" data-act="start:exam${k + 1}" ${blocked ? 'disabled' : ''}>Part ${k + 1} · ${p.name}</button><small>${note}</small></div>`
+            })
+            .join('') +
+          '</div>'
+    }</section>
     ${
       history.length
         ? `<section class="panel"><h2>First Attempts</h2><p>First result per question family, including skips and unscored items. Retakes don’t change these counts. Choose a topic to revisit below.</p>

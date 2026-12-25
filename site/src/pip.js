@@ -51,23 +51,30 @@ export function localHelp(l, text, formId) {
   if (/\b(example|illustrate|walkthrough)\b/i.test(text)) return l.example + '\n\n' + l.reasoning
   if (/\b(trap|mistake|pitfall)\b/i.test(text)) return l.trap
   if (/\b(summary|summarize|recap|key idea)\b/i.test(text)) return l.recall
-  const term = glossary.find(
-    (g) =>
-      (' ' + text.toLowerCase().replace(/[?.,!]/g, ' ') + ' ').includes(
-        ' ' + g.term.toLowerCase() + ' ',
-      ) ||
-      (/\([A-Z]{2,}\)/.test(g.term) &&
-        words(text).includes(g.term.match(/\(([A-Z]{2,})\)/)[1].toLowerCase())),
-  )
+  if (l.collection) {
+    const input = ' ' + text.toLowerCase().replace(/[^a-z0-9]+/g, ' ') + ' '
+    const matches = l.collection.rules.filter(([label]) => {
+      const phrase = label.toLowerCase().replace(/[^a-z0-9]+/g, ' ')
+      return (
+        input.includes(' ' + phrase + ' ') ||
+        (phrase.startsWith('streamlined ') && input.includes(' streamlined ')) ||
+        (phrase.startsWith('guaranteed ') && input.includes(' guaranteed installment '))
+      )
+    })
+    if (matches.length) return matches.map(([name, rule]) => name + ' · ' + rule).join('\n')
+  }
+  const term = glossary
+    .filter((g) => g.lesson === l.id)
+    .find(
+      (g) =>
+        (' ' + text.toLowerCase().replace(/[?.,!]/g, ' ') + ' ').includes(
+          ' ' + g.term.toLowerCase() + ' ',
+        ) ||
+        (/\([A-Z]{2,}\)/.test(g.term) &&
+          words(text).includes(g.term.match(/\(([A-Z]{2,})\)/)[1].toLowerCase())),
+    )
   if (term) return term.term + '\n' + term.definition
-  const keys = new Set(words(text))
-  const sections = [...tutorSections(l), ['Key idea', l.recall], ['Watch for', l.trap]]
-  const score = ([h, ...parts]) =>
-    words(h + ' ' + parts.join(' ')).reduce((n, v) => n + (keys.has(v) ? 1 : 0), 0)
-  const best = sections.sort((a, b) => score(b) - score(a))[0]
-  return score(best)
-    ? best[0] + '\n' + best.slice(1).join(' ')
-    : l.recall + '\n\nTry this next. ' + l.focus
+  return null
 }
 export function pipRequest(l, context, messages) {
   const form = lessonForms(l.id).find((f) => f.id === context.form)
@@ -156,6 +163,15 @@ export function openPip(l, context, { modal, save, read, returnForm }) {
           box.appendChild(option)
         }
         el.appendChild(box)
+      }
+      if (m.offline) {
+        const link = document.createElement('a')
+        link.className = 'evidenceLink'
+        link.href = start.url
+        link.textContent = 'Open ' + start.name + ' ↗'
+        link.target = '_blank'
+        link.rel = 'noopener noreferrer'
+        el.append(document.createElement('br'), link)
       }
       if (m.origin) {
         const b = document.createElement('button')
@@ -264,14 +280,19 @@ export function openPip(l, context, { modal, save, read, returnForm }) {
       add(text, reply, 'AI', true)
     } catch {
       log.at(-1).remote = false
-      const quiz = log.findLast((m) => m.quiz)
-      const help =
-        quiz && quiz.selected == null
-          ? reviewExchange(l, quiz.quiz, undefined).reply
-          : ask && !quiz
-            ? last.reply
-            : localHelp(l, text, context.form)
-      add(text, help, 'Lesson · AI offline')
+      const match = localHelp(l, text, context.form)
+      log.push({
+        role: 'assistant',
+        offline: true,
+        text:
+          'AI is unavailable right now. ' +
+          (match
+            ? 'Here’s a related lesson excerpt.'
+            : 'Check the lesson source below, or use the example and quiz buttons.'),
+      })
+      if (log.length > 20) log.splice(0, log.length - 20)
+      if (match) add(text, match, 'Lesson · AI offline')
+      else draw()
     } finally {
       controls.forEach((b) => (b.disabled = false))
       if (root.isConnected) input.focus()

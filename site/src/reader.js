@@ -71,10 +71,29 @@ export function readingSections(l) {
     '1.6.1': [0, 1, 4, 2, 5, 6, 9, 10, 11, 8, 7, 3, 12],
     '1.6.2': [0, 1, 2, 3, 7, 4, 5, 6],
   }
+  const headings = l.collection?.headings || transitions[l.id]
+  // For short readings choose one genuine outline break near the midpoint.
+  // Supplemental source labels never make useful subheads.
+  const weights = sequence.map((idx) => sections[idx].slice(1).join(' ').length)
+  const middle = weights.reduce((a, b) => a + b, 0) / 2
+  let fallback,
+    distance = Infinity,
+    offset = 0
+  for (const [i, idx] of sequence.entries()) {
+    if (i && idx < l.outlineSize && Math.abs(middle - offset) < distance) {
+      fallback = idx
+      distance = Math.abs(middle - offset)
+    }
+    offset += weights[i]
+  }
   return (layouts[l.id] || sequence).map((entry) => {
     const [idx, ...positions] = Array.isArray(entry) ? entry : [entry]
     const indices = positions.length ? positions : sections[idx].slice(1).map((_, i) => i)
-    const heading = transitions[l.id]?.[positions[0] ? idx + '/' + positions[0] : idx]
+    const heading = headings
+      ? headings[positions[0] ? idx + '/' + positions[0] : idx]
+      : idx === fallback
+        ? sections[idx][0]
+        : undefined
     return { idx, indices, heading, copy: indices.map((i) => sections[idx][i + 1]) }
   })
 }

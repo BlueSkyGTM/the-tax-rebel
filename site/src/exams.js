@@ -31,19 +31,42 @@ export function domains(part) {
   }
   return groups
 }
-export function exam(part, history) {
+// Count families, including local quizzes and alternate scenarios. The extra
+// fifteen should come from deeper domains before spending a future scored slot.
+export function examAvailability(part, history) {
+  const seen = new Set(history.flatMap((a) => a.ids.map((id) => id.split('~')[0])))
   const groups = domains(part)
-  const core = groups.flatMap(({ count, pool }) => {
-    if (pool.length < count) throw new Error('Insufficient domain coverage')
-    return selectQuestions(pool, count, history)
-  })
+  const missing = groups.find((g) => g.pool.length < g.count)
+  const total = groups.reduce((n, g) => n + g.pool.length, 0)
+  const fresh = groups.map((g) => g.pool.filter((q) => !seen.has(q.id)).length)
+  const reused = groups.reduce((n, g, i) => n + Math.max(0, g.count - fresh[i]), 0)
+  return {
+    blocked: missing?.name || (total < 100 ? 'Supplemental questions' : null),
+    repeats: Math.max(reused, 100 - fresh.reduce((n, x) => n + x, 0)),
+  }
+}
+export function exam(part, history) {
+  const { blocked } = examAvailability(part, history)
+  if (blocked) return { blocked, items: [], unscored: [] }
+  const seen = new Set(history.flatMap((a) => a.ids.map((id) => id.split('~')[0])))
+  const groups = domains(part)
+  const core = groups.flatMap(({ pool, count }) => selectQuestions(pool, count, history))
   const used = new Set(core.map((q) => q.family || q.id))
-  const extra = selectQuestions(
-    groups.flatMap((g) => g.pool).filter((q) => !used.has(q.id)),
-    15,
-    history,
-  )
-  if (extra.length !== 15) throw new Error('Insufficient supplemental pool')
+  const remaining = groups.map((g) => g.pool.filter((q) => !used.has(q.id)))
+  const surplus = remaining.flatMap((pool, i) => {
+    const fresh = shuffled(pool.filter((q) => !seen.has(q.id)))
+    return fresh.slice(groups[i].count)
+  })
+  const extra = selectQuestions(surplus, 15, history)
+  for (const q of extra) used.add(q.family || q.id)
+  if (extra.length < 15)
+    extra.push(
+      ...selectQuestions(
+        remaining.flat().filter((q) => !used.has(q.id)),
+        15 - extra.length,
+        history,
+      ),
+    )
   return { items: shuffled([...core, ...extra]), unscored: extra.map((q) => q.id) }
 }
 export function firstLook(part, history) {
