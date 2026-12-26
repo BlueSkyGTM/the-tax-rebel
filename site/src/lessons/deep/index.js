@@ -18,6 +18,7 @@ import l361 from './3.6.1.js'
 import l362 from './3.6.2.js'
 import l363 from './3.6.3.js'
 import l111 from './1.1.1.js'
+import l112 from './1.1.2.js'
 import l113 from './1.1.3.js'
 import l114 from './1.1.4.js'
 import l115 from './1.1.5.js'
@@ -55,6 +56,7 @@ export default {
   '3.6.2': l362,
   '3.6.3': l363,
   '1.1.1': l111,
+  '1.1.2': l112,
   '1.1.3': l113,
   '1.1.4': l114,
   '1.1.5': l115,

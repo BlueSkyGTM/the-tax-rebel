@@ -38,7 +38,7 @@
 ## Part 1 · Chapter 1
 
 - 1.1.1 · Publication 501, Tables 1–3, and Form 4868 (2025). No gap in the material used.
-- 1.1.2 · Publication 501 (2025), Filing Status and Worksheet 1. Written, registration held for the practice-recycling test. See gaps.
+- 1.1.2 · Publication 501 (2025), Filing Status and Worksheet 1. No gap in the material used.
 - 1.1.3 · Publication 501 (2025), Dependents and Worksheet 2, and December 2025 Form 2120. No gap in the material used.
 - 1.1.4 · 2025 Form 1040 instructions, Schedule 8812 and instructions. No gap in the material used.
 - 1.1.5 · Publication 519 (2025), chapter 1. No gap in the material used.

@@ -22,5 +22,3 @@
 - 3.6.3 · [Form 15227](https://www.irs.gov/pub/irs-pdf/f15227.pdf) displays January 2026. The amounts agree with the existing reading but the prior-year 2025 address returned 404. Omitted that application threshold from the new reading pending verification of the 2025 edition.
 
 ## Part 1 · Chapter 1
-
-- 1.1.2 · The completed reading passes the deep checks when registered. Registration changes the result of the practice-recycling assertion at tests/forms-practice.test.mjs:108 from 4 to 0. Removing only this registration restores all 39 tests. Held the file out of the index pending review of that test. No change to the quiz engine or the existing questions.
