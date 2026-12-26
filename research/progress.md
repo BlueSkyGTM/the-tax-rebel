@@ -122,3 +122,7 @@
 
 - 2.8.1 · IRC §§1366–1367 and Instructions for Form 7203. No base-text discrepancy.
 - 2.8.2 · 2025 Instructions for Form 1120-S; IRC §§108, 311, and 1368. No base-text discrepancy.
+
+## Part 2 · Chapter 9
+
+- 2.9.1 · Treas. Reg. §301.7701-3 and IRS LLC guidance. No base-text discrepancy.
