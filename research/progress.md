@@ -107,3 +107,8 @@
 
 - 2.5.1 · IRC §§351, 357, 358, 362, and 368(c). No base-text discrepancy.
 - 2.5.2 · 2025 Instructions for Form 1120; IRC §§195, 248, 1244, and 1202, including P.L. 119-21 changes to post-July 4, 2025 stock. No base-text discrepancy.
+
+## Part 2 · Chapter 6
+
+- 2.6.1 · 2025 Instructions for Form 1120; IRC §§1211, 1212, 172, and 243. No base-text discrepancy.
+- 2.6.2 · IRC §§301, 302, 311, 316, and 542. No base-text discrepancy.
