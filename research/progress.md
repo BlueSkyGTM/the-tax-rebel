@@ -73,3 +73,10 @@
 - 1.4.4 · Instructions for Forms 8959 and 8960 (2025). No base-text discrepancy.
 - 1.4.5 · Publication 926 (2025), Publication 544 (2025), Publication 970 (2025), and Form 8962 instructions (2025). No base-text discrepancy.
 - 1.4.6 · Instructions for Form 2210 (2025) and Form 1040-ES (2025). No base-text discrepancy.
+
+## Part 1 · Chapter 5
+
+- 1.5.1 · 2025 General Instructions for Certain Information Returns and Instructions for Form 1040; Publication 17 (2025); Publication 15 (2025). No base-text discrepancy.
+- 1.5.2 · Publication 501 (2025), Publication 504 (2025), Publication 559 (2025), and Form 8332 instructions. No base-text discrepancy.
+- 1.5.3 · Publication 504 (2025), Instructions for Form 8379, and Publication 971. No base-text discrepancy.
+- 1.5.4 · Instructions for Form 2210 (2025), Form 1040-ES (2025), and 2025 Forms W-4, W-4P, and W-4R. No base-text discrepancy.
