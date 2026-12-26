@@ -1,6 +1,6 @@
 # Deeper readings
 
-The available lesson text is complete through Part 1 Chapter 6 lesson 1.6.5 and Part 2 Chapter 11. The PDF also names 1.6.6 and Part 2 Chapters 1 and 12–23, but those base lesson entries are absent from the supplied part lesson files; see `research/gaps.md`.
+The available lesson text is complete through Part 1 Chapter 6 lesson 1.6.5 and Part 2 Chapter 11. The private study books are available locally, but the PDF-listed 1.6.6 and Part 2 Chapters 1 and 12–23 course lesson entries are absent from the supplied part lesson files; see `research/gaps.md`.
 
 ## Part 3 · Chapter 1
 - 3.1.1 · Circular 230, Publication 947 and Rev. Proc. 2014-42 §6. Use the procedure’s preparation year when the tax year differs. No base-text discrepancy.
