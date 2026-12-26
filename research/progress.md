@@ -112,3 +112,8 @@
 
 - 2.6.1 · 2025 Instructions for Form 1120; IRC §§1211, 1212, 172, and 243. No base-text discrepancy.
 - 2.6.2 · IRC §§301, 302, 311, 316, and 542. No base-text discrepancy.
+
+## Part 2 · Chapter 7
+
+- 2.7.1 · IRC §§1361–1362 and Instructions for Form 2553. No base-text discrepancy.
+- 2.7.2 · 2025 Instructions for Form 1120-S; IRC §§1362–1363, 1374, and 1375. No base-text discrepancy.
