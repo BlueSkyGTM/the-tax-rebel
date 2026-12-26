@@ -62,13 +62,13 @@ export default {
     ],
   ],
   rules: [
-    ['New declaration, income', 'Total income or AGI changes by more than $50', 'p1345'],
-    ['New declaration, tax and refund', 'Total tax, withholding, refund or amount owed changes by more than $14', 'p1345'],
-    ['Self-Select PIN', 'Authenticate with prior-year AGI or prior-year PIN', 'p1345'],
-    ['Practitioner PIN', 'No prior-year AGI. Taxpayer signs Form 8879', 'p1345'],
-    ['Keep Forms 8878 and 8879', 'Three years from the due date or IRS received date, whichever is later', 'p1345'],
-    ['Send to the IRS?', 'Only if the IRS requests them', 'p1345'],
-    ['IP PIN', 'Six digits, new each year', 'ippin'],
+    ['New declaration, income', 'Total income or AGI changes by more than $50', 'p1345', 'more than $50 to “Total income” or “AGI,”'],
+    ['New declaration, tax and refund', 'Total tax, withholding, refund or amount owed changes by more than $14', 'p1345', 'more than $14 to “Total tax,” “Federal income tax withheld,” “Refund” or “Amount you owe.”'],
+    ['Self-Select PIN', 'Authenticate with prior-year AGI or prior-year PIN', 'p1345', 'prior year Adjusted Gross Income (AGI) amount or prior year PIN for use by the IRS to authenticate the taxpayers.'],
+    ['Practitioner PIN', 'No prior-year AGI. Taxpayer signs Form 8879', 'p1345', 'The Practitioner PIN method does not require the taxpayer to provide their prior year AGI … 8879, IRS e-file Signature Authorization'],
+    ['Keep Forms 8878 and 8879', 'Three years from the due date or IRS received date, whichever is later', 'p1345', 'keep Forms 8878 and 8879 for three years from the return due date or the IRS received date, whichever is later.'],
+    ['Send to the IRS?', 'Only if the IRS requests them', 'p1345', 'EROs must not send Forms 8878 and 8879 to the IRS unless the IRS requests they do so.'],
+    ['IP PIN', 'Six digits, new each year', 'ippin', 'An identity protection PIN (IP PIN) is a six-digit number … A new IP PIN is generated each year'],
   ],
   questions: [
     {

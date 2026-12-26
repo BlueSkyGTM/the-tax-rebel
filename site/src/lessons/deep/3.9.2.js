@@ -62,12 +62,12 @@ export default {
     ],
   ],
   rules: [
-    ['Tax Court petition', '90 days from mailing, 150 if addressed outside the U.S.', 's6213'],
-    ['Assessment statute', 'Suspended while assessment is barred, plus 60 days', 's6503'],
-    ['Small tax case', '$50,000 or less per year, including penalties', 's7463'],
-    ['Small case appeal', 'None. The decision is final', 's7463'],
-    ['Refund suit timing', 'After 6 months or disallowance, within 2 years of disallowance', 's6532'],
-    ['Appeals from courts', 'Regional circuit, or the Federal Circuit for the Court of Federal Claims', 's7482'],
+    ['Tax Court petition', '90 days from mailing, 150 if addressed outside the U.S.', 's6213', 'Within 90 days, or 150 days if the notice is addressed to a person outside the United States'],
+    ['Assessment statute', 'Suspended while assessment is barred, plus 60 days', 's6503', 'the decision of the Tax Court becomes final), and for 60 days thereafter.'],
+    ['Small tax case', '$50,000 or less per year, including penalties', 's7463', '$50,000 for any one taxable year … includes additions to the tax, additional amounts, and penalties'],
+    ['Small case appeal', 'None. The decision is final', 's7463', 'shall not be reviewed in any other court'],
+    ['Refund suit timing', 'After 6 months or disallowance, within 2 years of disallowance', 's6532', 'before the expiration of 6 months from the date of filing the claim … nor after the expiration of 2 years'],
+    ['Appeals from courts', 'Regional circuit, or the Federal Circuit for the Court of Federal Claims', 's7482', 'The United States Courts of Appeals (other than the United States Court of Appeals for the Federal Circuit)'],
   ],
   questions: [
     {

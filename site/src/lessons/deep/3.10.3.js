@@ -60,11 +60,11 @@ export default {
     ],
   ],
   rules: [
-    ['Corrected e-file after rejection', 'Resubmit by the fifth calendar day after the due date', 'p1345'],
-    ['Paper return after rejection', 'Later of the due date or ten calendar days after the rejection notice', 'p1345'],
-    ['Unresolved rejection', 'Reasonable steps to tell the taxpayer within 24 hours', 'p1345'],
-    ['Acknowledgment file', 'Keep through the end of the calendar year', 'p1345'],
-    ['Error found after acceptance', 'Amend on Form 1040-X, which can be e-filed', 'i1040x'],
+    ['Corrected e-file after rejection', 'Resubmit by the fifth calendar day after the due date', 'p1345', 'resubmits the return by the fifth calendar day after the due date of the return.'],
+    ['Paper return after rejection', 'Later of the due date or ten calendar days after the rejection notice', 'p1345', 'later of the due date of the return or ten calendar days after the date the IRS gives notification'],
+    ['Unresolved rejection', 'Reasonable steps to tell the taxpayer within 24 hours', 'p1345', 'the ERO must take reasonable steps to inform the taxpayer of the rejection within 24 hours.'],
+    ['Acknowledgment file', 'Keep through the end of the calendar year', 'p1345', 'acknowledgment file received from the IRS until the end of the calendar year'],
+    ['Error found after acceptance', 'Amend on Form 1040-X, which can be e-filed', 'i1040x', 'You can file Form 1040-X electronically with tax filing software to amend'],
   ],
   questions: [
     {

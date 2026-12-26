@@ -64,14 +64,14 @@ export default {
     ],
   ],
   rules: [
-    ['Ordinary assessment period', '3 years from filing. Early returns count as filed on the due date', 's6501'],
-    ['Substantial omission', 'More than 25% of gross income reported: 6 years', 's6501'],
-    ['Fraud or no return', 'No time limit', 's6501'],
-    ['Third-party contact notice', 'At least 45 days ahead, contact period up to 1 year', 's7602'],
-    ['Summons to a recordkeeper', 'Notice within 3 days of service and 23 days before production', 's7609'],
-    ['Petition to quash', 'Within 20 days after notice', 's7609'],
-    ['Recording an interview', 'Taxpayer may record on advance request', 's7521'],
-    ['Second inspection of books', 'Only on request or after written IRS notice', 's7605'],
+    ['Ordinary assessment period', '3 years from filing. Early returns count as filed on the due date', 's6501', 'shall be assessed within 3 years after the return was filed … shall be considered as filed on such last day'],
+    ['Substantial omission', 'More than 25% of gross income reported: 6 years', 's6501', 'in excess of 25 percent of the amount of gross income stated in the return … within 6 years after the return was filed'],
+    ['Fraud or no return', 'No time limit', 's6501', 'false or fraudulent return with the intent to evade tax … at any time. … failure to file a return … at any time.'],
+    ['Third-party contact notice', 'At least 45 days ahead, contact period up to 1 year', 's7602', 'during a period (not greater than 1 year) … not later than 45 days before the beginning of such period'],
+    ['Summons to a recordkeeper', 'Notice within 3 days of service and 23 days before production', 's7609', 'within 3 days of the day on which such service is made, but no later than the 23rd day before the day fixed'],
+    ['Petition to quash', 'Within 20 days after notice', 's7609', 'to quash such summons not later than the 20th day after the day such notice is given'],
+    ['Recording an interview', 'Taxpayer may record on advance request', 's7521', 'upon advance request of such taxpayer, allow the taxpayer to make an audio recording of such interview'],
+    ['Second inspection of books', 'Only on request or after written IRS notice', 's7605', 'unless the taxpayer requests otherwise or unless the Secretary, after investigation, notifies the taxpayer in writing that an additional inspection is necessary'],
   ],
   questions: [
     {

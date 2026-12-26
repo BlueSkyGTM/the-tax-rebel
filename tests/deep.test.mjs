@@ -30,3 +30,18 @@ test('deeper readings match the Collection standard', () => {
     assert.ok(words >= 300, id + ' adds ' + words + ' words')
   }
 })
+
+test('each rule quotes the source for its figures', () => {
+  const numbers = text => text.match(/\d+(?:,\d{3})*(?:\.\d+)?/g) ?? []
+  for (const [id, lesson] of Object.entries(deep)) {
+    for (const [name, value, key, quote] of lesson.rules) {
+      const label = id + ' ' + name + ' (' + key + ')'
+      assert.ok(typeof quote === 'string' && quote.trim(), label + ' needs a quote')
+      assert.ok(quote.trim().split(/\s+/).length <= 25, label + ' exceeds 25 words')
+      const evidence = new Set(numbers(quote))
+      for (const number of numbers(value)) {
+        assert.ok(evidence.has(number), label + ' lacks ' + number)
+      }
+    }
+  }
+})

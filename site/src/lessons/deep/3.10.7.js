@@ -59,12 +59,12 @@ export default {
     ],
   ],
   rules: [
-    ['Return period', 'July 1 through June 30', 's6060'],
-    ['Preparer roster', 'Name, identification number and place of work, kept three years after the period', 'reg6060'],
-    ['Copy or list', 'Copy, or list of name, TIN, year and return type, kept three years after the period', 'reg6107'],
-    ['Taxpayer’s copy', 'Furnished no later than presentation for signature', 'reg6107'],
-    ['Record failures, returns filed in 2025', '$60 each, up to $31,500 a year', 'rp2334'],
-    ['Record failures, returns filed in 2026', '$65 each, up to $32,500 a year', 'rp2440'],
+    ['Return period', 'July 1 through June 30', 's6060', 'the 12-month period beginning on July 1 of each year. … ending on June 30'],
+    ['Preparer roster', 'Name, identification number and place of work, kept three years after the period', 'reg6060', 'the name, taxpayer identification number, and principal place of work … 3-year period following the close of the return period'],
+    ['Copy or list', 'Copy, or list of name, TIN, year and return type, kept three years after the period', 'reg6107', 'the name, taxpayer identification number, and taxable year … the type of return … 3-year period following the close of the return period'],
+    ['Taxpayer’s copy', 'Furnished no later than presentation for signature', 'reg6107', 'not later than the time the return or claim for refund is presented for the signature of the taxpayer'],
+    ['Record failures, returns filed in 2025', '$60 each, up to $31,500 a year', 'rp2334', 'Failure to retain copy or list (§ 6695(d)) $60 $31,500'],
+    ['Record failures, returns filed in 2026', '$65 each, up to $32,500 a year', 'rp2440', 'Failure to retain copy or list (§ 6695(d)) $65 $32,500'],
   ],
   questions: [
     {

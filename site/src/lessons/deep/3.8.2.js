@@ -62,13 +62,13 @@ export default {
     ],
   ],
   rules: [
-    ['Agreed deficiency', 'Form 4549 or 870 waives the notice of deficiency for that amount', 's6213'],
-    ['Interest after a waiver', 'Suspended if no notice and demand within 30 days', 's6601'],
-    ['Refund claim period', 'Later of 3 years from filing or 2 years from payment', 's6511'],
-    ['Refund amount limit', 'Tax paid within the matching 3-year or 2-year lookback', 's6511'],
-    ['Audit reconsideration', 'Unpaid examination assessment and new information', 'p3598'],
-    ['Reconsideration barred', 'Closing agreement, compromise, Form 870-AD or final court decision', 'p3598'],
-    ['Missing documents', 'Collection can resume after 30 calendar days without a response', 'p3598'],
+    ['Agreed deficiency', 'Form 4549 or 870 waives the notice of deficiency for that amount', 's6213', 'consents to assess additional tax (e.g., Form 4549 or Form 870)'],
+    ['Interest after a waiver', 'Suspended if no notice and demand within 30 days', 's6601', 'payment of such deficiency is not made within 30 days after the filing of such waiver, interest shall not be imposed'],
+    ['Refund claim period', 'Later of 3 years from filing or 2 years from payment', 's6511', 'within 3 years from the time the return was filed or 2 years from the time the tax was paid'],
+    ['Refund amount limit', 'Tax paid within the matching 3-year or 2-year lookback', 's6511', '3 years plus the period of any extension of time for filing the return … tax paid during the 2 years immediately preceding'],
+    ['Audit reconsideration', 'Unpaid examination assessment and new information', 'p3598', 'The liability is unpaid or credits are denied. … supporting documentation is new information that has not been presented before'],
+    ['Reconsideration barred', 'Closing agreement, compromise, Form 870-AD or final court decision', 'p3598', 'Form 906, Closing Agreement; a Compromise agreement; or an agreement on Form 870-AD with the Appeals office.'],
+    ['Missing documents', 'Collection can resume after 30 calendar days without a response', 'p3598', 'resume collection activity … requests for additional information within 30 calendar days.'],
   ],
   questions: [
     {

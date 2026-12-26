@@ -59,13 +59,13 @@ export default {
     ],
   ],
   rules: [
-    ['Security program', 'Written plan under the FTC Safeguards Rule', 'p5708'],
-    ['Multifactor authentication', 'Required for anyone accessing an information system', 'p5708'],
-    ['FTC report', '500 or more people, within 30 days of discovery', 'p5708'],
-    ['Civil disclosure penalty', '$250 each, up to $10,000 a year', 's6713'],
-    ['Identity theft disclosure', '$1,000 each, up to $50,000 a year', 's6713'],
-    ['Criminal disclosure', 'Up to $1,000 fine ($100,000 with identity theft) and 1 year', 's7216'],
-    ['IP PIN', 'Open to anyone with an SSN or ITIN who verifies identity', 'ippin'],
+    ['Security program', 'Written plan under the FTC Safeguards Rule', 'p5708', 'A requirement of the Safeguards Rule is implementing and maintaining a WISP. Your WISP must be written and accessible.'],
+    ['Multifactor authentication', 'Required for anyone accessing an information system', 'p5708', 'Implement multi-factor authentication for any individual accessing any information system, unless your qualified individual has approved in writing'],
+    ['FTC report', '500 or more people, within 30 days of discovery', 'p5708', 'Report security events affecting 500 or more people within 30 days of discovery through the FTC’s online Safeguards Rule Security Event Reporting Form.'],
+    ['Civil disclosure penalty', '$250 each, up to $10,000 a year', 's6713', 'a penalty of $250 for each such disclosure or use … for any calendar year shall not exceed $10,000.'],
+    ['Identity theft disclosure', '$1,000 each, up to $50,000 a year', 's6713', 'by substituting “$1,000” for “$250”, and … by substituting “$50,000” for “$10,000”.'],
+    ['Criminal disclosure', 'Up to $1,000 fine ($100,000 with identity theft) and 1 year', 's7216', '$1,000 ($100,000 in the case of a disclosure or use to which section 6713(b) applies), or imprisoned not more than 1 year'],
+    ['IP PIN', 'Open to anyone with an SSN or ITIN who verifies identity', 'ippin', 'Anyone who has an SSN or individual taxpayer identification number (ITIN) and is able to verify his/her identity is eligible'],
   ],
   questions: [
     {

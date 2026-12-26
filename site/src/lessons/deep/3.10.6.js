@@ -61,14 +61,14 @@ export default {
     ],
   ],
   rules: [
-    ['E-file mandate', 'Reasonably expects to file more than 10 individual income tax returns in a year', 's6011'],
-    ['Client chooses paper', 'Signed statement on file, Form 8948 attached, client mails it', 'f8948'],
-    ['Hardship waiver', 'Request on Form 8944', 'f8944'],
-    ['Level Two sanction', 'Suspension of one or two years', 'p3112'],
-    ['Level Three sanction', 'Usually a two-year suspension, possibly expulsion', 'p3112'],
-    ['Administrative review', 'Written request within 30 calendar days of the letter', 'p3112'],
-    ['Appeal after review', 'Within 30 calendar days to the Independent Office of Appeals', 'p3112'],
-    ['After expulsion', 'Reconsideration after a five-year waiting period', 'p3112'],
+    ['E-file mandate', 'Reasonably expects to file more than 10 individual income tax returns in a year', 's6011', 'unless such preparer reasonably expects to file 10 or fewer individual income tax returns during such calendar year.'],
+    ['Client chooses paper', 'Signed statement on file, Form 8948 attached, client mails it', 'f8948', 'documenting a taxpayer’s choice to file on paper. … File Form 8948 with the tax return'],
+    ['Hardship waiver', 'Request on Form 8944', 'f8944', 'Specified tax return preparers use Form 8944 to request an undue hardship waiver'],
+    ['Level Two sanction', 'Suspension of one or two years', 'p3112', 'suspension from participation in IRS e-file for one or two years depending on the severity'],
+    ['Level Three sanction', 'Usually a two-year suspension, possibly expulsion', 'p3112', 'A Level Three Infraction may result in suspension from participation in IRS e-file for two years … an immediate suspension or expulsion'],
+    ['Administrative review', 'Written request within 30 calendar days of the letter', 'p3112', 'must request an administrative review in writing … within 30 calendar days of the date of any denial or sanction letter'],
+    ['Appeal after review', 'Within 30 calendar days to the Independent Office of Appeals', 'p3112', 'they can appeal to the IRS Independent Office of Appeals. … within 30 calendar days of the date of the letter.'],
+    ['After expulsion', 'Reconsideration after a five-year waiting period', 'p3112', 'may be reconsidered after a five-year waiting period.'],
   ],
   questions: [
     {

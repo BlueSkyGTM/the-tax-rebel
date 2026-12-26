@@ -60,12 +60,12 @@ export default {
     ],
   ],
   rules: [
-    ['Small case request', 'Tax and penalties of $25,000 or less for each period', 'p5'],
-    ['Any period over $25,000', 'Formal protest required for all periods', 'p5'],
-    ['Always formal', 'Partnerships, S corporations, employee plans, exempt organizations', 'p5'],
-    ['Protest deadline', 'The time limit stated in the letter', 'p5'],
-    ['Taxpayer declaration', 'Signed penalties of perjury statement', 'p5'],
-    ['Appeals independence', 'Independent office that settles without litigation', 's7803'],
+    ['Small case request', 'Tax and penalties of $25,000 or less for each period', 'p5', 'If the total amount of tax and penalties for each tax period involved is $25,000 or less'],
+    ['Any period over $25,000', 'Formal protest required for all periods', 'p5', 'you must file a formal written protest for all periods'],
+    ['Always formal', 'Partnerships, S corporations, employee plans, exempt organizations', 'p5', 'Employee plan and exempt organization cases regardless of the dollar amount. … Partnership and S Corporation cases regardless of the dollar amount.'],
+    ['Protest deadline', 'The time limit stated in the letter', 'p5', 'within the time limit specified in the letter.'],
+    ['Taxpayer declaration', 'Signed penalties of perjury statement', 'p5', 'Penalties of perjury statement, as follows: “Under penalties of perjury, I declare'],
+    ['Appeals independence', 'Independent office that settles without litigation', 's7803', 'to resolve Federal tax controversies without litigation'],
   ],
   questions: [
     {

@@ -60,12 +60,12 @@ export default {
     ],
   ],
   rules: [
-    ['Covered benefits', 'EIC, child tax credit family, American opportunity credit, head of household', 's6695'],
-    ['Due diligence penalty, returns filed in 2025', '$635 a failure, no cap', 'rp2334'],
-    ['Due diligence penalty, returns filed in 2026', '$650 a failure, no cap', 'rp2440'],
-    ['Requirements', 'Form 8867, computation, knowledge, record retention', 'reg2'],
-    ['Record retention', 'Three years from the latest applicable date', 'reg2'],
-    ['Most penalties on one return', 'Four, one per covered benefit', 'i8867'],
+    ['Covered benefits', 'EIC, child tax credit family, American opportunity credit, head of household', 's6695', 'eligibility to file as a head of household … credit allowable by section 24, 25A(a)(1), or 32'],
+    ['Due diligence penalty, returns filed in 2025', '$635 a failure, no cap', 'rp2334', 'earned income credit (§ 6695(g)) $635 per failure No limit'],
+    ['Due diligence penalty, returns filed in 2026', '$650 a failure, no cap', 'rp2440', '$650 per failure head of household filing status, child tax credit, American Opportunity tax credit, and earned income credit (§ 6695(g)) No limit'],
+    ['Requirements', 'Form 8867, computation, knowledge, record retention', 'reg2', 'Completion and submission of Form 8867 … Computation of credit … Knowledge … Retention of records'],
+    ['Record retention', 'Three years from the latest applicable date', 'reg2', 'must be retained for three years from the latest of the following dates, as applicable'],
+    ['Most penalties on one return', 'Four, one per covered benefit', 'i8867', '$650 for each of the four credits claimed for a tax return filed in 2026.'],
   ],
   questions: [
     {

@@ -64,13 +64,13 @@ export default {
     ],
   ],
   rules: [
-    ['Identifying number', 'Paid preparer puts a PTIN on each signed return', 's6109'],
-    ['Missing PTIN, returns filed in 2025', '$60 a return, up to $31,500 a year', 'rp2334'],
-    ['Missing PTIN, returns filed in 2026', '$65 a return, up to $32,500 a year', 'rp2440'],
-    ['Fingerprints', 'Each Principal and Responsible Official, unless attorney, CPA, EA or other listed status. LPAs are fingerprinted', 'p3112'],
-    ['Partnership Principal', 'Each partner with at least a 5% interest', 'p3112'],
-    ['Application review', 'Can take up to 45 days', 'p3112'],
-    ['Application changes', 'Update within 30 days', 'p3112'],
+    ['Identifying number', 'Paid preparer puts a PTIN on each signed return', 's6109', 'Any return or claim for refund prepared by a tax return preparer shall bear such identifying number'],
+    ['Missing PTIN, returns filed in 2025', '$60 a return, up to $31,500 a year', 'rp2334', 'Failure to furnish identifying number (§ 6695(c)) $60 $31,500'],
+    ['Missing PTIN, returns filed in 2026', '$65 a return, up to $32,500 a year', 'rp2440', 'Failure to furnish identifying number (§ 6695(c)) $65 $32,500'],
+    ['Fingerprints', 'Each Principal and Responsible Official, unless attorney, CPA, EA or other listed status. LPAs are fingerprinted', 'p3112', 'Licensed Public Accountants (LPAs) must provide fingerprints.'],
+    ['Partnership Principal', 'Each partner with at least a 5% interest', 'p3112', 'Each partner who has a 5 percent or more interest in the partnership is a Principal.'],
+    ['Application review', 'Can take up to 45 days', 'p3112', 'the IRS may take up to 45 days to approve an application.'],
+    ['Application changes', 'Update within 30 days', 'p3112', 'Providers must submit updates within 30 days of a change of any information.'],
   ],
   questions: [
     {
