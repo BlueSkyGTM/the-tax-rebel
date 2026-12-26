@@ -77,6 +77,9 @@ import l2101 from './2.10.1.js'
 import l2102 from './2.10.2.js'
 import l2111 from './2.11.1.js'
 import l2112 from './2.11.2.js'
+import l2121 from './2.12.1.js'
+import l2122 from './2.12.2.js'
+import l2123 from './2.12.3.js'
 import l381 from './3.8.1.js'
 import l382 from './3.8.2.js'
 import l391 from './3.9.1.js'
@@ -168,6 +171,9 @@ export default {
   '2.10.2': l2102,
   '2.11.1': l2111,
   '2.11.2': l2112,
+  '2.12.1': l2121,
+  '2.12.2': l2122,
+  '2.12.3': l2123,
   '3.8.1': l381,
   '3.8.2': l382,
   '3.9.1': l391,

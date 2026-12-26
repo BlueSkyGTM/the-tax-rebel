@@ -28,4 +28,8 @@
 
 - 3.6.3 · [Form 15227](https://www.irs.gov/pub/irs-pdf/f15227.pdf) displays January 2026. The amounts agree with the existing reading but the prior-year 2025 address returned 404. Omitted that application threshold from the new reading pending verification of the 2025 edition.
 
+## Part 2 · Chapter 12
+
+- 2.12.1–3 · Publication 946, Publication 463, and Instructions for Form 4562 are the 2025 editions. P.L. 119-21 changed special depreciation during 2025. For assets acquired before January 20, 2025, and assets acquired and placed in service after January 19, verify both dates, exceptions, and any election against the relevant 2025 instructions. Passenger-vehicle limits are calendar-year specific. The lessons explain general mechanics, not a determination of eligibility for a particular asset or taxpayer.
+
 ## Part 1 · Chapter 1
