@@ -3,3 +3,10 @@
 ## Part 3 · Chapter 1
 - 3.1.1 · Circular 230, Publication 947 and Rev. Proc. 2014-42 §6. Use the procedure’s preparation year when the tax year differs. No base-text discrepancy.
 - 3.1.2 · Circular 230 §§10.3 and 10.7, Publication 947 and Instructions for Form 2848. No base-text discrepancy.
+
+## Part 3 · Chapter 2
+
+- 3.2.1 · Circular 230 §§10.20–10.22 and 10.34. No gap in the material used.
+- 3.2.2 · Circular 230 §§10.27, 10.30 and 10.31. Cases confined to the published price and refund routing. No gap in the material used.
+- 3.2.3 · Circular 230 §§10.28, 10.29 and 10.37. No gap in the material used.
+- 3.2.4 · Circular 230 §10.6(e)–(j). No gap in the material used.
