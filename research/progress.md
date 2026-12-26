@@ -1,0 +1,133 @@
+# Deeper readings
+
+## Part 3 · Chapter 1
+- 3.1.1 · Circular 230, Publication 947 and Rev. Proc. 2014-42 §6. Use the procedure’s preparation year when the tax year differs. No base-text discrepancy.
+- 3.1.2 · Circular 230 §§10.3 and 10.7, Publication 947 and Instructions for Form 2848. No base-text discrepancy.
+
+## Part 3 · Chapter 2
+
+- 3.2.1 · Circular 230 §§10.20–10.22 and 10.34. No gap in the material used.
+- 3.2.2 · Circular 230 §§10.27, 10.30 and 10.31. Cases confined to the published price and refund routing. No gap in the material used.
+- 3.2.3 · Circular 230 §§10.28, 10.29 and 10.37. No gap in the material used.
+- 3.2.4 · Circular 230 §10.6(e)–(j). No gap in the material used.
+
+## Part 3 · Chapter 3
+
+- 3.3.1 · Circular 230 §10.51 and IRC §§6662, 6663 and 6702. No gap in the material used.
+- 3.3.2 · Circular 230 §§10.50, 10.62–10.64, 10.76–10.77 and 10.81. No gap in the material used.
+- 3.3.3 · IRC §6694(a)–(e). No gap in the material used.
+
+## Part 3 · Chapter 4
+
+- 3.4.1 · Instructions for Form 2848, including the signature sequence, related penalties and authority to sign. No gap in the material used.
+- 3.4.2 · Instructions for Form 8821, Treas. Reg. §301.7216-3 and IRC §6713. No gap in the material used.
+- 3.4.3 · Instructions for Form 2848 and Publication 947. The withdrawal statement gives the taxpayer address if known. See gaps.
+
+## Part 3 · Chapter 5
+
+- 3.5.1 · April 2025 Forms 4506 and 4506-T, IRC §7525. No gap in the material used.
+- 3.5.2 · IRM 5.15.1.8 (2019) and 5.15.1.10–10.1 (2021). Used the comparison rules without importing later tables. See gaps.
+- 3.5.3 · Publication 463 (2025), chapter 5, and IRC §7491. No gap in the material used.
+
+## Part 3 · Chapter 6
+
+- 3.6.1 · IRC §§6110, 6114, 6712 and 7852, Treas. Reg. §1.6662-4(d). No gap in the material used.
+- 3.6.2 · IRC §§6501, 6511 and 6213(b). No gap in the material used.
+- 3.6.3 · Treas. Reg. §§1.6662-3 and 1.6662-4, IRC §7811 and IRS IP PIN guidance. Form 15227 revision issue in gaps.
+
+## Part 1 · Chapter 1
+
+- 1.1.1 · Publication 501, Tables 1–3, and Form 4868 (2025). No gap in the material used.
+- 1.1.2 · Publication 501 (2025), Filing Status and Worksheet 1. No gap in the material used.
+- 1.1.3 · Publication 501 (2025), Dependents and Worksheet 2, and December 2025 Form 2120. No gap in the material used.
+- 1.1.4 · 2025 Form 1040 instructions, Schedule 8812 and instructions. No gap in the material used.
+- 1.1.5 · Publication 519 (2025), chapter 1. No gap in the material used.
+- 1.1.6 · Publication 550 (2025), chapter 4, and 2025 Schedule D instructions. No gap in the material used.
+- 1.1.7 · Publication 501 (2025), Standard Deduction and Tables 6–8. No gap in the material used.
+- 1.2.1 · Schedule 1-A (2025), Instructions for Form 1040 (2025), and Form 4137 (2025). No base-text discrepancy.
+- 1.2.2 · Publication 550 (2025) and Instructions for Form 1040 (2025). No base-text discrepancy.
+- 1.2.3 · Publications 590-A and 590-B (2025). No base-text discrepancy.
+- 1.2.4 · Publication 915 (2025). No base-text discrepancy.
+- 1.2.5 · Publications 527 and 925 (2025). No base-text discrepancy.
+- 1.2.6 · Publications 550 and 551 (2025), and Schedule D (2025). No base-text discrepancy.
+- 1.2.7 · Publication 523 (2025). No base-text discrepancy.
+- 1.2.8 · 2025 Instructions for Form 1040 and Publication 550. No base-text discrepancy.
+- 1.2.9 · Publication 4681 (2025), Publication 504 (2025), and Schedule A instructions (2025). No base-text discrepancy.
+- 1.2.10 · 2025 Instructions for Form 1040, Form 8889 (2025), and Schedule 1-A (2025). No base-text discrepancy.
+
+## Part 1 · Chapter 3
+
+- 1.3.1 · Schedule A Instructions (2025), Publication 936 (2025), and Publication 550 (2025). No base-text discrepancy.
+- 1.3.2 · Publication 526 (2025) and Publication 547 (2025). No base-text discrepancy.
+- 1.3.3 · 2025 Forms 8995 and 8995-A and instructions. No base-text discrepancy.
+- 1.3.4 · Schedule 8812 Instructions (2025) and Publication 503 (2025). No base-text discrepancy.
+- 1.3.5 · Publication 970 (2025) and Form 8863 (2025). No base-text discrepancy.
+- 1.3.6 · Publication 596 (2025) and Form 8867 Instructions (revision November 2025, filing year 2026). No base-text discrepancy.
+- 1.3.7 · 2025 Instructions for Forms 5695, 8839, 8880, and 8936; Publication 590-A; and Form 8962. No base-text discrepancy.
+
+## Part 1 · Chapter 4
+
+- 1.4.1 · Revenue Procedure 2024-40, 2025 Instructions for Forms 8615 and 8814, and Publication 550 (2025). No base-text discrepancy.
+- 1.4.2 · Form 6251 and Instructions for Form 6251 (2025). No base-text discrepancy.
+- 1.4.3 · Schedule SE (2025) and Publication 334 (2025). No base-text discrepancy.
+- 1.4.4 · Instructions for Forms 8959 and 8960 (2025). No base-text discrepancy.
+- 1.4.5 · Publication 926 (2025), Publication 544 (2025), Publication 970 (2025), and Form 8962 instructions (2025). No base-text discrepancy.
+- 1.4.6 · Instructions for Form 2210 (2025) and Form 1040-ES (2025). No base-text discrepancy.
+
+## Part 1 · Chapter 5
+
+- 1.5.1 · 2025 General Instructions for Certain Information Returns and Instructions for Form 1040; Publication 17 (2025); Publication 15 (2025). No base-text discrepancy.
+- 1.5.2 · Publication 501 (2025), Publication 504 (2025), Publication 559 (2025), and Form 8332 instructions. No base-text discrepancy.
+- 1.5.3 · Publication 504 (2025), Instructions for Form 8379, and Publication 971. No base-text discrepancy.
+- 1.5.4 · Instructions for Form 2210 (2025), Form 1040-ES (2025), and 2025 Forms W-4, W-4P, and W-4R. No base-text discrepancy.
+
+## Part 1 · Chapter 6
+
+- 1.6.1 · Publication 559 (2025), Instructions for Forms 706 and 1041 (2025). No base-text discrepancy.
+- 1.6.2 · Instructions for Form 709 (2025) and Publication 559 (2025). No base-text discrepancy.
+- 1.6.3 · Instructions for Forms 2555 and 1116 (2025), Publication 54 (2025), and Publication 514 (2025). No base-text discrepancy.
+- 1.6.4 · IRS Comparison of Form 8938 and FBAR Requirements and Instructions for Form 8938 (2025). No base-text discrepancy.
+- 1.6.5 · Instructions for Form 1040-X (2025) and IRS refund-claim period guidance. No base-text discrepancy.
+
+## Part 2 · Chapter 2
+
+- 2.2.1 · 2025 Schedule SE and Schedule C instructions; Publication 334 (2025). No base-text discrepancy.
+- 2.2.2 · Publication 587 (2025) and Instructions for Form 8829 (2025). No base-text discrepancy.
+
+## Part 2 · Chapter 3
+
+- 2.3.1 · Publication 541 (2025), IRC §§721–723 and 752, and Treas. Reg. §1.704-3. No base-text discrepancy.
+- 2.3.2 · Publication 925 (2025), Publication 541 (2025), and Instructions for Forms 6198 and 8582 (2025). No base-text discrepancy.
+
+## Part 2 · Chapter 4
+
+- 2.4.1 · Publication 541 (2025) and IRC §§731, 732, 741, 751, and 754. No base-text discrepancy.
+
+## Part 2 · Chapter 5
+
+- 2.5.1 · IRC §§351, 357, 358, 362, and 368(c). No base-text discrepancy.
+- 2.5.2 · 2025 Instructions for Form 1120; IRC §§195, 248, 1244, and 1202, including P.L. 119-21 changes to post-July 4, 2025 stock. No base-text discrepancy.
+
+## Part 2 · Chapter 6
+
+- 2.6.1 · 2025 Instructions for Form 1120; IRC §§1211, 1212, 172, and 243. No base-text discrepancy.
+- 2.6.2 · IRC §§301, 302, 311, 316, and 542. No base-text discrepancy.
+
+## Part 2 · Chapter 7
+
+- 2.7.1 · IRC §§1361–1362 and Instructions for Form 2553. No base-text discrepancy.
+- 2.7.2 · 2025 Instructions for Form 1120-S; IRC §§1362–1363, 1374, and 1375. No base-text discrepancy.
+
+## Part 2 · Chapter 8
+
+- 2.8.1 · IRC §§1366–1367 and Instructions for Form 7203. No base-text discrepancy.
+- 2.8.2 · 2025 Instructions for Form 1120-S; IRC §§108, 311, and 1368. No base-text discrepancy.
+
+## Part 2 · Chapter 9
+
+- 2.9.1 · Treas. Reg. §301.7701-3 and IRS LLC guidance. No base-text discrepancy.
+
+## Part 2 · Chapter 10
+
+- 2.10.1 · Publication 538; IRC §§267, 451, and 461. No base-text discrepancy.
+- 2.10.2 · Revenue Procedure 2024-40; IRC §§448, 471, and 481; Treas. Reg. §1.471-1. No base-text discrepancy.

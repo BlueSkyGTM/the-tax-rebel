@@ -1,0 +1,172 @@
+// Deeper readings for lessons outside Collection, keyed by lesson ID.
+import l311 from './3.1.1.js'
+import l312 from './3.1.2.js'
+import l321 from './3.2.1.js'
+import l322 from './3.2.2.js'
+import l323 from './3.2.3.js'
+import l324 from './3.2.4.js'
+import l331 from './3.3.1.js'
+import l332 from './3.3.2.js'
+import l333 from './3.3.3.js'
+import l341 from './3.4.1.js'
+import l342 from './3.4.2.js'
+import l343 from './3.4.3.js'
+import l351 from './3.5.1.js'
+import l352 from './3.5.2.js'
+import l353 from './3.5.3.js'
+import l361 from './3.6.1.js'
+import l362 from './3.6.2.js'
+import l363 from './3.6.3.js'
+import l111 from './1.1.1.js'
+import l112 from './1.1.2.js'
+import l113 from './1.1.3.js'
+import l114 from './1.1.4.js'
+import l115 from './1.1.5.js'
+import l116 from './1.1.6.js'
+import l117 from './1.1.7.js'
+import l121 from './1.2.1.js'
+import l122 from './1.2.2.js'
+import l123 from './1.2.3.js'
+import l124 from './1.2.4.js'
+import l125 from './1.2.5.js'
+import l126 from './1.2.6.js'
+import l127 from './1.2.7.js'
+import l128 from './1.2.8.js'
+import l129 from './1.2.9.js'
+import l1210 from './1.2.10.js'
+import l131 from './1.3.1.js'
+import l132 from './1.3.2.js'
+import l133 from './1.3.3.js'
+import l134 from './1.3.4.js'
+import l135 from './1.3.5.js'
+import l136 from './1.3.6.js'
+import l137 from './1.3.7.js'
+import l141 from './1.4.1.js'
+import l142 from './1.4.2.js'
+import l143 from './1.4.3.js'
+import l144 from './1.4.4.js'
+import l145 from './1.4.5.js'
+import l146 from './1.4.6.js'
+import l151 from './1.5.1.js'
+import l152 from './1.5.2.js'
+import l153 from './1.5.3.js'
+import l154 from './1.5.4.js'
+import l161 from './1.6.1.js'
+import l162 from './1.6.2.js'
+import l163 from './1.6.3.js'
+import l164 from './1.6.4.js'
+import l165 from './1.6.5.js'
+import l221 from './2.2.1.js'
+import l222 from './2.2.2.js'
+import l231 from './2.3.1.js'
+import l232 from './2.3.2.js'
+import l241 from './2.4.1.js'
+import l251 from './2.5.1.js'
+import l252 from './2.5.2.js'
+import l261 from './2.6.1.js'
+import l262 from './2.6.2.js'
+import l271 from './2.7.1.js'
+import l272 from './2.7.2.js'
+import l281 from './2.8.1.js'
+import l282 from './2.8.2.js'
+import l291 from './2.9.1.js'
+import l2101 from './2.10.1.js'
+import l2102 from './2.10.2.js'
+import l381 from './3.8.1.js'
+import l382 from './3.8.2.js'
+import l391 from './3.9.1.js'
+import l392 from './3.9.2.js'
+import l3101 from './3.10.1.js'
+import l3102 from './3.10.2.js'
+import l3103 from './3.10.3.js'
+import l3104 from './3.10.4.js'
+import l3105 from './3.10.5.js'
+import l3106 from './3.10.6.js'
+import l3107 from './3.10.7.js'
+
+export default {
+  '3.1.1': l311,
+  '3.1.2': l312,
+  '3.2.1': l321,
+  '3.2.2': l322,
+  '3.2.3': l323,
+  '3.2.4': l324,
+  '3.3.1': l331,
+  '3.3.2': l332,
+  '3.3.3': l333,
+  '3.4.1': l341,
+  '3.4.2': l342,
+  '3.4.3': l343,
+  '3.5.1': l351,
+  '3.5.2': l352,
+  '3.5.3': l353,
+  '3.6.1': l361,
+  '3.6.2': l362,
+  '3.6.3': l363,
+  '1.1.1': l111,
+  '1.1.2': l112,
+  '1.1.3': l113,
+  '1.1.4': l114,
+  '1.1.5': l115,
+  '1.1.6': l116,
+  '1.1.7': l117,
+  '1.2.1': l121,
+  '1.2.2': l122,
+  '1.2.3': l123,
+  '1.2.4': l124,
+  '1.2.5': l125,
+  '1.2.6': l126,
+  '1.2.7': l127,
+  '1.2.8': l128,
+  '1.2.9': l129,
+  '1.2.10': l1210,
+  '1.3.1': l131,
+  '1.3.2': l132,
+  '1.3.3': l133,
+  '1.3.4': l134,
+  '1.3.5': l135,
+  '1.3.6': l136,
+  '1.3.7': l137,
+  '1.4.1': l141,
+  '1.4.2': l142,
+  '1.4.3': l143,
+  '1.4.4': l144,
+  '1.4.5': l145,
+  '1.4.6': l146,
+  '1.5.1': l151,
+  '1.5.2': l152,
+  '1.5.3': l153,
+  '1.5.4': l154,
+  '1.6.1': l161,
+  '1.6.2': l162,
+  '1.6.3': l163,
+  '1.6.4': l164,
+  '1.6.5': l165,
+  '2.2.1': l221,
+  '2.2.2': l222,
+  '2.3.1': l231,
+  '2.3.2': l232,
+  '2.4.1': l241,
+  '2.5.1': l251,
+  '2.5.2': l252,
+  '2.6.1': l261,
+  '2.6.2': l262,
+  '2.7.1': l271,
+  '2.7.2': l272,
+  '2.8.1': l281,
+  '2.8.2': l282,
+  '2.9.1': l291,
+  '2.10.1': l2101,
+  '2.10.2': l2102,
+  '3.8.1': l381,
+  '3.8.2': l382,
+  '3.9.1': l391,
+  '3.9.2': l392,
+  '3.10.1': l3101,
+  '3.10.2': l3102,
+  '3.10.3': l3103,
+  '3.10.4': l3104,
+  '3.10.5': l3105,
+  '3.10.6': l3106,
+  '3.10.7': l3107,
+}

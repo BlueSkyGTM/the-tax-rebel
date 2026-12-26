@@ -1,5 +1,5 @@
 import practiceSet from './lessons/practice-set.js'
-import { extendCollection } from './collection.js'
+import { extendCollection, extendDeep } from './collection.js'
 import decisions from './lessons/decisions.js'
 import applications from './lessons/applications.js'
 import reasoning from './lessons/reasoning.js'
@@ -547,6 +547,7 @@ for (const lesson of lessons) {
   appendPassages(applications, 'application')
   extendCollection(lesson, sources, terms)
   appendPassages(decisions, 'decision')
+  extendDeep(lesson, sources, terms)
   lesson.questions.push(...practiceSet.filter(q => q.lesson === lesson.id))
   const unit = moduleFor(lesson)
   const seen = new Set()

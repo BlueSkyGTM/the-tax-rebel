@@ -1,0 +1,24 @@
+# Source checks for deeper readings
+
+## Existing rules
+
+- 3.8.2 · Section 6213(d) gives the waiver rule. The form names in the quote come from [IRM 4.10.8](https://www.irs.gov/irm/part4/irm_04-010-008r), which names both consents. The existing source key was left intact.
+- 3.9.2 · Section 7482 covers review of Tax Court decisions. The Court of Federal Claims route needs a separate citation to [28 USC 1295(a)(3)](https://www.law.cornell.edu/uscode/text/28/1295).
+- 3.10.1–3 and 3.10.6 · The linked Publications 3112 and 1345 now serve 2026 revisions. The 2025 and 2024 prior-year PDF addresses returned 404. Excerpts verify the linked wording only. Check against archived copies before treating these as 2025 evidence. Publication 3112 distinguishes who qualifies as a Principal from how many must be listed on the application.
+- 3.10.4 · The penalty example uses the [2025 instructions](https://www.irs.gov/pub/irs-prior/i8867--2025.pdf). The existing rolling link now serves a later edition.
+- 3.10.5 · Publication 5708 allows written approval of equivalent or stronger controls. The existing MFA summary omits that qualification.
+- 3.10.7 · Section 6060 defines a twelve-month period beginning July 1. June 30 follows by calendar arithmetic. The explicit end-date wording on that page appears in the amendment history for the initial short period only.
+
+## Part 3 · Chapter 4
+
+- 3.4.3 · The existing withdrawal checklist lists the taxpayer address without qualification. The [Form 2848 instructions](https://www.irs.gov/pub/irs-pdf/i2848.pdf) specify “address (if known) of the taxpayer” for a representative withdrawing without a copy. The deeper reading uses that qualification.
+
+## Part 3 · Chapter 5
+
+- 3.5.2 · The rolling Form 433-A link served June 2026 and the 2025 prior-year file returned 404. Omitted form-specific multipliers. The [Financial Analysis Handbook](https://www.irs.gov/irm/part5/irm_05-015-001) contains dated sections on allowances and housing in effect before 2025.
+
+## Part 3 · Chapter 6
+
+- 3.6.3 · [Form 15227](https://www.irs.gov/pub/irs-pdf/f15227.pdf) displays January 2026. The amounts agree with the existing reading but the prior-year 2025 address returned 404. Omitted that application threshold from the new reading pending verification of the 2025 edition.
+
+## Part 1 · Chapter 1
