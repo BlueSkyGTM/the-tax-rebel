@@ -64,3 +64,12 @@
 - 1.3.5 · Publication 970 (2025) and Form 8863 (2025). No base-text discrepancy.
 - 1.3.6 · Publication 596 (2025) and Form 8867 Instructions (revision November 2025, filing year 2026). No base-text discrepancy.
 - 1.3.7 · 2025 Instructions for Forms 5695, 8839, 8880, and 8936; Publication 590-A; and Form 8962. No base-text discrepancy.
+
+## Part 1 · Chapter 4
+
+- 1.4.1 · Revenue Procedure 2024-40, 2025 Instructions for Forms 8615 and 8814, and Publication 550 (2025). No base-text discrepancy.
+- 1.4.2 · Form 6251 and Instructions for Form 6251 (2025). No base-text discrepancy.
+- 1.4.3 · Schedule SE (2025) and Publication 334 (2025). No base-text discrepancy.
+- 1.4.4 · Instructions for Forms 8959 and 8960 (2025). No base-text discrepancy.
+- 1.4.5 · Publication 926 (2025), Publication 544 (2025), Publication 970 (2025), and Form 8962 instructions (2025). No base-text discrepancy.
+- 1.4.6 · Instructions for Form 2210 (2025) and Form 1040-ES (2025). No base-text discrepancy.

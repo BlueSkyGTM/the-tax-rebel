@@ -41,6 +41,12 @@ import l134 from './1.3.4.js'
 import l135 from './1.3.5.js'
 import l136 from './1.3.6.js'
 import l137 from './1.3.7.js'
+import l141 from './1.4.1.js'
+import l142 from './1.4.2.js'
+import l143 from './1.4.3.js'
+import l144 from './1.4.4.js'
+import l145 from './1.4.5.js'
+import l146 from './1.4.6.js'
 import l381 from './3.8.1.js'
 import l382 from './3.8.2.js'
 import l391 from './3.9.1.js'
@@ -96,6 +102,12 @@ export default {
   '1.3.5': l135,
   '1.3.6': l136,
   '1.3.7': l137,
+  '1.4.1': l141,
+  '1.4.2': l142,
+  '1.4.3': l143,
+  '1.4.4': l144,
+  '1.4.5': l145,
+  '1.4.6': l146,
   '3.8.1': l381,
   '3.8.2': l382,
   '3.9.1': l391,
