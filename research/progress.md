@@ -90,7 +90,12 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 - 1.6.3 · Instructions for Forms 2555 and 1116 (2025), Publication 54 (2025), and Publication 514 (2025). No base-text discrepancy.
 - 1.6.4 · IRS Comparison of Form 8938 and FBAR Requirements and Instructions for Form 8938 (2025). No base-text discrepancy.
 - 1.6.5 · Instructions for Form 1040-X (2025) and IRS refund-claim period guidance. No base-text discrepancy.
-- 1.6.6 · 2025 Instructions for Form 3520 and IRS Gifts from Foreign Person guidance. Lesson boundary inferred because the private Part 1 book index ends at section 6.5 and no base lesson entry was present.
+- 1.6.6 · 2025 Instructions for Forms 3520, 5471, and 8865; IRS Gifts from Foreign Person guidance. Existing coverage lesson used; the private Part 1 book index ends at section 6.5.
+
+## Part 2 · Chapter 1
+
+- 2.1.1 · Publication 3402, Publication 541 (2025), IRS EIN guidance, Instructions for Forms 1120 and 8995 (2025), and IRS Form 2553 guidance. Used the existing coverage lesson; no base text changed.
+- 2.1.2 · Publication 538, Instructions for Forms 8716 and 1065 (2025), and IRS EIN guidance. Used the existing coverage lesson; no base text changed.
 
 ## Part 2 · Chapter 2
 

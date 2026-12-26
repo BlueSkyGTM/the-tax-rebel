@@ -4,7 +4,8 @@
 
 - Private study-book material is available locally under `/Users/raymo/claude/pipelines-and-patterns/tax-rebel/private/books/ea-part-1` and `ea-part-2`. The books provide source material, but not the missing course lesson entries or their section mappings. The Part 1 index ends Chapter 6 at section 6.5; the Part 2 book index covers Chapters 1–23.
 - Part 1 lesson 1.6.6 is an existing coverage lesson titled “Foreign Gifts, Corporations and Partnerships” in `site/src/lessons/coverage.js`. Its deep reading now follows that broader scope. The ordinary `part1.js` source and private Part 1 book index do not contain this lesson; IRS Form 3520, 5471, and 8865 instructions supply its topic support.
-- Part 2 Chapters 1 and 12–23 are existing coverage lessons, even though their entries are not in `site/src/lessons/part2.js`. Use `coverage.js` as the target text for those lessons. The per-chapter lesson count is 37 across those 13 chapters; record any inferred split or unsupported 2025 detail in this file as work proceeds.
+- Part 2 Chapters 1 and 12–23 are existing coverage lessons, even though their entries are not in `site/src/lessons/part2.js`. Use `coverage.js` as the target text for those lessons. It contains 34 lessons across those 13 chapters. Chapter boundaries and lesson IDs are established by the existing coverage records; do not infer additional lesson IDs from the book chapter headings alone.
+- The private study books are labeled 2026–2027, while the course targets 2025 law. Use them to understand topic coverage only; verify every legal claim and figure against a 2025 IRS source. If a current IRS page is the only available source, note its revision date and avoid presenting changed procedures as 2025 law.
 
 ## Existing rules
 
