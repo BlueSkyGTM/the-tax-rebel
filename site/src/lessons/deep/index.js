@@ -51,6 +51,11 @@ import l151 from './1.5.1.js'
 import l152 from './1.5.2.js'
 import l153 from './1.5.3.js'
 import l154 from './1.5.4.js'
+import l161 from './1.6.1.js'
+import l162 from './1.6.2.js'
+import l163 from './1.6.3.js'
+import l164 from './1.6.4.js'
+import l165 from './1.6.5.js'
 import l381 from './3.8.1.js'
 import l382 from './3.8.2.js'
 import l391 from './3.9.1.js'
@@ -116,6 +121,11 @@ export default {
   '1.5.2': l152,
   '1.5.3': l153,
   '1.5.4': l154,
+  '1.6.1': l161,
+  '1.6.2': l162,
+  '1.6.3': l163,
+  '1.6.4': l164,
+  '1.6.5': l165,
   '3.8.1': l381,
   '3.8.2': l382,
   '3.9.1': l391,

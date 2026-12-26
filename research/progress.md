@@ -80,3 +80,11 @@
 - 1.5.2 · Publication 501 (2025), Publication 504 (2025), Publication 559 (2025), and Form 8332 instructions. No base-text discrepancy.
 - 1.5.3 · Publication 504 (2025), Instructions for Form 8379, and Publication 971. No base-text discrepancy.
 - 1.5.4 · Instructions for Form 2210 (2025), Form 1040-ES (2025), and 2025 Forms W-4, W-4P, and W-4R. No base-text discrepancy.
+
+## Part 1 · Chapter 6
+
+- 1.6.1 · Publication 559 (2025), Instructions for Forms 706 and 1041 (2025). No base-text discrepancy.
+- 1.6.2 · Instructions for Form 709 (2025) and Publication 559 (2025). No base-text discrepancy.
+- 1.6.3 · Instructions for Forms 2555 and 1116 (2025), Publication 54 (2025), and Publication 514 (2025). No base-text discrepancy.
+- 1.6.4 · IRS Comparison of Form 8938 and FBAR Requirements and Instructions for Form 8938 (2025). No base-text discrepancy.
+- 1.6.5 · Instructions for Form 1040-X (2025) and IRS refund-claim period guidance. No base-text discrepancy.
