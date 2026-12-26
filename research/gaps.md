@@ -12,3 +12,7 @@
 ## Part 3 · Chapter 4
 
 - 3.4.3 · The existing withdrawal checklist lists the taxpayer address without qualification. The [Form 2848 instructions](https://www.irs.gov/pub/irs-pdf/i2848.pdf) specify “address (if known) of the taxpayer” for a representative withdrawing without a copy. The deeper reading uses that qualification.
+
+## Part 3 · Chapter 5
+
+- 3.5.2 · The rolling Form 433-A link served June 2026 and the 2025 prior-year file returned 404. Omitted form-specific multipliers. The [Financial Analysis Handbook](https://www.irs.gov/irm/part5/irm_05-015-001) contains dated sections on allowances and housing in effect before 2025.

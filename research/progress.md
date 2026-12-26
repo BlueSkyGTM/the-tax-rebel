@@ -22,3 +22,9 @@
 - 3.4.1 · Instructions for Form 2848, including the signature sequence, related penalties and authority to sign. No gap in the material used.
 - 3.4.2 · Instructions for Form 8821, Treas. Reg. §301.7216-3 and IRC §6713. No gap in the material used.
 - 3.4.3 · Instructions for Form 2848 and Publication 947. The withdrawal statement gives the taxpayer address if known. See gaps.
+
+## Part 3 · Chapter 5
+
+- 3.5.1 · April 2025 Forms 4506 and 4506-T, IRC §7525. No gap in the material used.
+- 3.5.2 · IRM 5.15.1.8 (2019) and 5.15.1.10–10.1 (2021). Used the comparison rules without importing later tables. See gaps.
+- 3.5.3 · Publication 463 (2025), chapter 5, and IRC §7491. No gap in the material used.
