@@ -1,5 +1,10 @@
 # Source checks for deeper readings
 
+## Lesson entries missing from the supplied course files
+
+- The PDF lists Part 1 lesson 1.6.6, but `site/src/lessons/part1.js` ends Chapter 6 at 1.6.5 and the deep index has no 1.6.6 entry. The available final lesson, 1.6.5, is complete. No deeper reading was created without base lesson text.
+- The PDF lists Part 2 Chapters 1 and 12–23, but `site/src/lessons/part2.js` contains no lesson entries for those chapters. The available Part 2 lessons in Chapters 2–11 are complete. Adding readings for absent lessons would require inventing base lesson content, which the prompt prohibits.
+
 ## Existing rules
 
 - 3.8.2 · Section 6213(d) gives the waiver rule. The form names in the quote come from [IRM 4.10.8](https://www.irs.gov/irm/part4/irm_04-010-008r), which names both consents. The existing source key was left intact.
