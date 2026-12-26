@@ -16,3 +16,9 @@
 - 3.3.1 · Circular 230 §10.51 and IRC §§6662, 6663 and 6702. No gap in the material used.
 - 3.3.2 · Circular 230 §§10.50, 10.62–10.64, 10.76–10.77 and 10.81. No gap in the material used.
 - 3.3.3 · IRC §6694(a)–(e). No gap in the material used.
+
+## Part 3 · Chapter 4
+
+- 3.4.1 · Instructions for Form 2848, including the signature sequence, related penalties and authority to sign. No gap in the material used.
+- 3.4.2 · Instructions for Form 8821, Treas. Reg. §301.7216-3 and IRC §6713. No gap in the material used.
+- 3.4.3 · Instructions for Form 2848 and Publication 947. The withdrawal statement gives the taxpayer address if known. See gaps.

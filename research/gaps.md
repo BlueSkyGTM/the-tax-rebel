@@ -8,3 +8,7 @@
 - 3.10.4 · The penalty example uses the [2025 instructions](https://www.irs.gov/pub/irs-prior/i8867--2025.pdf). The existing rolling link now serves a later edition.
 - 3.10.5 · Publication 5708 allows written approval of equivalent or stronger controls. The existing MFA summary omits that qualification.
 - 3.10.7 · Section 6060 defines a twelve-month period beginning July 1. June 30 follows by calendar arithmetic. The explicit end-date wording on that page appears in the amendment history for the initial short period only.
+
+## Part 3 · Chapter 4
+
+- 3.4.3 · The existing withdrawal checklist lists the taxpayer address without qualification. The [Form 2848 instructions](https://www.irs.gov/pub/irs-pdf/i2848.pdf) specify “address (if known) of the taxpayer” for a representative withdrawing without a copy. The deeper reading uses that qualification.
