@@ -1,6 +1,6 @@
 # Deeper readings
 
-The available lesson text is complete through Part 1 Chapter 6 lesson 1.6.5 and Part 2 Chapter 11. The private study books are available locally, but the PDF-listed 1.6.6 and Part 2 Chapters 1 and 12–23 course lesson entries are absent from the supplied part lesson files; see `research/gaps.md`.
+The available Part 1 and Part 2 source files are not the only course lesson source: additional mapped lessons are in `site/src/lessons/coverage.js`. The private study books are available locally. See `research/gaps.md` for the source and mapping limits being carried forward.
 
 ## Part 3 · Chapter 1
 - 3.1.1 · Circular 230, Publication 947 and Rev. Proc. 2014-42 §6. Use the procedure’s preparation year when the tax year differs. No base-text discrepancy.
@@ -90,6 +90,7 @@ The available lesson text is complete through Part 1 Chapter 6 lesson 1.6.5 and 
 - 1.6.3 · Instructions for Forms 2555 and 1116 (2025), Publication 54 (2025), and Publication 514 (2025). No base-text discrepancy.
 - 1.6.4 · IRS Comparison of Form 8938 and FBAR Requirements and Instructions for Form 8938 (2025). No base-text discrepancy.
 - 1.6.5 · Instructions for Form 1040-X (2025) and IRS refund-claim period guidance. No base-text discrepancy.
+- 1.6.6 · 2025 Instructions for Form 3520 and IRS Gifts from Foreign Person guidance. Lesson boundary inferred because the private Part 1 book index ends at section 6.5 and no base lesson entry was present.
 
 ## Part 2 · Chapter 2
 

@@ -56,6 +56,7 @@ import l162 from './1.6.2.js'
 import l163 from './1.6.3.js'
 import l164 from './1.6.4.js'
 import l165 from './1.6.5.js'
+import l166 from './1.6.6.js'
 import l221 from './2.2.1.js'
 import l222 from './2.2.2.js'
 import l231 from './2.3.1.js'
@@ -144,6 +145,7 @@ export default {
   '1.6.3': l163,
   '1.6.4': l164,
   '1.6.5': l165,
+  '1.6.6': l166,
   '2.2.1': l221,
   '2.2.2': l222,
   '2.3.1': l231,

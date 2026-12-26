@@ -3,8 +3,8 @@
 ## Lesson entries missing from the supplied course files
 
 - Private study-book material is available locally under `/Users/raymo/claude/pipelines-and-patterns/tax-rebel/private/books/ea-part-1` and `ea-part-2`. The books provide source material, but not the missing course lesson entries or their section mappings. The Part 1 index ends Chapter 6 at section 6.5; the Part 2 book index covers Chapters 1–23.
-- The PDF lists Part 1 lesson 1.6.6, but `site/src/lessons/part1.js` ends Chapter 6 at 1.6.5 and the deep index has no 1.6.6 entry. The available final lesson, 1.6.5, is complete. No deeper reading was created without base lesson text.
-- The PDF lists Part 2 Chapters 1 and 12–23, but `site/src/lessons/part2.js` contains no lesson entries for those chapters. The available Part 2 lessons in Chapters 2–11 are complete. Adding readings for absent lessons would require inventing base lesson content, which the prompt prohibits.
+- Part 1 lesson 1.6.6 is an existing coverage lesson titled “Foreign Gifts, Corporations and Partnerships” in `site/src/lessons/coverage.js`. Its deep reading now follows that broader scope. The ordinary `part1.js` source and private Part 1 book index do not contain this lesson; IRS Form 3520, 5471, and 8865 instructions supply its topic support.
+- Part 2 Chapters 1 and 12–23 are existing coverage lessons, even though their entries are not in `site/src/lessons/part2.js`. Use `coverage.js` as the target text for those lessons. The per-chapter lesson count is 37 across those 13 chapters; record any inferred split or unsupported 2025 detail in this file as work proceeds.
 
 ## Existing rules
 
