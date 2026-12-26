@@ -98,3 +98,7 @@
 
 - 2.3.1 · Publication 541 (2025), IRC §§721–723 and 752, and Treas. Reg. §1.704-3. No base-text discrepancy.
 - 2.3.2 · Publication 925 (2025), Publication 541 (2025), and Instructions for Forms 6198 and 8582 (2025). No base-text discrepancy.
+
+## Part 2 · Chapter 4
+
+- 2.4.1 · Publication 541 (2025) and IRC §§731, 732, 741, 751, and 754. No base-text discrepancy.
