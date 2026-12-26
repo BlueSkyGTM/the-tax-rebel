@@ -10,3 +10,9 @@
 - 3.2.2 · Circular 230 §§10.27, 10.30 and 10.31. Cases confined to the published price and refund routing. No gap in the material used.
 - 3.2.3 · Circular 230 §§10.28, 10.29 and 10.37. No gap in the material used.
 - 3.2.4 · Circular 230 §10.6(e)–(j). No gap in the material used.
+
+## Part 3 · Chapter 3
+
+- 3.3.1 · Circular 230 §10.51 and IRC §§6662, 6663 and 6702. No gap in the material used.
+- 3.3.2 · Circular 230 §§10.50, 10.62–10.64, 10.76–10.77 and 10.81. No gap in the material used.
+- 3.3.3 · IRC §6694(a)–(e). No gap in the material used.

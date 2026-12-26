@@ -5,6 +5,9 @@ import l321 from './3.2.1.js'
 import l322 from './3.2.2.js'
 import l323 from './3.2.3.js'
 import l324 from './3.2.4.js'
+import l331 from './3.3.1.js'
+import l332 from './3.3.2.js'
+import l333 from './3.3.3.js'
 import l381 from './3.8.1.js'
 import l382 from './3.8.2.js'
 import l391 from './3.9.1.js'
@@ -24,6 +27,9 @@ export default {
   '3.2.2': l322,
   '3.2.3': l323,
   '3.2.4': l324,
+  '3.3.1': l331,
+  '3.3.2': l332,
+  '3.3.3': l333,
   '3.8.1': l381,
   '3.8.2': l382,
   '3.9.1': l391,
