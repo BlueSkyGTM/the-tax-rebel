@@ -44,3 +44,13 @@
 - 1.1.5 · Publication 519 (2025), chapter 1. No gap in the material used.
 - 1.1.6 · Publication 550 (2025), chapter 4, and 2025 Schedule D instructions. No gap in the material used.
 - 1.1.7 · Publication 501 (2025), Standard Deduction and Tables 6–8. No gap in the material used.
+- 1.2.1 · Schedule 1-A (2025), Instructions for Form 1040 (2025), and Form 4137 (2025). No base-text discrepancy.
+- 1.2.2 · Publication 550 (2025) and Instructions for Form 1040 (2025). No base-text discrepancy.
+- 1.2.3 · Publications 590-A and 590-B (2025). No base-text discrepancy.
+- 1.2.4 · Publication 915 (2025). No base-text discrepancy.
+- 1.2.5 · Publications 527 and 925 (2025). No base-text discrepancy.
+- 1.2.6 · Publications 550 and 551 (2025), and Schedule D (2025). No base-text discrepancy.
+- 1.2.7 · Publication 523 (2025). No base-text discrepancy.
+- 1.2.8 · 2025 Instructions for Form 1040 and Publication 550. No base-text discrepancy.
+- 1.2.9 · Publication 4681 (2025), Publication 504 (2025), and Schedule A instructions (2025). No base-text discrepancy.
+- 1.2.10 · 2025 Instructions for Form 1040, Form 8889 (2025), and Schedule 1-A (2025). No base-text discrepancy.

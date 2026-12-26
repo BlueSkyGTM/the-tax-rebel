@@ -24,6 +24,16 @@ import l114 from './1.1.4.js'
 import l115 from './1.1.5.js'
 import l116 from './1.1.6.js'
 import l117 from './1.1.7.js'
+import l121 from './1.2.1.js'
+import l122 from './1.2.2.js'
+import l123 from './1.2.3.js'
+import l124 from './1.2.4.js'
+import l125 from './1.2.5.js'
+import l126 from './1.2.6.js'
+import l127 from './1.2.7.js'
+import l128 from './1.2.8.js'
+import l129 from './1.2.9.js'
+import l1210 from './1.2.10.js'
 import l381 from './3.8.1.js'
 import l382 from './3.8.2.js'
 import l391 from './3.9.1.js'
@@ -62,6 +72,16 @@ export default {
   '1.1.5': l115,
   '1.1.6': l116,
   '1.1.7': l117,
+  '1.2.1': l121,
+  '1.2.2': l122,
+  '1.2.3': l123,
+  '1.2.4': l124,
+  '1.2.5': l125,
+  '1.2.6': l126,
+  '1.2.7': l127,
+  '1.2.8': l128,
+  '1.2.9': l129,
+  '1.2.10': l1210,
   '3.8.1': l381,
   '3.8.2': l382,
   '3.9.1': l391,
