@@ -102,3 +102,8 @@
 ## Part 2 · Chapter 4
 
 - 2.4.1 · Publication 541 (2025) and IRC §§731, 732, 741, 751, and 754. No base-text discrepancy.
+
+## Part 2 · Chapter 5
+
+- 2.5.1 · IRC §§351, 357, 358, 362, and 368(c). No base-text discrepancy.
+- 2.5.2 · 2025 Instructions for Form 1120; IRC §§195, 248, 1244, and 1202, including P.L. 119-21 changes to post-July 4, 2025 stock. No base-text discrepancy.
