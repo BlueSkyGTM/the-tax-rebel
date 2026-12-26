@@ -6,3 +6,4 @@ export const common = {
   rp2440: ['Rev. Proc. 2024-40 · Returns Filed in 2026', 'https://www.irs.gov/pub/irs-drop/rp-24-40.pdf'],
   s6695: ['26 U.S.C. §6695 · Preparer Penalties', 'https://www.law.cornell.edu/uscode/text/26/6695'],
 }
+export const code = (n, title) => ['26 U.S.C. §' + n + ' · ' + title, 'https://www.law.cornell.edu/uscode/text/26/' + n]

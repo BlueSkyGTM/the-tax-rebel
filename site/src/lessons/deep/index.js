@@ -1,4 +1,8 @@
 // Deeper readings for lessons outside Collection, keyed by lesson ID.
+import l381 from './3.8.1.js'
+import l382 from './3.8.2.js'
+import l391 from './3.9.1.js'
+import l392 from './3.9.2.js'
 import l3101 from './3.10.1.js'
 import l3102 from './3.10.2.js'
 import l3103 from './3.10.3.js'
@@ -8,6 +12,10 @@ import l3106 from './3.10.6.js'
 import l3107 from './3.10.7.js'
 
 export default {
+  '3.8.1': l381,
+  '3.8.2': l382,
+  '3.9.1': l391,
+  '3.9.2': l392,
   '3.10.1': l3101,
   '3.10.2': l3102,
   '3.10.3': l3103,
