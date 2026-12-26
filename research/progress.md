@@ -131,3 +131,8 @@
 
 - 2.10.1 · Publication 538; IRC §§267, 451, and 461. No base-text discrepancy.
 - 2.10.2 · Revenue Procedure 2024-40; IRC §§448, 471, and 481; Treas. Reg. §1.471-1. No base-text discrepancy.
+
+## Part 2 · Chapter 11
+
+- 2.11.1 · IRC §§162 and 166; Treas. Reg. §1.263(a)-1; Publication 334 (2025). No base-text discrepancy.
+- 2.11.2 · Publication 463 (2025); IRC §274; Treas. Reg. §1.62-2; Notice 2025-5. No base-text discrepancy.
