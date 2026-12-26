@@ -67,6 +67,8 @@ import l261 from './2.6.1.js'
 import l262 from './2.6.2.js'
 import l271 from './2.7.1.js'
 import l272 from './2.7.2.js'
+import l281 from './2.8.1.js'
+import l282 from './2.8.2.js'
 import l381 from './3.8.1.js'
 import l382 from './3.8.2.js'
 import l391 from './3.9.1.js'
@@ -148,6 +150,8 @@ export default {
   '2.6.2': l262,
   '2.7.1': l271,
   '2.7.2': l272,
+  '2.8.1': l281,
+  '2.8.2': l282,
   '3.8.1': l381,
   '3.8.2': l382,
   '3.9.1': l391,
