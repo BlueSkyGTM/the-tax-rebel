@@ -34,3 +34,13 @@
 - 3.6.1 · IRC §§6110, 6114, 6712 and 7852, Treas. Reg. §1.6662-4(d). No gap in the material used.
 - 3.6.2 · IRC §§6501, 6511 and 6213(b). No gap in the material used.
 - 3.6.3 · Treas. Reg. §§1.6662-3 and 1.6662-4, IRC §7811 and IRS IP PIN guidance. Form 15227 revision issue in gaps.
+
+## Part 1 · Chapter 1
+
+- 1.1.1 · Publication 501, Tables 1–3, and Form 4868 (2025). No gap in the material used.
+- 1.1.2 · Publication 501 (2025), Filing Status and Worksheet 1. Written, registration held for the practice-recycling test. See gaps.
+- 1.1.3 · Publication 501 (2025), Dependents and Worksheet 2, and December 2025 Form 2120. No gap in the material used.
+- 1.1.4 · 2025 Form 1040 instructions, Schedule 8812 and instructions. No gap in the material used.
+- 1.1.5 · Publication 519 (2025), chapter 1. No gap in the material used.
+- 1.1.6 · Publication 550 (2025), chapter 4, and 2025 Schedule D instructions. No gap in the material used.
+- 1.1.7 · Publication 501 (2025), Standard Deduction and Tables 6–8. No gap in the material used.
