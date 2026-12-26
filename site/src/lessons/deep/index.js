@@ -34,6 +34,13 @@ import l127 from './1.2.7.js'
 import l128 from './1.2.8.js'
 import l129 from './1.2.9.js'
 import l1210 from './1.2.10.js'
+import l131 from './1.3.1.js'
+import l132 from './1.3.2.js'
+import l133 from './1.3.3.js'
+import l134 from './1.3.4.js'
+import l135 from './1.3.5.js'
+import l136 from './1.3.6.js'
+import l137 from './1.3.7.js'
 import l381 from './3.8.1.js'
 import l382 from './3.8.2.js'
 import l391 from './3.9.1.js'
@@ -82,6 +89,13 @@ export default {
   '1.2.8': l128,
   '1.2.9': l129,
   '1.2.10': l1210,
+  '1.3.1': l131,
+  '1.3.2': l132,
+  '1.3.3': l133,
+  '1.3.4': l134,
+  '1.3.5': l135,
+  '1.3.6': l136,
+  '1.3.7': l137,
   '3.8.1': l381,
   '3.8.2': l382,
   '3.9.1': l391,

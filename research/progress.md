@@ -54,3 +54,13 @@
 - 1.2.8 · 2025 Instructions for Form 1040 and Publication 550. No base-text discrepancy.
 - 1.2.9 · Publication 4681 (2025), Publication 504 (2025), and Schedule A instructions (2025). No base-text discrepancy.
 - 1.2.10 · 2025 Instructions for Form 1040, Form 8889 (2025), and Schedule 1-A (2025). No base-text discrepancy.
+
+## Part 1 · Chapter 3
+
+- 1.3.1 · Schedule A Instructions (2025), Publication 936 (2025), and Publication 550 (2025). No base-text discrepancy.
+- 1.3.2 · Publication 526 (2025) and Publication 547 (2025). No base-text discrepancy.
+- 1.3.3 · 2025 Forms 8995 and 8995-A and instructions. No base-text discrepancy.
+- 1.3.4 · Schedule 8812 Instructions (2025) and Publication 503 (2025). No base-text discrepancy.
+- 1.3.5 · Publication 970 (2025) and Form 8863 (2025). No base-text discrepancy.
+- 1.3.6 · Publication 596 (2025) and Form 8867 Instructions (revision November 2025, filing year 2026). No base-text discrepancy.
+- 1.3.7 · 2025 Instructions for Forms 5695, 8839, 8880, and 8936; Publication 590-A; and Form 8962. No base-text discrepancy.
