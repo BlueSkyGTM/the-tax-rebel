@@ -16,3 +16,7 @@
 ## Part 3 · Chapter 5
 
 - 3.5.2 · The rolling Form 433-A link served June 2026 and the 2025 prior-year file returned 404. Omitted form-specific multipliers. The [Financial Analysis Handbook](https://www.irs.gov/irm/part5/irm_05-015-001) contains dated sections on allowances and housing in effect before 2025.
+
+## Part 3 · Chapter 6
+
+- 3.6.3 · [Form 15227](https://www.irs.gov/pub/irs-pdf/f15227.pdf) displays January 2026. The amounts agree with the existing reading but the prior-year 2025 address returned 404. Omitted that application threshold from the new reading pending verification of the 2025 edition.

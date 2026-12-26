@@ -28,3 +28,9 @@
 - 3.5.1 · April 2025 Forms 4506 and 4506-T, IRC §7525. No gap in the material used.
 - 3.5.2 · IRM 5.15.1.8 (2019) and 5.15.1.10–10.1 (2021). Used the comparison rules without importing later tables. See gaps.
 - 3.5.3 · Publication 463 (2025), chapter 5, and IRC §7491. No gap in the material used.
+
+## Part 3 · Chapter 6
+
+- 3.6.1 · IRC §§6110, 6114, 6712 and 7852, Treas. Reg. §1.6662-4(d). No gap in the material used.
+- 3.6.2 · IRC §§6501, 6511 and 6213(b). No gap in the material used.
+- 3.6.3 · Treas. Reg. §§1.6662-3 and 1.6662-4, IRC §7811 and IRS IP PIN guidance. Form 15227 revision issue in gaps.
