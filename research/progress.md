@@ -161,3 +161,8 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 - 2.12.1 · Publication 946 (2025), Instructions for Form 4562 (2025), and Publication 463 (2025). Focused deep-reading checks pass. The 2025 bonus-depreciation rules changed during the year; lesson language flags the acquisition and placed-in-service date distinction.
 - 2.12.2 · Publication 946 (2025) and Instructions for Form 4562 (2025). Focused checks pass. Transition percentages depend on acquisition and placed-in-service timing; qualified property and elections need fact-specific review.
 - 2.12.3 · Publications 463 and 946 (2025) and Instructions for Form 4562 (2025). Focused checks pass. Vehicle ceilings are calendar-year-specific and depend on property qualification, business use, and allowance eligibility.
+
+## Part 2 · Chapter 13
+
+- 2.13.1 · 2025 Instructions for Form 4562 (Part VI), 26 U.S.C. §195 and 26 CFR §1.611-2. Purchase price allocation and percentage depletion are left to the base text. No base-text discrepancy.
+- 2.13.2 · 2025 Instructions for Form 4562 (sections 174A and 168(n)) and 26 U.S.C. §174. The 2022 to 2024 balance elections are left to the base text. The instructions name offices and research as ineligible space; the base text’s longer list was not checked in this pass.
