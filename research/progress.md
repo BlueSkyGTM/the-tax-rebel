@@ -262,3 +262,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 3 · Chapter 5 (Building the taxpayer's file): 28 questions
 - Part 3 · Chapter 6 (Authority, deadlines and taxpayer help): 27 questions. Representation domain complete at 82.
 - Part 3 · Chapter 7 (Collection): 36 questions, citing the Chapter 7 collection sources
+- Part 3 · Chapter 8 (Examinations): 16 questions
