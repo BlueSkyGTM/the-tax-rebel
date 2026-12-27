@@ -111,6 +111,8 @@ export default {
     'No. A C corporation needs capital gains to use the loss. The $5,000 leaves current regular tax unchanged. Check available gains in the three prior years before carrying any remainder forward up to five years.',
   '2.6.2':
     'After the $11,000 dividend, all $19,000 left in the distribution fits within $20,000 of stock basis. The final $5,000 is also a return of capital. Basis ends at $1,000.',
+  '2.6.4':
+    'The land carries a $10,000 built-in loss. A 60% owner is a related person, and giving the land to one owner is not pro rata, so the corporation recognizes no loss. The shareholder still takes a $30,000 fair value basis in the land.',
   '2.7.1':
     'Yes. For an election filed before the effective year, identify all shareholders on the filing date. Kim held the shares that December and must consent. Tori’s February purchase does not add her to that filing-date group.',
   '2.7.2':

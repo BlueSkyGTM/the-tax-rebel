@@ -269,3 +269,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 ## New gap lessons (Dec 27)
 Topics the source map showed the course only mentioned. Each has a base entry in lessons/gaps.js, a reasoning paragraph, a solved focus question and a deeper reading.
 - 2.4.3 · IRC §§743, 754, 734 and 26 CFR §§1.743-1, 1.754-1. Asset class allocation under §755 is described in prose only; no figure depends on it.
+- 2.6.4 · IRC §§331, 332, 334, 336, 337 and 1504. The five-year disqualified property period and transferee liability are described in prose from §336(d) and general rules; no question depends on them.
