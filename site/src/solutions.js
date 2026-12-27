@@ -117,6 +117,8 @@ export default {
     'Yes. For an election filed before the effective year, identify all shareholders on the filing date. Kim held the shares that December and must consent. Tori’s February purchase does not add her to that filing-date group.',
   '2.7.2':
     'No. A $90,000 price less $70,000 basis gives $20,000 actual gain. The $28,000 preconversion appreciation caps that amount without increasing it. With the same assumptions, 21% of $20,000 is $4,200.',
+  '2.7.3':
+    'The S short year would run January 1 to April 9, which is 99 days, so $99,000 passes through to the owners. The C short year from April 10 is 266 days, so Delta would be taxed on $266,000.',
   '2.8.1':
     'Restore reduced debt basis first. The $3,000 net increase raises the note’s basis from $2,000 to $5,000. It still falls $1,000 short of face value and stock basis stays zero.',
   '2.8.2':

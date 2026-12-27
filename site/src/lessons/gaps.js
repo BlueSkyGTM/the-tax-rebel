@@ -46,4 +46,26 @@ export default [
     [['Complete Liquidation', 'A series of distributions that winds up a corporation and retires all of its stock.'], ['80-Percent Distributee', 'A corporate shareholder that meets the 80% ownership test for a tax-free subsidiary liquidation.']],
     [['IRC §331', 'https://www.law.cornell.edu/uscode/text/26/331'], ['IRC §336', 'https://www.law.cornell.edu/uscode/text/26/336']],
   ],
+  [
+    '2.7.3',
+    'Ending an S Election and Getting Relief',
+    'An S corporation owner sells shares to a buyer who turns out to be a nonresident alien. Nobody notices until the next return is due. Is the company still an S corporation, and can the mistake be fixed?',
+    'Find the event that ended the election and its effective date, split the year into S and C short years if needed, and check whether inadvertent termination or late election relief applies.',
+    [
+      ['Find the Ending Event', 'An S election ends by revocation, by the corporation ceasing to qualify as a small business corporation, or by excess passive investment income over three years. A revocation needs consent of shareholders holding more than half the shares. One made by the 15th day of the third month generally reaches back to the first day of the year, and a revocation may instead name a later date. Ceasing to qualify, such as gaining an ineligible shareholder, ends the election on that date.'],
+      ['Split the Year', 'When termination falls mid-year, the year divides into an S short year ending the day before termination and a C short year beginning that day. Income and deductions are generally assigned an equal amount to each day of the full year. With consent of the shareholders, the corporation can instead use its actual books for each part. The C short year has its own Form 1120, and corporate tax applies to its income.'],
+      ['Ask for Relief', 'If the termination or an invalid election was inadvertent, the IRS can treat the corporation as continuing as an S corporation when steps to correct it are taken within a reasonable time after discovery and the shareholders agree to adjustments it requires. Separately, a corporation that missed the Form 2553 deadline may request late election relief within 3 years and 75 days of the intended effective date, with a reasonable cause statement.'],
+    ],
+    ['Dividing a Terminated Year', 'Assume a calendar year, $365,000 of income earned evenly and a June 30 termination.', ['S Short Year', 'January 1 to June 29 is 180 days: $180,000.'], ['C Short Year', 'June 30 to December 31 is 185 days: $185,000.'], ['Returns', 'File Form 1120-S for the first part and Form 1120 for the rest.']],
+    'On June 30, 2025, an owner of Delta Inc., a calendar-year S corporation, sells shares to a nonresident alien. Delta no longer qualifies, so the election ends that day. Delta earned $365,000 evenly during 2025. Using daily allocation, $180,000 belongs to the S short year and passes through to the owners, and $185,000 belongs to the C short year and is taxed to Delta. If the sale was inadvertent and is promptly undone, Delta can ask the IRS to treat the election as continuing.',
+    'A revocation filed in May with no stated date does not take effect for the current year. Read the date of filing and any date named in the revocation before assuming when C status begins.',
+    'How would Delta’s split change if the sale happened on April 10 instead?',
+    [
+      ['Shareholders holding 60% of a calendar-year S corporation sign a revocation filed February 10, 2025, with no date named. When is it effective?', ['January 1, 2026', 'January 1, 2025', 'February 10, 2025', 'March 15, 2025'], 1, 'A revocation made by the 15th day of the third month is effective on the first day of that year.', 'Was it filed by mid-March?'],
+      ['An S corporation’s shareholder transfers shares to a partnership on August 1. When does the election end?', ['August 1', 'January 1 of that year', 'January 1 of the next year', 'It does not end'], 0, 'A partnership is not an eligible shareholder, and termination for ineligibility is effective on the date of cessation.', 'Find the day it stopped qualifying.'],
+      ['A corporation meant to elect S status for 2024 but filed Form 2553 in October 2025. What may it request?', ['Nothing, the year is lost', 'Late election relief', 'An inadvertent termination ruling', 'A new EIN'], 1, 'Late election relief can be requested within 3 years and 75 days of the intended effective date with a reasonable cause statement.', 'The window for a missed filing is longer than it seems.'],
+    ],
+    [['S Termination Year', 'A year in which an S election ends on a day other than the first day, split into S and C short years.'], ['Inadvertent Termination Relief', 'IRS relief that treats a corporation as still an S corporation after an unintended termination or invalid election.']],
+    [['IRC §1362', 'https://www.law.cornell.edu/uscode/text/26/1362'], ['Form 2553 Instructions', 'https://www.irs.gov/instructions/i2553']],
+  ],
 ]
