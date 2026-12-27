@@ -20,7 +20,7 @@ export default {
     [3, 'Apply the Presumption and Form 5213',
       'If gross income from the activity exceeds its deductions for 3 or more of the taxable years in a period of 5 consecutive years, the activity is presumed engaged in for profit. For breeding, training, showing or racing horses, the test is 2 profit years out of 7. The presumption shifts the burden to the IRS, which may still show that no profit motive exists.',
       'A new activity can elect on Form 5213 to postpone the determination. If elected, the determination is not made before the close of the fourth taxable year after the year the taxpayer first engaged in the activity. The form is filed within 3 years after the due date of the return, without extensions, for that first year, or earlier if the IRS proposes to disallow deductions.',
-      'Filing Form 5213 automatically extends the period of limitations for assessing deficiencies tied to the activity. That extension can expose every year in the period to later adjustment, so the election is not free. Weigh it against the strength of the facts. Clients with strong records may prefer to rely on the factors without extending the statute.',
+      'Filing Form 5213 automatically extends the period of limitations for assessing deficiencies tied to the activity. That extension can expose every year in the period to later adjustment, so the election is not free. Weigh it against the strength of the facts. Clients with strong records may prefer to rely on the factors without extending the statute, and should note that choice in the file.',
     ],
   ],
   examples: [
