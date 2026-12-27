@@ -243,3 +243,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 2 · Chapter 9 (Entity classification): 4 questions. Business entities domain complete at 99.
 - Part 2 · Chapter 10 (Accounting methods): 11 questions
 - Part 2 · Chapter 11 (Business expenses): 12 questions
+- Part 2 · Chapter 12 (Depreciation): 18 questions
