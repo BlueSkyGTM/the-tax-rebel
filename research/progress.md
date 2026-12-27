@@ -241,3 +241,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 2 · Chapter 7 (S corporation elections): 10 questions
 - Part 2 · Chapter 8 (S corporation operations): 9 questions
 - Part 2 · Chapter 9 (Entity classification): 4 questions. Business entities domain complete at 99.
+- Part 2 · Chapter 10 (Accounting methods): 11 questions
