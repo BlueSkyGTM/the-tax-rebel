@@ -187,6 +187,8 @@ export default {
     'Keep that cost with the unsold goods. It does not change the $6,400 basis of the items already sold on line 1b.',
   '2.23.2':
     'Use $7,000 for each base year. Calculate the incremental tax using each year’s figures, not three times the tax for one year.',
+  '2.23.6':
+    'Gross farm income is above $10,860, so the first test fails, but net farm profit of $5,200 is below $7,840, so the method is available. When gross farm income exceeds $10,860, the farmer reports $7,240 as net earnings.',
   '3.1.1':
     'Check both the person and the document. An eligible EA can continue at Appeals if the power covers that matter and period. Form 8821 alone permits no advocacy. A preparer relying solely on Annual Filing Season Program rights cannot represent there even with a signed power.',
   '3.1.2':

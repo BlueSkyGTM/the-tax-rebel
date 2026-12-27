@@ -112,4 +112,26 @@ export default [
     [['Profit Presumption', 'A rule that treats an activity as engaged in for profit if it shows profit in 3 of 5 consecutive years.'], ['Hobby Income', 'Income from an activity not engaged in for profit, reported as other income on Schedule 1.']],
     [['IRC §183', 'https://www.law.cornell.edu/uscode/text/26/183'], ['Hobby or Business Factors', 'https://www.irs.gov/newsroom/heres-how-to-tell-the-difference-between-a-hobby-and-a-business-for-tax-purposes']],
   ],
+  [
+    '2.23.6',
+    'Cooperatives, Program Loans and the Farm Optional Method',
+    'A grain farmer gets a $3,000 cooperative check, a $40,000 commodity loan and a small net profit. Which of these are income this year, and can the farmer still earn Social Security credit?',
+    'Report cooperative distributions and program payments on Schedule F, decide how to treat a commodity loan and figure farm net earnings under the optional method.',
+    [
+      ['Report Cooperative Distributions', 'A patronage dividend paid in money is income. So is a qualified written notice of allocation, at its stated amount, and the fair market value of property received. A nonqualified notice is not income until it is redeemed. A dividend tied to personal or family purchases is not income. One tied to buying equipment or other capital items reduces the item’s basis instead.'],
+      ['Treat Commodity Loans', 'A Commodity Credit Corporation marketing assistance loan is normally treated as a loan. A farmer may elect to report the loan proceeds as income on Schedule F for the year received, and then must report later loans the same way unless the IRS approves a change. Agricultural program payments, reported to the farmer on Form CCC-1099-G, are reported on Schedule F with taxable amounts shown separately.'],
+      ['Apply the Farm Optional Method', 'For 2025, a farmer may use the farm optional method if gross farm income was $10,860 or less, or net farm profits were less than $7,840. When gross farm income is $10,860 or less, report two-thirds of it, up to $7,240, as net earnings. Otherwise report $7,240. The method helps a low-profit farmer earn Social Security credits, and there is no limit on how many years it can be used.'],
+    ],
+    ['Three Farm Receipts', 'Each receipt has its own rule.', ['Patronage', 'Cash and qualified notices are income now.'], ['Loan', 'A loan unless the income election was made.'], ['Earnings', 'The optional method can raise net earnings.']],
+    'The $3,000 cash patronage dividend came from feed and seed purchases, so it is income on Schedule F. The $40,000 commodity loan is not income unless the farmer has elected to report such loans as income; with the election, it is reported this year and every later loan follows the same treatment. With gross farm income of $9,600 and a $1,100 net profit, the farmer may report two-thirds of $9,600, or $6,400, as net earnings under the optional method.',
+    'Under the farm optional method, the result is net earnings itself. Do not multiply it by 92.35% as the regular method does.',
+    'Gross farm income is $16,500 and net farm profit is $5,200. Can the farmer use the optional method, and if so, what amount is reported as net earnings?',
+    [
+      ['Gross farm income is $9,000 and net profit is $800. What can be reported under the farm optional method?', ['$7,240', '$6,000', '$9,000', '$800'], 1, 'Two-thirds of $9,000 is $6,000, which is below the $7,240 limit.', 'Take two-thirds of gross farm income.'],
+      ['A farmer receives a nonqualified written notice of allocation. When is it income?', ['When the notice is issued', 'When it is redeemed', 'Never', 'When the co-op dissolves'], 1, 'A nonqualified notice is not income until it is redeemed or disposed of.', 'Look for the year cash changes hands.'],
+      ['A farmer made the election to report a commodity loan as income in 2024. How is a 2025 loan treated?', ['As a loan', 'As income when received', 'As a capital gain', 'As a program payment only'], 1, 'Once the election is made, later loans are reported the same way unless the IRS approves a change.', 'The earlier election carries forward.'],
+    ],
+    [['Patronage Dividend', 'A distribution from a cooperative based on the business a member did with it.'], ['Farm Optional Method', 'A way to figure farm net earnings for self-employment tax that can raise earnings in a low-profit year.']],
+    [['Publication 225 (2025) · Farmer’s Tax Guide', 'https://www.irs.gov/pub/irs-prior/p225--2025.pdf'], ['Schedule SE Instructions (2025)', 'https://www.irs.gov/pub/irs-prior/i1040sse--2025.pdf']],
+  ],
 ]
