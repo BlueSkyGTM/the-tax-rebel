@@ -244,3 +244,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 2 · Chapter 10 (Accounting methods): 11 questions
 - Part 2 · Chapter 11 (Business expenses): 12 questions
 - Part 2 · Chapter 12 (Depreciation): 18 questions
+- Part 2 · Chapter 13 (Amortization and depletion): 12 questions
