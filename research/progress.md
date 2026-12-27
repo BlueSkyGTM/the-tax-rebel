@@ -250,3 +250,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 2 · Chapter 16 (Employment taxes and workers): 18 questions
 - Part 2 · Chapter 17 (Information returns and records): 10 questions
 - Part 2 · Chapter 18 (Corporate return preparation): 5 questions. Return preparation domain complete at 122.
+- Part 2 · Chapter 19 (Trusts and estates): 12 questions
