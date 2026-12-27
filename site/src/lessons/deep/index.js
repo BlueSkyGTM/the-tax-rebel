@@ -123,6 +123,10 @@ import l2_19_3 from './2.19.3.js'
 import l2_20_1 from './2.20.1.js'
 import l2_20_2 from './2.20.2.js'
 import l2_21_1 from './2.21.1.js'
+import l2_22_1 from './2.22.1.js'
+import l2_22_2 from './2.22.2.js'
+import l2_22_3 from './2.22.3.js'
+import l2_22_4 from './2.22.4.js'
 export default {
   '3.1.1': l311,
   '3.1.2': l312,
@@ -247,4 +251,8 @@ export default {
   '2.20.1': l2_20_1,
   '2.20.2': l2_20_2,
   '2.21.1': l2_21_1,
+  '2.22.1': l2_22_1,
+  '2.22.2': l2_22_2,
+  '2.22.3': l2_22_3,
+  '2.22.4': l2_22_4,
 }

@@ -208,3 +208,10 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 ## Part 2 · Chapter 21
 
 - 2.21.1 · IRS Form 990 series filing chart, 26 U.S.C. §§513 and 6033. The Form 1023 27-month rule, Form 990-T threshold and organization categories are left to the base text.
+
+## Part 2 · Chapter 22
+
+- 2.22.1 · Publication 560 (2025, prior-year PDF) and the IRS SEP page. Permitted exclusions and the Roth SEP IRA option are left to the base text.
+- 2.22.2 · IRS page on self-employed contribution calculations and Publication 560 (2025). Gap: the stored Publication 560 copy cut off before the rate table, so the 25% to 20% conversion is shown as the arithmetic of the IRS formula. SIMPLE limits and plan filing duties are left to the base text.
+- 2.22.3 · IRS 401(k) Plan Fix-It Guide on failed ADP and ACP tests. The top-heavy and ACP points are left to the base text; the HCE pay threshold is the guide’s 2024 lookback figure.
+- 2.22.4 · 26 U.S.C. §4975. The correction period and taxable period details are left to the base text.
