@@ -233,3 +233,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 1 · Chapter 5 (Advising individuals): 36 questions, 1.5.1 to 1.5.4
 - Part 1 · Chapter 6 (Specialized returns): 36 questions, 1.6.1 to 1.6.6. Part 1 pool complete at 280.
 - Part 2 · Chapter 1 (Entities and tax years): 10 questions
+- Part 2 · Chapter 2 (Sole proprietorships): 10 questions
