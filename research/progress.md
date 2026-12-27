@@ -260,3 +260,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 3 · Chapter 3 (Penalties and sanctions): 28 questions. Practice and procedures domain complete at 86.
 - Part 3 · Chapter 4 (Authorizations and disclosure): 27 questions
 - Part 3 · Chapter 5 (Building the taxpayer's file): 28 questions
+- Part 3 · Chapter 6 (Authority, deadlines and taxpayer help): 27 questions. Representation domain complete at 82.
