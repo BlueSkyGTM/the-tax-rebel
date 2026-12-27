@@ -33,3 +33,11 @@
 - 2.12.1–3 · Publication 946, Publication 463, and Instructions for Form 4562 are the 2025 editions. P.L. 119-21 changed special depreciation during 2025. For assets acquired before January 20, 2025, and assets acquired and placed in service after January 19, verify both dates, exceptions, and any election against the relevant 2025 instructions. Passenger-vehicle limits are calendar-year specific. The lessons explain general mechanics, not a determination of eligibility for a particular asset or taxpayer.
 
 ## Part 1 · Chapter 1
+
+## Dec 27 follow-up on the flags above
+
+- 3.8.2 · The Form 4549 and Form 870 rule now cites IRM 4.10.8.2.4.2, where that wording appears. Section 6213 stays as the source for the waiver question.
+- 3.9.2 · The Court of Federal Claims question now cites 28 U.S.C. §1295(a)(3). The section 7482 rule now covers only regional circuit review.
+- 3.10.5 · The multifactor authentication rule now includes the written-approval exception from Publication 5708.
+- 3.10.4 · Left as is. The rolling Form 8867 instructions link is shared with the site’s forms list, and the reader test requires them to match. Switching only this lesson to the 2025 prior-year PDF would break that link. The fix belongs with the forms list, which this pass does not change.
+- 3.10.1 to 3.10.3 and 3.10.6 · Left as is. No archived 2025 copies of Publications 3112 and 1345 were found in this pass.

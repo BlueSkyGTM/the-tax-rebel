@@ -62,7 +62,7 @@ export default {
     ],
   ],
   rules: [
-    ['Agreed deficiency', 'Form 4549 or 870 waives the notice of deficiency for that amount', 's6213', 'consents to assess additional tax (e.g., Form 4549 or Form 870)'],
+    ['Agreed deficiency', 'Form 4549 or 870 waives the notice of deficiency for that amount', 'irm4108', 'consents to assess additional tax (e.g., Form 4549 or Form 870)'],
     ['Interest after a waiver', 'Suspended if no notice and demand within 30 days', 's6601', 'payment of such deficiency is not made within 30 days after the filing of such waiver, interest shall not be imposed'],
     ['Refund claim period', 'Later of 3 years from filing or 2 years from payment', 's6511', 'within 3 years from the time the return was filed or 2 years from the time the tax was paid'],
     ['Refund amount limit', 'Tax paid within the matching 3-year or 2-year lookback', 's6511', '3 years plus the period of any extension of time for filing the return … tax paid during the 2 years immediately preceding'],
@@ -174,6 +174,7 @@ export default {
   ],
   sources: {
     s6213: code(6213, 'Restrictions on Assessment'),
+    irm4108: ['IRM 4.10.8.2.4.2 · Execution and Receipt of Audit Reports and Waivers', 'https://www.irs.gov/irm/part4/irm_04-010-008r'],
     s6601: code(6601, 'Interest on Underpayments'),
     s6511: code(6511, 'Limitations on Refund Claims'),
     p3598: ['Publication 3598 · Audit Reconsideration', 'https://www.irs.gov/pub/irs-pdf/p3598.pdf'],

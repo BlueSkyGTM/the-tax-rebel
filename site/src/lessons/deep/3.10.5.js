@@ -60,7 +60,7 @@ export default {
   ],
   rules: [
     ['Security program', 'Written plan under the FTC Safeguards Rule', 'p5708', 'A requirement of the Safeguards Rule is implementing and maintaining a WISP. Your WISP must be written and accessible.'],
-    ['Multifactor authentication', 'Required for anyone accessing an information system', 'p5708', 'Implement multi-factor authentication for any individual accessing any information system, unless your qualified individual has approved in writing'],
+    ['Multifactor authentication', 'Required for anyone accessing a system, unless an equivalent control is approved in writing', 'p5708', 'Implement multi-factor authentication for any individual accessing any information system, unless your qualified individual has approved in writing'],
     ['FTC report', '500 or more people, within 30 days of discovery', 'p5708', 'Report security events affecting 500 or more people within 30 days of discovery through the FTC’s online Safeguards Rule Security Event Reporting Form.'],
     ['Civil disclosure penalty', '$250 each, up to $10,000 a year', 's6713', 'a penalty of $250 for each such disclosure or use … for any calendar year shall not exceed $10,000.'],
     ['Identity theft disclosure', '$1,000 each, up to $50,000 a year', 's6713', 'by substituting “$1,000” for “$250”, and … by substituting “$50,000” for “$10,000”.'],

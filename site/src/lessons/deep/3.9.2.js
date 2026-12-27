@@ -67,7 +67,7 @@ export default {
     ['Small tax case', '$50,000 or less per year, including penalties', 's7463', '$50,000 for any one taxable year … includes additions to the tax, additional amounts, and penalties'],
     ['Small case appeal', 'None. The decision is final', 's7463', 'shall not be reviewed in any other court'],
     ['Refund suit timing', 'After 6 months or disallowance, within 2 years of disallowance', 's6532', 'before the expiration of 6 months from the date of filing the claim … nor after the expiration of 2 years'],
-    ['Appeals from courts', 'Regional circuit, or the Federal Circuit for the Court of Federal Claims', 's7482', 'The United States Courts of Appeals (other than the United States Court of Appeals for the Federal Circuit)'],
+    ['Appeals from courts', 'Regional circuits review Tax Court decisions', 's7482', 'The United States Courts of Appeals (other than the United States Court of Appeals for the Federal Circuit)'],
   ],
   questions: [
     {
@@ -156,7 +156,7 @@ export default {
       correct: 1,
       why: 'Court of Federal Claims decisions are reviewed by the Federal Circuit. Tax Court and district court cases go to the regional circuit.',
       hint: 'A federal court for a federal claims court.',
-      cite: 's7482',
+      cite: 's1295',
       type: 'recall',
       difficulty: 2,
     },
@@ -177,6 +177,7 @@ export default {
     s7463: code(7463, 'Small Tax Cases'),
     s6532: code(6532, 'Periods of Limitation on Suits'),
     s7482: code(7482, 'Courts of Review'),
+    s1295: ['28 U.S.C. §1295 · Jurisdiction of the United States Court of Appeals for the Federal Circuit', 'https://www.law.cornell.edu/uscode/text/28/1295'],
     s7452: code(7452, 'Representation of Parties'),
   },
 }
