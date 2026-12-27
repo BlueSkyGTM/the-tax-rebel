@@ -253,3 +253,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 2 · Chapter 19 (Trusts and estates): 12 questions
 - Part 2 · Chapter 20 (Gift and estate taxes): 8 questions
 - Part 2 · Chapter 21 (Exempt organizations): 4 questions
+- Part 2 · Chapter 22 (Retirement plans): 16 questions
