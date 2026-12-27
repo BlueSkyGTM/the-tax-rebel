@@ -204,3 +204,7 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 
 - 2.20.1 · 2025 Instructions for Form 709 (prior-year PDF; the current page is the 2026 edition) and 26 U.S.C. §1015. The gift tax basis increase and the noncitizen spouse rules are left to the base text.
 - 2.20.2 · Instructions for Form 706 (Rev. September 2025), 26 U.S.C. §§2056 and 1014. Rev. Proc. 2022-32 is cited through the instructions’ fifth-anniversary sentence; the 40% rate, valuation and GST points are left to the base text.
+
+## Part 2 · Chapter 21
+
+- 2.21.1 · IRS Form 990 series filing chart, 26 U.S.C. §§513 and 6033. The Form 1023 27-month rule, Form 990-T threshold and organization categories are left to the base text.
