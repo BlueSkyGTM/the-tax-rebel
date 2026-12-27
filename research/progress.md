@@ -230,3 +230,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 1 · Chapter 2 (Income and assets): 56 questions, 1.2.1 to 1.2.16
 - Part 1 · Chapter 3 (Deductions and credits): 56 questions, 1.3.1 to 1.3.8
 - Part 1 · Chapter 4 (Taxation): 49 questions, 1.4.1 to 1.4.7
+- Part 1 · Chapter 5 (Advising individuals): 36 questions, 1.5.1 to 1.5.4
