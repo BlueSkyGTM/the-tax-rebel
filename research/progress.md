@@ -263,3 +263,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 3 · Chapter 6 (Authority, deadlines and taxpayer help): 27 questions. Representation domain complete at 82.
 - Part 3 · Chapter 7 (Collection): 36 questions, citing the Chapter 7 collection sources
 - Part 3 · Chapter 8 (Examinations): 16 questions
+- Part 3 · Chapter 9 (Appeals and litigation): 14 questions. Specific representation matters domain complete at 66.
