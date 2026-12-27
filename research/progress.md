@@ -178,3 +178,9 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 - 2.15.1 · 26 U.S.C. §§1245, 291, 1 and 1231. The §197 intangible and Form 4797 line details are left to the base text.
 - 2.15.2 · 26 U.S.C. §§453 and 1031. Contract price adjustments for assumed mortgages and the replacement basis formula are left to the base text.
 - 2.15.3 · 26 U.S.C. §1033. Casualty loss measurement and the disaster and livestock periods are left to the base text; Publication 547 and 544 figures were not re-read in this pass.
+
+## Part 2 · Chapter 16
+
+- 2.16.1 · IRS pages on independent contractor or employee, statutory employees and family help. Statutory nonemployees and the spouse rule are left to the base text.
+- 2.16.2 · Publication 15 (2025, prior-year PDF), 26 CFR §31.6302-1 and 26 U.S.C. §6672. Gaps: the stored Publication 15 copy cut off before the 0.9% rate and the $100,000 one-day figure, so those numbers are left to the base text; FUTA and the W-2 dates are also left to it.
+- 2.16.3 · 26 U.S.C. §4980H and the IRS employer shared responsibility page. Affordability, minimum value, Publication 15-B premium and group-term life items are left to the base text.
