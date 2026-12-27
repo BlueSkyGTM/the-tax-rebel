@@ -114,10 +114,12 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 
 - 2.3.1 · Publication 541 (2025), IRC §§721–723 and 752, and Treas. Reg. §1.704-3. No base-text discrepancy.
 - 2.3.2 · Publication 925 (2025), Publication 541 (2025), and Instructions for Forms 6198 and 8582 (2025). No base-text discrepancy.
+- 2.3.3 · Publication 541 (Rev. December 2025), Partnership Interests Created by Gift. No base-text discrepancy.
 
 ## Part 2 · Chapter 4
 
 - 2.4.1 · Publication 541 (2025) and IRC §§731, 732, 741, 751, and 754. No base-text discrepancy.
+- 2.4.2 · IRS election-out page, Instructions for Schedule B-2 (Form 1065) (12/2018), 26 U.S.C. §108(d) and Publication 4681 (2025). No quote found in this pass for the 30-day partner notice or the partnership representative, so both are left to the base text.
 
 ## Part 2 · Chapter 5
 
@@ -128,6 +130,7 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 
 - 2.6.1 · 2025 Instructions for Form 1120; IRC §§1211, 1212, 172, and 243. No base-text discrepancy.
 - 2.6.2 · IRC §§301, 302, 311, 316, and 542. No base-text discrepancy.
+- 2.6.3 · 26 U.S.C. §1563(a). The second brother–sister test and the Schedule O rule are left to the base text; Schedule O instructions not fetched in this pass.
 
 ## Part 2 · Chapter 7
 

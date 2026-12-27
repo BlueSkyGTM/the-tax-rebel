@@ -100,6 +100,9 @@ import l1_2_15 from './1.2.15.js'
 import l1_2_16 from './1.2.16.js'
 import l1_3_8 from './1.3.8.js'
 import l1_4_7 from './1.4.7.js'
+import l2_3_3 from './2.3.3.js'
+import l2_4_2 from './2.4.2.js'
+import l2_6_3 from './2.6.3.js'
 export default {
   '3.1.1': l311,
   '3.1.2': l312,
@@ -201,4 +204,7 @@ export default {
   '1.2.16': l1_2_16,
   '1.3.8': l1_3_8,
   '1.4.7': l1_4_7,
+  '2.3.3': l2_3_3,
+  '2.4.2': l2_4_2,
+  '2.6.3': l2_6_3,
 }
