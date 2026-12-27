@@ -189,3 +189,7 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 
 - 2.17.1 · Instructions for Forms 1099-MISC and 1099-NEC (Rev. April 2025, prior-year PDF). The current page now shows the 2026 revision with $2,000 thresholds, so the 2025 PDF was used. Form 1099-K thresholds and the backup withholding rate are left to the base text.
 - 2.17.2 · 26 U.S.C. §§6501 and 267 and the IRS page on how long to keep records. Gap: the information return penalty table and refund claim periods were not re-read in this pass and are left to the base text.
+
+## Part 2 · Chapter 18
+
+- 2.18.1 · 2025 Form 1120 (Schedules K, L, M-1 and M-2) and the 2025 Instructions for Form 1120. Gap: the stored instructions copy did not give the Schedule M-3 asset figures verbatim, so the $10 million and $50 million levels are left to the base text.
