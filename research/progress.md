@@ -72,6 +72,7 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 - 1.3.5 · Publication 970 (2025) and Form 8863 (2025). No base-text discrepancy.
 - 1.3.6 · Publication 596 (2025) and Form 8867 Instructions (revision November 2025, filing year 2026). No base-text discrepancy.
 - 1.3.7 · 2025 Instructions for Forms 5695, 8839, 8880, and 8936; Publication 590-A; and Form 8962. No base-text discrepancy.
+- 1.3.8 · Schedule A (Form 1040-NR) 2025 and the 2025 Instructions for Form 1040-NR. The stored copies of Publication 519 cut off before its itemized deduction section, so the general nonresident rules are quoted from the instructions and schedule. No base-text discrepancy.
 
 ## Part 1 · Chapter 4
 
@@ -81,6 +82,7 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 - 1.4.4 · Instructions for Forms 8959 and 8960 (2025). No base-text discrepancy.
 - 1.4.5 · Publication 926 (2025), Publication 544 (2025), Publication 970 (2025), and Form 8962 instructions (2025). No base-text discrepancy.
 - 1.4.6 · Instructions for Form 2210 (2025) and Form 1040-ES (2025). No base-text discrepancy.
+- 1.4.7 · IRS FAQ on ministers’ compensation and housing allowance, IRS page on the combat service exclusion (current pages, read Dec 2026) and Form W-2 (2025). No IRS source found in this pass for the earned income credit election on combat pay, so it is left to the base text.
 
 ## Part 1 · Chapter 5
 
