@@ -283,3 +283,4 @@ Rows in site/src/lessons/targeted/, same format as the exam-only pool, added to 
 - Part 1 Chapter 1 · 35 (five per lesson). Sources: Pub 501 (2025), Form 4868, Form 2120, Form 1040 and Schedule 8812 instructions, Pub 519, Schedule D instructions, Pub 550.
 - Part 1 Chapter 6 · 25 (1.6.3 five, others four). Sources: Pub 559, Form 706, 709, 2555, 1116, 1040-X, 3520, 5471, 8865 and 8938 instructions, Pub 54, the IRS FBAR and Form 8938 comparison page, and the IRS refund claim period page.
 - Part 1 Chapter 2 · 10 (one each, 1.2.1 to 1.2.10). Part 1 total 220. Sources: Schedule 1-A, Pubs 550, 590-A, 915, 925, 551, 523, Schedule A instructions.
+- Part 2 Chapters 3 and 4 · 30 (five per lesson). Sources: IRC §§721, 722, 723, 731, 732, 741, 743, 751, 752, 754, 108, Regs. 1.704-3, 1.743-1, 1.754-1, Pubs 541, 925, 4681, Form 6198, 8582 and Schedule B-2 instructions, IRS BBA page.
