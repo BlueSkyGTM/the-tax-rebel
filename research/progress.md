@@ -166,3 +166,9 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 
 - 2.13.1 · 2025 Instructions for Form 4562 (Part VI), 26 U.S.C. §195 and 26 CFR §1.611-2. Purchase price allocation and percentage depletion are left to the base text. No base-text discrepancy.
 - 2.13.2 · 2025 Instructions for Form 4562 (sections 174A and 168(n)) and 26 U.S.C. §174. The 2022 to 2024 balance elections are left to the base text. The instructions name offices and research as ineligible space; the base text’s longer list was not checked in this pass.
+
+## Part 2 · Chapter 14
+
+- 2.14.1 · Instructions for Form 8990 (Rev. December 2025). Gap: the instructions page read did not include the C corporation indefinite carryforward wording, so that point is left to the base text; the S corporation treatment is also left to the base text.
+- 2.14.2 · 2025 Instructions for Form 8995-A and 26 U.S.C. §199A. The REIT and PTP netting and the in-range SSTB reduction fraction are left to the base text.
+- 2.14.3 · 26 U.S.C. §§51 and 44 and the Instructions for Form 5884 (Rev. 03/2021, reviewed 2026). Gap: the Form 8826 instructions page did not load, so the $5,000 cap is shown as the arithmetic of the §44 band. Forms 3800, 6765, 8881 and 8846 are left to the base text.
