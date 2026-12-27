@@ -135,6 +135,8 @@ export default {
     'Prior inclusion establishes a potential tax basis in the receivable. If the business debt becomes worthless this year, document collection efforts and the amount lost before claiming a bad debt deduction. Late payment alone is insufficient.',
   '2.11.2':
     'Treat the unsubstantiated amount kept after the deadline as wages under the nonaccountable rules. Include it in payroll reporting and apply employment taxes to that portion.',
+  '2.11.3':
+    'Count the years in the five-year period ending with 2025: 2021, 2023 and 2024 show a profit, which is 3 of 5. The presumption applies, so the IRS bears the burden of showing the activity is not engaged in for profit.',
   '2.12.1':
     'Fourth-quarter basis rises to $13,000 out of $31,000, about 41.94%. That exceeds 40%. Recalculate all tested assets using mid-quarter tables, with May in quarter two and November and December in quarter four.',
   '2.12.2':

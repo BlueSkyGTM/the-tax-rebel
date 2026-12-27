@@ -90,4 +90,26 @@ export default [
     [['First-In First-Out (FIFO)', 'A cost flow assumption that the earliest goods bought or made are the first sold.'], ['Uniform Capitalization (UNICAP)', 'Rules under section 263A that add direct and allocable indirect costs to inventory.']],
     [['Publication 538 · Inventories', 'https://www.irs.gov/publications/p538'], ['IRC §263A', 'https://www.law.cornell.edu/uscode/text/26/263A']],
   ],
+  [
+    '2.11.3',
+    'Activities Not Engaged in for Profit',
+    'A retired teacher sells $6,000 of pottery and spends $9,000 on clay, a kiln and fairs. She expects a $3,000 loss on Schedule C. Why might she owe tax on $6,000 instead?',
+    'Decide whether an activity is engaged in for profit, report a hobby’s income correctly, apply the profit presumption and know when to file Form 5213.',
+    [
+      ['Test the Profit Motive', 'Look at how the activity is run, not only whether it lost money. The IRS weighs factors such as businesslike books and records, the time and effort spent, whether the taxpayer depends on the income, personal enjoyment, and whether other income funds the losses. No single factor decides the question. Profit in 3 or more of 5 consecutive years creates a presumption that the activity is engaged in for profit.'],
+      ['Report a Hobby', 'If the activity is not engaged in for profit, its income is still taxable and is reported on Schedule 1 as other income, not on Schedule C. Gross income from selling goods is figured after cost of goods sold. Ordinary hobby expenses are miscellaneous itemized deductions, which are not allowed for 2025, so they cannot offset the income. The income is not subject to self-employment tax.'],
+      ['Use the Presumption Election', 'A new activity can elect on Form 5213 to postpone the profit determination until the close of the fourth year after it began. The form is generally filed within 3 years after the original due date of the first year’s return. Filing extends the assessment period for the activity, so weigh that cost before electing. For horse activities, the presumption is profit in 2 of 7 years.'],
+    ],
+    ['Business or Hobby?', 'Classify the activity before choosing the form.', ['Facts', 'Books, effort, reliance on income and personal pleasure.'], ['Business', 'Schedule C, with losses and self-employment tax.'], ['Hobby', 'Schedule 1 income, with ordinary expenses not deductible.']],
+    'The teacher keeps no separate account, has never priced her pieces to make money and relies on a pension. Her pottery is likely a hobby. She reports $6,000 of income on Schedule 1, reduced by the cost of the clay used in the pieces she sold if she tracks it. Her fair fees, kiln and other ordinary expenses are miscellaneous itemized deductions, which are not allowed for 2025.',
+    'A hobby is not tax-free. Its income stays taxable even though the matching expenses are not deductible in 2025.',
+    'Suppose the pottery showed a profit in 2021, 2023 and 2024 and a loss in 2022 and 2025. Is the 2025 activity presumed to be engaged in for profit?',
+    [
+      ['A hobby earns $4,000 and has $5,500 of ordinary expenses in 2025. How much income is reported?', ['$0', '$4,000', '$1,500', '$5,500'], 1, 'The $4,000 is reported on Schedule 1, and the ordinary hobby expenses are not deductible for 2025.', 'The expenses never reach the return.'],
+      ['Where is hobby income reported for 2025?', ['Schedule C', 'Schedule 1', 'Schedule E', 'Schedule SE'], 1, 'Income from an activity not engaged in for profit is reported on Schedule 1.', 'It is not a business schedule.'],
+      ['Which form postpones the profit presumption for a new activity?', ['Form 8829', 'Form 5213', 'Form 4562', 'Form 8962'], 1, 'Form 5213 elects to postpone the determination.', 'This form is filed only for new ventures.'],
+    ],
+    [['Profit Presumption', 'A rule that treats an activity as engaged in for profit if it shows profit in 3 of 5 consecutive years.'], ['Hobby Income', 'Income from an activity not engaged in for profit, reported as other income on Schedule 1.']],
+    [['IRC §183', 'https://www.law.cornell.edu/uscode/text/26/183'], ['Hobby or Business Factors', 'https://www.irs.gov/newsroom/heres-how-to-tell-the-difference-between-a-hobby-and-a-business-for-tax-purposes']],
+  ],
 ]
