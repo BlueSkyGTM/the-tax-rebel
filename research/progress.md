@@ -199,3 +199,8 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 - 2.19.1 · 26 U.S.C. §§691 and 1014 and the 2025 Instructions for Form 1041. The estate fiscal-year rule was not quoted in the stored copy and is left to the base text.
 - 2.19.2 · 26 U.S.C. §§661, 662 and 642. The Schedule B adjustments and the 2025 fiduciary bracket figure are left to the base text.
 - 2.19.3 · 26 U.S.C. §§671, 676 and 677 and the IRS abusive trust questions and answers page. The section 664 charitable trust material is left to the base text.
+
+## Part 2 · Chapter 20
+
+- 2.20.1 · 2025 Instructions for Form 709 (prior-year PDF; the current page is the 2026 edition) and 26 U.S.C. §1015. The gift tax basis increase and the noncitizen spouse rules are left to the base text.
+- 2.20.2 · Instructions for Form 706 (Rev. September 2025), 26 U.S.C. §§2056 and 1014. Rev. Proc. 2022-32 is cited through the instructions’ fifth-anniversary sentence; the 40% rate, valuation and GST points are left to the base text.
