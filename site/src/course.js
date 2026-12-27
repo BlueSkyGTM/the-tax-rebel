@@ -16,6 +16,7 @@ import representation from './lessons/part3.js'
 import workshops from './lessons/workshops.js'
 import completion from './lessons/completion.js'
 import { guide } from './guide.js'
+import examRows from './lessons/exam/index.js'
 export const parts = [
   {
     name: 'Individuals',
@@ -571,7 +572,13 @@ export function relatedLessons(lesson) {
 }
 export const questions = lessons.flatMap((l) => l.questions)
 export const findLesson = (id) => lessons.find((l) => l.id === id)
-const byId = new Map([...questions, ...alternatives].map(q => [q.id, q]))
+// Exam-only questions cite a source saved with their lesson's deeper reading.
+const examCount = {}
+export const examQuestions = examRows.map(([lesson, key, type, difficulty, prompt, answers, why, hint]) => {
+  const n = (examCount[lesson] = (examCount[lesson] ?? -1) + 1)
+  return { id: lesson + '-exam-' + n, lesson, prompt, answers, correct: 0, why, hint, type, difficulty, cite: lesson + '/deep/' + key, examOnly: true }
+})
+const byId = new Map([...questions, ...examQuestions, ...alternatives].map(q => [q.id, q]))
 export const question = (id) => byId.get(id)
 export const glossary = [
   [

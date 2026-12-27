@@ -223,3 +223,7 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 - 2.23.3 · Publication 527 and 26 U.S.C. §280A. Expense division by days and the rental deduction limit are left to the base text.
 - 2.23.4 · 26 U.S.C. §469. Material participation tests, aggregation and the employee-hours rule are left to the base text.
 - 2.23.5 · 26 U.S.C. §168 and the 2025 Instructions for Form 4562. Gap: Publication 225 chapter 7 and the Publication 946 Table A-1 rates were not in the stored copies, so the seven- and twenty-year periods and table rates are left to the base text.
+
+## Exam-only question pool (Dec 27)
+Raymond approved an exam-only pool: questions that appear only in full practice exams, never in lesson quizzes. Each cites a source already saved with its lesson's deeper reading, and figures come from that lesson's quoted rules. Target 280 per part, by blueprint weight. The builder uses unseen exam-only questions first, then unseen quiz questions, then the least recently seen.
+- Part 1 · Chapter 1 (Taxpayer data): 47 questions, 1.1.1 to 1.1.7
