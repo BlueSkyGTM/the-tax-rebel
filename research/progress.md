@@ -285,3 +285,4 @@ Rows in site/src/lessons/targeted/, same format as the exam-only pool, added to 
 - Part 1 Chapter 2 · 10 (one each, 1.2.1 to 1.2.10). Part 1 total 220. Sources: Schedule 1-A, Pubs 550, 590-A, 915, 925, 551, 523, Schedule A instructions.
 - Part 2 Chapters 3 and 4 · 30 (five per lesson). Sources: IRC §§721, 722, 723, 731, 732, 741, 743, 751, 752, 754, 108, Regs. 1.704-3, 1.743-1, 1.754-1, Pubs 541, 925, 4681, Form 6198, 8582 and Schedule B-2 instructions, IRS BBA page.
 - Part 2 Chapters 7 to 9 · 30 (five per lesson). Sources: IRC §§1361, 1362, 1363, 1366, 1367, 1368, 1374, 1375, 311, Form 2553, 7203 and 1120-S instructions, Treas. Reg. 301.7701-3.
+- Part 2 Chapters 1, 2, 5 and 6 · 40 (four per lesson). Business entities domain now +100. Sources: Pubs 3402, 538, 334, 587, Form 1120, 1065, 8716, 8829, Schedule C and SE instructions, IRC §§195, 243, 301, 302, 316, 331, 332, 334, 336, 351, 357, 362, 368, 542, 1202, 1212, 1244, 1563, 172.
