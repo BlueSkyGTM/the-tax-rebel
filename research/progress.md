@@ -237,3 +237,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 2 · Chapter 3 (Partnership formation and operations): 17 questions
 - Part 2 · Chapter 4 (Partnership distributions and dispositions): 10 questions
 - Part 2 · Chapter 5 (Corporate formation): 11 questions
+- Part 2 · Chapter 6 (C corporations): 18 questions
