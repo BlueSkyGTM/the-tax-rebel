@@ -18,6 +18,7 @@ import completion from './lessons/completion.js'
 import gaps from './lessons/gaps.js'
 import { guide } from './guide.js'
 import examRows from './lessons/exam/index.js'
+import targetedRows from './lessons/targeted/index.js'
 export const parts = [
   {
     name: 'Individuals',
@@ -138,6 +139,13 @@ const sources = {
 }
 export const source = (key) => [sources[key][0], new URL(sources[key][1], 'https://www.irs.gov/').href]
 export const lessons = []
+// Targeted quiz questions cite a source saved with their lesson's deeper reading.
+const citeFor = (lesson, key) => lesson + (key.includes(':') ? '/' + key.replace(':', '/') : '/deep/' + key)
+const moreCount = {}
+const targeted = targetedRows.map(([lesson, key, type, difficulty, prompt, answers, why, hint]) => {
+  const n = (moreCount[lesson] = (moreCount[lesson] ?? -1) + 1)
+  return { id: lesson + '-more-' + n, lesson, prompt, answers, correct: 0, why, hint, type, difficulty, cite: citeFor(lesson, key), targeted: true }
+})
 function lesson(id, title, refs, lead, steps, example, trap, questions) {
   const [part, unit, number] = id.split('.').map(Number)
   const { section, recall, focus, detail, graphic, case: scenario, refs: additional = [] } = guide[id]
@@ -551,6 +559,7 @@ for (const lesson of lessons) {
   appendPassages(decisions, 'decision')
   extendDeep(lesson, sources, terms)
   lesson.questions.push(...practiceSet.filter(q => q.lesson === lesson.id))
+  lesson.questions.push(...targeted.filter(q => q.lesson === lesson.id))
   const unit = moduleFor(lesson)
   const seen = new Set()
   lesson.refs = [...lesson.refs, ...[unit.primary, ...unit.supporting].map(k => 'map/' + k)].filter(key => {
@@ -577,7 +586,7 @@ export const findLesson = (id) => lessons.find((l) => l.id === id)
 const examCount = {}
 export const examQuestions = examRows.map(([lesson, key, type, difficulty, prompt, answers, why, hint]) => {
   const n = (examCount[lesson] = (examCount[lesson] ?? -1) + 1)
-  return { id: lesson + '-exam-' + n, lesson, prompt, answers, correct: 0, why, hint, type, difficulty, cite: lesson + (key.includes(':') ? '/' + key.replace(':', '/') : '/deep/' + key), examOnly: true }
+  return { id: lesson + '-exam-' + n, lesson, prompt, answers, correct: 0, why, hint, type, difficulty, cite: citeFor(lesson, key), examOnly: true }
 })
 const byId = new Map([...questions, ...examQuestions, ...alternatives].map(q => [q.id, q]))
 export const question = (id) => byId.get(id)

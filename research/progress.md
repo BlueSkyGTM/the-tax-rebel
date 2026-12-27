@@ -274,3 +274,7 @@ Topics the source map showed the course only mentioned. Each has a base entry in
 - 2.10.3 · Publication 538 (01/2022, current revision) and IRC §263A. The 2025 $31 million receipts figure comes from Rev. Proc. 2024-40, already quoted in 2.10.2. Pub 538 still prints the older $26 million base figure, so the lesson uses the indexed 2025 amount.
 - 2.11.3 · IRC §183, §67(h) (miscellaneous itemized deductions not allowed), Form 5213 and the IRS hobby-or-business newsroom page. Cost of goods sold reducing hobby gross income is stated in prose as general gross income treatment; no rule quote relies on it.
 - 2.23.6 · IRC §1385, Publication 225 (2025 prior-year copy, since the live page is now the 2026 edition) and the 2025 Schedule SE instructions ($10,860, $7,840 and $7,240 farm optional figures). Basis reduction for patronage dividends on capital purchases is stated in prose only.
+
+## Targeted quiz questions (Dec 27)
+Rows in site/src/lessons/targeted/, same format as the exam-only pool, added to each lesson’s quiz as <id>-more-N. Weighted toward domains with the most exam weight per existing question.
+- Part 1 Chapter 5 · 45 (1.5.1 11, 1.5.2 11, 1.5.3 11, 1.5.4 12). Sources: General Instructions for Certain Information Returns, Pub 17, Pub 15, Pub 501, Pub 504, Pub 559, Pub 971, Form 8379 and 2210 instructions, Form 1040-ES, W-4, W-4P, W-4R.
