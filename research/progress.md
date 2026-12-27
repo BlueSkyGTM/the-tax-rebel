@@ -258,3 +258,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 3 · Chapter 1 (Practice before the IRS): 20 questions
 - Part 3 · Chapter 2 (Practitioner duties and restrictions): 38 questions
 - Part 3 · Chapter 3 (Penalties and sanctions): 28 questions. Practice and procedures domain complete at 86.
+- Part 3 · Chapter 4 (Authorizations and disclosure): 27 questions
