@@ -172,3 +172,9 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 - 2.14.1 · Instructions for Form 8990 (Rev. December 2025). Gap: the instructions page read did not include the C corporation indefinite carryforward wording, so that point is left to the base text; the S corporation treatment is also left to the base text.
 - 2.14.2 · 2025 Instructions for Form 8995-A and 26 U.S.C. §199A. The REIT and PTP netting and the in-range SSTB reduction fraction are left to the base text.
 - 2.14.3 · 26 U.S.C. §§51 and 44 and the Instructions for Form 5884 (Rev. 03/2021, reviewed 2026). Gap: the Form 8826 instructions page did not load, so the $5,000 cap is shown as the arithmetic of the §44 band. Forms 3800, 6765, 8881 and 8846 are left to the base text.
+
+## Part 2 · Chapter 15
+
+- 2.15.1 · 26 U.S.C. §§1245, 291, 1 and 1231. The §197 intangible and Form 4797 line details are left to the base text.
+- 2.15.2 · 26 U.S.C. §§453 and 1031. Contract price adjustments for assumed mortgages and the replacement basis formula are left to the base text.
+- 2.15.3 · 26 U.S.C. §1033. Casualty loss measurement and the disaster and livestock periods are left to the base text; Publication 547 and 544 figures were not re-read in this pass.
