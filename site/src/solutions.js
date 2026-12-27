@@ -129,6 +129,8 @@ export default {
     'Check whether the agreement now lets the business keep the amount unconditionally and apply it toward the price. Once the customer loses the right to demand a refund, examine advance-payment timing under the business’s accounting method.',
   '2.10.2':
     'No. The $5 million average meets the size test, but tax shelter status independently prevents use of the small-business exception. Check the underlying accounting rule.',
+  '2.10.3':
+    'Compare cost of $15 with market of $13 for each unit. The lower figure applies, so ending inventory is 100 × $13 = $1,300. The $200 write-down raises FIFO cost of goods sold from $2,200 to $2,400.',
   '2.11.1':
     'Prior inclusion establishes a potential tax basis in the receivable. If the business debt becomes worthless this year, document collection efforts and the amount lost before claiming a bad debt deduction. Late payment alone is insufficient.',
   '2.11.2':

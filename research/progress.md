@@ -271,3 +271,4 @@ Topics the source map showed the course only mentioned. Each has a base entry in
 - 2.4.3 · IRC §§743, 754, 734 and 26 CFR §§1.743-1, 1.754-1. Asset class allocation under §755 is described in prose only; no figure depends on it.
 - 2.6.4 · IRC §§331, 332, 334, 336, 337 and 1504. The five-year disqualified property period and transferee liability are described in prose from §336(d) and general rules; no question depends on them.
 - 2.7.3 · IRC §1362 and the Form 2553 instructions (current HTML, late election relief). The closing-of-the-books election and the required closing on a 50% ownership change are described in prose; no figure depends on them.
+- 2.10.3 · Publication 538 (01/2022, current revision) and IRC §263A. The 2025 $31 million receipts figure comes from Rev. Proc. 2024-40, already quoted in 2.10.2. Pub 538 still prints the older $26 million base figure, so the lesson uses the indexed 2025 amount.

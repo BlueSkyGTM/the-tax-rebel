@@ -68,4 +68,26 @@ export default [
     [['S Termination Year', 'A year in which an S election ends on a day other than the first day, split into S and C short years.'], ['Inadvertent Termination Relief', 'IRS relief that treats a corporation as still an S corporation after an unintended termination or invalid election.']],
     [['IRC §1362', 'https://www.law.cornell.edu/uscode/text/26/1362'], ['Form 2553 Instructions', 'https://www.irs.gov/instructions/i2553']],
   ],
+  [
+    '2.10.3',
+    'Inventory Costing: FIFO, LIFO and Uniform Capitalization',
+    'Two stores sell the same 200 units at the same prices, yet one reports $500 less profit. Neither made an error. How can the inventory method alone change taxable income?',
+    'Identify which costs belong in inventory, choose a cost flow assumption, value ending inventory under that method and check whether uniform capitalization applies.',
+    [
+      ['Pick a Cost Flow', 'When identical goods are bought at different prices, a business needs an assumption about which costs left with the goods sold. First-in first-out treats the earliest purchases as sold first, so ending inventory carries the latest costs. Last-in first-out treats the latest purchases as sold first. Specific identification can be used when each item is tracked. In a period of rising prices, LIFO produces higher cost of goods sold and lower income.'],
+      ['Value What Is Left', 'Under FIFO or specific identification, a business may value ending inventory at cost or at the lower of cost or market, comparing each item’s market value with its cost on the inventory date. Goods accounted for under LIFO must be valued at cost. A business adopts LIFO by filing Form 970 with its return for the first LIFO year, and it must use LIFO for financial reports to owners and creditors as well.'],
+      ['Capitalize Indirect Costs', 'Producers and many resellers must include direct costs and a proper share of indirect costs, such as purchasing, storage and handling, in inventory under the uniform capitalization rules. A business that meets the small business gross receipts test, average annual receipts of $31 million or less for 2025, is exempt. It may also treat inventory as non-incidental materials and supplies or follow its book method.'],
+    ],
+    ['Same Sales, Two Methods', 'Assume purchases of 100 units at $10, 100 at $12 and 100 at $15, with 200 units sold.', ['FIFO', 'Cost of goods sold $2,200, ending inventory $1,500.'], ['LIFO', 'Cost of goods sold $2,700, ending inventory $1,000.'], ['Difference', 'LIFO lowers income by $500 while prices rise.']],
+    'A retailer starts 2025 with no inventory. It buys 100 units at $10 in January, 100 at $12 in June and 100 at $15 in November, and sells 200 units. Under FIFO, cost of goods sold is $1,000 + $1,200 = $2,200, leaving 100 units at $15 = $1,500. Under LIFO, cost of goods sold is $1,500 + $1,200 = $2,700, leaving 100 units at $10 = $1,000. The sales are identical, but LIFO income is $500 lower.',
+    'A business cannot combine LIFO with lower of cost or market. Writing LIFO goods down to market is not allowed; LIFO inventory stays at cost.',
+    'Under FIFO, what is ending inventory at lower of cost or market if the 100 remaining units are worth $13 each at year end?',
+    [
+      ['A store buys 50 units at $20 and later 50 at $24, then sells 60. Under FIFO, what is cost of goods sold?', ['$1,440', '$1,240', '$1,200', '$1,340'], 1, 'FIFO uses the first 50 at $20 ($1,000) and 10 at $24 ($240), for $1,240.', 'Use the oldest layer first.'],
+      ['A corporation wants to adopt LIFO for 2025. What does it file?', ['Form 3115 only', 'Form 970', 'Form 8832', 'No form is needed'], 1, 'Form 970 is filed to adopt the LIFO method.', 'LIFO has its own application form.'],
+      ['A LIFO taxpayer’s goods fall below cost at year end. Can it value them at market?', ['Yes, item by item', 'No, LIFO goods stay at cost', 'Yes, but only once', 'Only with IRS consent'], 1, 'Lower of cost or market does not apply to goods accounted for under LIFO.', 'Which method excludes the write-down?'],
+    ],
+    [['First-In First-Out (FIFO)', 'A cost flow assumption that the earliest goods bought or made are the first sold.'], ['Uniform Capitalization (UNICAP)', 'Rules under section 263A that add direct and allocable indirect costs to inventory.']],
+    [['Publication 538 · Inventories', 'https://www.irs.gov/publications/p538'], ['IRC §263A', 'https://www.law.cornell.edu/uscode/text/26/263A']],
+  ],
 ]
