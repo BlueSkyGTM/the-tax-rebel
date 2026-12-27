@@ -101,6 +101,8 @@ export default {
     'The $13,000 held back by the passive limit can absorb eligible income from another passive business. For example, $5,000 of such income leaves $8,000 suspended there. The separate $6,000 basis and $8,000 at-risk balances still need their own changes.',
   '2.4.1':
     'Rework the exit under distribution rules. In the table, $18,000 final cash against $24,000 basis would generally yield a $6,000 loss. If land also comes out, that $6,000 generally becomes land basis instead. Check debt relief and special property separately.',
+  '2.4.3':
+    'Kai would pay $30,000 against a $50,000 share of inside basis. The built-in loss is $60,000, below the $250,000 substantial threshold, so with no election there is no adjustment. A later sale at $90,000 would still allocate him $20,000 of tax loss he did not bear.',
   '2.5.1':
     'Start with Nina’s $42,000 basis. The corporation assumes $25,000 of qualifying debt and pays no cash. With no gain recognized, stock basis is $42,000 − $25,000 = $17,000.',
   '2.5.2':

@@ -265,3 +265,7 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 3 · Chapter 8 (Examinations): 16 questions
 - Part 3 · Chapter 9 (Appeals and litigation): 14 questions. Specific representation matters domain complete at 66.
 - Part 3 · Chapter 10 (Filing process): 46 questions. Part 3 pool complete at 280 (86, 82, 66, 46). All three parts now have 280 exam-only questions.
+
+## New gap lessons (Dec 27)
+Topics the source map showed the course only mentioned. Each has a base entry in lessons/gaps.js, a reasoning paragraph, a solved focus question and a deeper reading.
+- 2.4.3 · IRC §§743, 754, 734 and 26 CFR §§1.743-1, 1.754-1. Asset class allocation under §755 is described in prose only; no figure depends on it.

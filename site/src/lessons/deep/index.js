@@ -132,6 +132,7 @@ import l2_23_2 from './2.23.2.js'
 import l2_23_3 from './2.23.3.js'
 import l2_23_4 from './2.23.4.js'
 import l2_23_5 from './2.23.5.js'
+import l2_4_3 from './2.4.3.js'
 export default {
   '3.1.1': l311,
   '3.1.2': l312,
@@ -265,4 +266,5 @@ export default {
   '2.23.3': l2_23_3,
   '2.23.4': l2_23_4,
   '2.23.5': l2_23_5,
+  '2.4.3': l2_4_3,
 }
