@@ -255,3 +255,4 @@ Raymond approved an exam-only pool: questions that appear only in full practice 
 - Part 2 · Chapter 21 (Exempt organizations): 4 questions
 - Part 2 · Chapter 22 (Retirement plans): 16 questions
 - Part 2 · Chapter 23 (Farming and rentals): 19 questions. Part 2 pool complete at 280 (99 entities, 122 return preparation, 59 specialized).
+- Part 3 · Chapter 1 (Practice before the IRS): 20 questions

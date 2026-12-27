@@ -576,7 +576,7 @@ export const findLesson = (id) => lessons.find((l) => l.id === id)
 const examCount = {}
 export const examQuestions = examRows.map(([lesson, key, type, difficulty, prompt, answers, why, hint]) => {
   const n = (examCount[lesson] = (examCount[lesson] ?? -1) + 1)
-  return { id: lesson + '-exam-' + n, lesson, prompt, answers, correct: 0, why, hint, type, difficulty, cite: lesson + '/deep/' + key, examOnly: true }
+  return { id: lesson + '-exam-' + n, lesson, prompt, answers, correct: 0, why, hint, type, difficulty, cite: lesson + (key.includes(':') ? '/' + key.replace(':', '/') : '/deep/' + key), examOnly: true }
 })
 const byId = new Map([...questions, ...examQuestions, ...alternatives].map(q => [q.id, q]))
 export const question = (id) => byId.get(id)
