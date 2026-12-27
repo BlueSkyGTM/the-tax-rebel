@@ -184,3 +184,8 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 - 2.16.1 · IRS pages on independent contractor or employee, statutory employees and family help. Statutory nonemployees and the spouse rule are left to the base text.
 - 2.16.2 · Publication 15 (2025, prior-year PDF), 26 CFR §31.6302-1 and 26 U.S.C. §6672. Gaps: the stored Publication 15 copy cut off before the 0.9% rate and the $100,000 one-day figure, so those numbers are left to the base text; FUTA and the W-2 dates are also left to it.
 - 2.16.3 · 26 U.S.C. §4980H and the IRS employer shared responsibility page. Affordability, minimum value, Publication 15-B premium and group-term life items are left to the base text.
+
+## Part 2 · Chapter 17
+
+- 2.17.1 · Instructions for Forms 1099-MISC and 1099-NEC (Rev. April 2025, prior-year PDF). The current page now shows the 2026 revision with $2,000 thresholds, so the 2025 PDF was used. Form 1099-K thresholds and the backup withholding rate are left to the base text.
+- 2.17.2 · 26 U.S.C. §§6501 and 267 and the IRS page on how long to keep records. Gap: the information return penalty table and refund claim periods were not re-read in this pass and are left to the base text.
