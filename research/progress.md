@@ -215,3 +215,11 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 - 2.22.2 · IRS page on self-employed contribution calculations and Publication 560 (2025). Gap: the stored Publication 560 copy cut off before the rate table, so the 25% to 20% conversion is shown as the arithmetic of the IRS formula. SIMPLE limits and plan filing duties are left to the base text.
 - 2.22.3 · IRS 401(k) Plan Fix-It Guide on failed ADP and ACP tests. The top-heavy and ACP points are left to the base text; the HCE pay threshold is the guide’s 2024 lookback figure.
 - 2.22.4 · 26 U.S.C. §4975. The correction period and taxable period details are left to the base text.
+
+## Part 2 · Chapter 23
+
+- 2.23.1 · Publication 225 (2025, prior-year PDF). The lease-language test for landlord participation is quoted from the publication; the chapter 12 definition was not in the stored copy and is left to the base text.
+- 2.23.2 · 26 U.S.C. §451(f), Publication 225 (2025) and the 2025 Instructions for Schedule J (prior-year PDF). Gap: the Schedule F line 6a, 6b and 6c wording was not saved verbatim, so the line steps are left to the base text.
+- 2.23.3 · Publication 527 and 26 U.S.C. §280A. Expense division by days and the rental deduction limit are left to the base text.
+- 2.23.4 · 26 U.S.C. §469. Material participation tests, aggregation and the employee-hours rule are left to the base text.
+- 2.23.5 · 26 U.S.C. §168 and the 2025 Instructions for Form 4562. Gap: Publication 225 chapter 7 and the Publication 946 Table A-1 rates were not in the stored copies, so the seven- and twenty-year periods and table rates are left to the base text.
