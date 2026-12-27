@@ -117,6 +117,9 @@ import l2_16_3 from './2.16.3.js'
 import l2_17_1 from './2.17.1.js'
 import l2_17_2 from './2.17.2.js'
 import l2_18_1 from './2.18.1.js'
+import l2_19_1 from './2.19.1.js'
+import l2_19_2 from './2.19.2.js'
+import l2_19_3 from './2.19.3.js'
 export default {
   '3.1.1': l311,
   '3.1.2': l312,
@@ -235,4 +238,7 @@ export default {
   '2.17.1': l2_17_1,
   '2.17.2': l2_17_2,
   '2.18.1': l2_18_1,
+  '2.19.1': l2_19_1,
+  '2.19.2': l2_19_2,
+  '2.19.3': l2_19_3,
 }

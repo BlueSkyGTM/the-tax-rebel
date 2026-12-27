@@ -193,3 +193,9 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 ## Part 2 · Chapter 18
 
 - 2.18.1 · 2025 Form 1120 (Schedules K, L, M-1 and M-2) and the 2025 Instructions for Form 1120. Gap: the stored instructions copy did not give the Schedule M-3 asset figures verbatim, so the $10 million and $50 million levels are left to the base text.
+
+## Part 2 · Chapter 19
+
+- 2.19.1 · 26 U.S.C. §§691 and 1014 and the 2025 Instructions for Form 1041. The estate fiscal-year rule was not quoted in the stored copy and is left to the base text.
+- 2.19.2 · 26 U.S.C. §§661, 662 and 642. The Schedule B adjustments and the 2025 fiduciary bracket figure are left to the base text.
+- 2.19.3 · 26 U.S.C. §§671, 676 and 677 and the IRS abusive trust questions and answers page. The section 664 charitable trust material is left to the base text.
