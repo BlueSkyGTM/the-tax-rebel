@@ -228,3 +228,4 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 Raymond approved an exam-only pool: questions that appear only in full practice exams, never in lesson quizzes. Each cites a source already saved with its lesson's deeper reading, and figures come from that lesson's quoted rules. Target 280 per part, by blueprint weight. The builder uses unseen exam-only questions first, then unseen quiz questions, then the least recently seen.
 - Part 1 · Chapter 1 (Taxpayer data): 47 questions, 1.1.1 to 1.1.7
 - Part 1 · Chapter 2 (Income and assets): 56 questions, 1.2.1 to 1.2.16
+- Part 1 · Chapter 3 (Deductions and credits): 56 questions, 1.3.1 to 1.3.8
