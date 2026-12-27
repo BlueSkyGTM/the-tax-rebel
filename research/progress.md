@@ -56,6 +56,12 @@ The available Part 1 and Part 2 source files are not the only course lesson sour
 - 1.2.8 · 2025 Instructions for Form 1040 and Publication 550. No base-text discrepancy.
 - 1.2.9 · Publication 4681 (2025), Publication 504 (2025), and Schedule A instructions (2025). No base-text discrepancy.
 - 1.2.10 · 2025 Instructions for Form 1040, Form 8889 (2025), and Schedule 1-A (2025). No base-text discrepancy.
+- 1.2.11 · Publication 590-A (2025) for the limit; 26 U.S.C. §§408(d)(4), 408(e)(2), 408A(d)(6) and 4973 for correction, recharacterization, prohibited transactions and the excise tax. The stored 590-A copies cut off before the penalty chapter, so those rules are quoted from the Code. No base-text discrepancy.
+- 1.2.12 · IRS Retirement Topics pages on Loans and Beneficiary (current pages, read Dec 2026). Annual distributions in years 1 to 9 are left to the base text because the beneficiary page does not state them. No base-text discrepancy.
+- 1.2.13 · IRS stock FAQ and Topics 409, 429 and 453 (current pages, read Dec 2026). No quote found for adding a purchased call's premium to stock basis, so the new reading leaves options to the base text.
+- 1.2.14 · IRS pages on foreign pension distributions, foreign currency rates and foreign taxes that qualify (current pages, read Dec 2026). No base-text discrepancy.
+- 1.2.15 · Publication 925 (2025) and Publication 541 (Rev. December 2025). The installment-sale fraction is described but not quoted because the stored copy cut off there. No base-text discrepancy.
+- 1.2.16 · 26 U.S.C. §423, IRS stock FAQ and Topic 427 (current pages, read Dec 2026). No base-text discrepancy.
 
 ## Part 1 · Chapter 3
 

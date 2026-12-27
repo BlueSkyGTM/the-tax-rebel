@@ -92,6 +92,12 @@ import l3105 from './3.10.5.js'
 import l3106 from './3.10.6.js'
 import l3107 from './3.10.7.js'
 
+import l1_2_11 from './1.2.11.js'
+import l1_2_12 from './1.2.12.js'
+import l1_2_13 from './1.2.13.js'
+import l1_2_14 from './1.2.14.js'
+import l1_2_15 from './1.2.15.js'
+import l1_2_16 from './1.2.16.js'
 export default {
   '3.1.1': l311,
   '3.1.2': l312,
@@ -185,4 +191,10 @@ export default {
   '3.10.5': l3105,
   '3.10.6': l3106,
   '3.10.7': l3107,
+  '1.2.11': l1_2_11,
+  '1.2.12': l1_2_12,
+  '1.2.13': l1_2_13,
+  '1.2.14': l1_2_14,
+  '1.2.15': l1_2_15,
+  '1.2.16': l1_2_16,
 }
