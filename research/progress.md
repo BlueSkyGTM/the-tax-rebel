@@ -278,3 +278,4 @@ Topics the source map showed the course only mentioned. Each has a base entry in
 ## Targeted quiz questions (Dec 27)
 Rows in site/src/lessons/targeted/, same format as the exam-only pool, added to each lesson’s quiz as <id>-more-N. Weighted toward domains with the most exam weight per existing question.
 - Part 1 Chapter 5 · 45 (1.5.1 11, 1.5.2 11, 1.5.3 11, 1.5.4 12). Sources: General Instructions for Certain Information Returns, Pub 17, Pub 15, Pub 501, Pub 504, Pub 559, Pub 971, Form 8379 and 2210 instructions, Form 1040-ES, W-4, W-4P, W-4R.
+- Part 1 Chapter 3 · 55 (1.3.1 to 1.3.7 seven each, 1.3.8 six). Sources as each lesson's deeper reading: Schedule A instructions, Pubs 936, 550, 526, 547, 503, 970, 596, Forms 8995, 8995-A, 8812, 8863, 5695, 8839, 8880, 8936, 8962, 1040-NR.
