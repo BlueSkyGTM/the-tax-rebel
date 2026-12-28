@@ -222,7 +222,7 @@ function home() {
   main.innerHTML = `<section class="hero"><div class="wrap heroInner"><div class="intro">
   ${label('<span class="rule"></span>EA EXAM PREP &nbsp; · &nbsp; 2026–27')}
   <h1>The Tax <span>Rebel</span></h1><p>An Enrolled Agent Blueprint</p>
-  <div class="actions">${link(test || ready ? (test ? 'test' : 'practice') : 'study/' + (next || lessons[0]).id, (test ? 'Resume practice' : ready ? 'Open practice' : last || count ? 'Continue studying' : 'Start studying') + i('ArrowRight'), 'primary')}
+  <div class="actions">${link(test || ready ? (test ? 'test' : 'practice') : 'study/' + (next || lessons[0]).id, (test ? 'Resume Practice' : ready ? 'Open Practice' : last || count ? 'Continue Studying' : 'Start Studying') + i('ArrowRight'), 'primary')}
   ${link('roadmap', i('Map') + 'View roadmap', 'ghost')}</div></div>
   ${dailyPanel()}</div></section>
   <section class="wrap curriculum"><div class="between"><h2>Course Curriculum</h2><div class="meter"><span>${count} of ${lessons.length} lessons complete</span><progress aria-label="Lessons completed" max="${lessons.length}" value="${count}"></progress></div></div>
@@ -289,7 +289,7 @@ function showNotes(l) {
   modal(
     'Lesson notes',
     `<small>${l.id} · ${l.title}</small>${notePanel(l)}${clipList(l, true)}
- ${log.length ? '<details class="refs"><summary>Saved hints and replies (' + log.length + ')</summary>' + transcript(l) + button('clearGuide', 'Clear hints', 'textLink') + '</details>' : ''}`,
+ ${log.length ? '<details class="refs"><summary>Saved hints and replies (' + log.length + ')</summary>' + transcript(l) + button('clearGuide', 'Clear Hints', 'textLink') + '</details>' : ''}`,
     'drawer notesDrawer',
   )
   $('#note').focus()
@@ -316,8 +316,8 @@ function notePanel(l) {
       ? ''
       : `<div class="recovery">
     <strong tabindex="-1">Draft from a conflicting edit</strong><p class="memo">${escape(copy) || '(empty)'}</p>
-    ${button('appendDraft', 'Append to note', 'textLink')}
-    ${button('discardDraft', 'Discard draft', 'textLink')}</div>`
+    ${button('appendDraft', 'Append to Note', 'textLink')}
+    ${button('discardDraft', 'Discard Draft', 'textLink')}</div>`
   return `<div class="pad"><textarea aria-label="Notes for this lesson" aria-describedby="saved" placeholder="What do you want to remember?" id="note">
 ${escape(noteBase)}</textarea><div class="between"><small id="saved" role="status">${temporary ? 'This tab only' : 'Saved on this device'}</small>${link('notebook', 'Notebook ' + i('ArrowRight'), 'textLink')}</div>${recovery}</div>`
 }
@@ -375,13 +375,13 @@ function study(l, syncing) {
  <div class="reading"><article>
  <div class="chapterLine">${label('Part ' + l.part + ' · ' + sectionName(l.part) + ' ' + l.unit)}${chapterLinks(l, finished)}</div>
  <h1>${l.title}</h1>
- <div class="readerMeta"><small>Tax year 2025 · ${minutes} min read</small><div class="readMode" aria-label="Reading mode">${button('mode:full', 'Full lesson', '', 'aria-pressed="' + !shortMode + '"')}${button('mode:quick', 'Quick review', '', 'aria-pressed="' + shortMode + '"')}</div></div>
+ <div class="readerMeta"><small>Tax year 2025 · ${minutes} min read</small><div class="readMode" aria-label="Reading mode">${button('mode:full', 'Full Lesson', '', 'aria-pressed="' + !shortMode + '"')}${button('mode:quick', 'Quick Review', '', 'aria-pressed="' + shortMode + '"')}</div></div>
  <p class="lead">${l.lead}</p>
  <div id="lessonBody">${lessonBody(l)}</div>
  <section class="example" aria-label="Worked example" data-saved-position="${l.outlineSize - 0.5}" data-section="${l.steps.length + l.detail.length}"><strong>Worked example</strong><p>${l.example}</p><p class="reasoning" ${shortMode ? 'hidden' : ''}>${l.reasoning}</p></section>
  ${formPreview(l.id)}
  <section class="quick" aria-label="Check yourself"><p class="prompt">${l.focus}</p><details class="solution"><summary>Check my reasoning</summary><p>${solutions[l.id]}</p></details>
- <div class="between">${button('start:' + l.id, 'Start quiz · ' + l.questions.length + ' questions ' + i('ArrowRight'), 'primary')}${button('finish', i(finished(l) ? 'CircleCheck' : 'Circle') + (finished(l) ? 'Completed' : 'Mark complete'), 'textLink')}</div></section>
+ <div class="between">${button('start:' + l.id, 'Start Quiz · ' + l.questions.length + ' Questions ' + i('ArrowRight'), 'primary')}${button('finish', i(finished(l) ? 'CircleCheck' : 'Circle') + (finished(l) ? 'Completed' : 'Mark Complete'), 'textLink')}</div></section>
  ${connections(l)}
  <div class="between endLesson">${prev && prev.part === part ? link('study/' + prev.id, i('ChevronLeft') + 'Previous lesson', 'textLink') : link('roadmap', 'Roadmap', 'textLink')}${next && next.part === part ? link('study/' + next.id, 'Next lesson ' + i('ChevronRight'), 'textLink') : link('practice', 'Practice ' + i('ArrowRight'), 'textLink')}</div>
  </article></div>`
@@ -466,7 +466,7 @@ function results(q) {
 function missed() {
   const list = items().sort((a, b) => get('review:' + a.id).due - get('review:' + b.id).due)
   return list.length
-    ? `<div class="panel"><div class="between"><h2>Missed Questions</h2>${due().length ? button('start:review', 'Review due (' + due().length + ')', 'primary') : ''}</div><p>Review after 1, 3, 7 and 14 days. A miss restarts the sequence.</p>${list.map((q) => '<div class="miss">' + link('study/' + q.lesson, q.prompt) + '<small>' + (get('review:' + q.id).due <= Date.now() ? 'Due now' : dateText(get('review:' + q.id).due)) + '</small></div>').join('')}</div>`
+    ? `<div class="panel"><div class="between"><h2>Missed Questions</h2>${due().length ? button('start:review', 'Review Due (' + due().length + ')', 'primary') : ''}</div><p>Review after 1, 3, 7 and 14 days. A miss restarts the sequence.</p>${list.map((q) => '<div class="miss">' + link('study/' + q.lesson, q.prompt) + '<small>' + (get('review:' + q.id).due <= Date.now() ? 'Due now' : dateText(get('review:' + q.id).due)) + '</small></div>').join('')}</div>`
     : ''
 }
 function attemptTitle(attempt) {
@@ -486,13 +486,13 @@ function practice() {
       'Start with a short set, work through a client case or sit a full timed exam.',
     ) +
     (session
-      ? `<section class="panel"><h2>Practice in Progress</h2><div class="actions">${link('test', 'Resume set ' + i('ArrowRight'), 'primary')}${button('discard', 'Discard set', 'ghost')}</div></section>`
+      ? `<section class="panel"><h2>Practice in Progress</h2><div class="actions">${link('test', 'Resume Set ' + i('ArrowRight'), 'primary')}${button('discard', 'Discard Set', 'ghost')}</div></section>`
       : `<section class="panel"><h2>Mixed Practice</h2>
  <div class="actions">${button('start:quick', 'Quick Quiz · 5 Questions ' + i('ArrowRight'), 'primary')}${button('start:timed', 'Timed Practice · 21 Minutes', 'ghost')}</div>
  <details class="refs"><summary>Customize a Practice Set</summary><div class="practiceOptions">
  <label>Question Pool<select id="pool"><option value="all">All Parts</option>${parts.map((p, n) => '<option value="' + (n + 1) + '">' + p.name + '</option>').join('')}</select></label>
  <label>Questions<select id="qty"></select></label><label>Timing<select id="timing"><option value="0">Untimed</option><option value="1">Exam Pace · 2m 6s each</option></select></label></div>
- ${button('start:practice', 'Start practice ' + i('ArrowRight'), 'primary')}</details></section>`) +
+ ${button('start:practice', 'Start Practice ' + i('ArrowRight'), 'primary')}</details></section>`) +
     practiceTools(session, history, get('plan')?.part || part) +
     missed() +
     (history.length
@@ -526,7 +526,7 @@ function start(kind) {
     return modal(
       'Practice in Progress',
       '<p>Finish the current set or discard it before beginning another.</p>' +
-        link('test', 'Resume practice', 'primary'),
+        link('test', 'Resume Practice', 'primary'),
     )
   const mock = /^exam[123]$/.test(kind) ? Number(kind.at(-1)) : null
   const paper = mock ? exam(mock, attempts()) : null
@@ -597,7 +597,7 @@ function testPage(s) {
     review = s.reviewing || n === s.ids.length,
     group = s.ids.slice(floor, limit)
   if (s.breakUntil)
-    return `<section class="panel"><h2>Section complete</h2><p>The exam clock restarts automatically after your break. You can also continue now.</p><strong id="time"></strong><div class="actions">${button('resumeExam', 'Begin next section', 'primary')}</div></section>`
+    return `<section class="panel"><h2>Section complete</h2><p>The exam clock restarts automatically after your break. You can also continue now.</p><strong id="time"></strong><div class="actions">${button('resumeExam', 'Begin Next Section', 'primary')}</div></section>`
   return `<div class="between">${link('practice', i('ArrowLeft') + 'Practice', 'textLink')}<strong id="time"></strong></div>
  <div class="panel quiz">${
    review
@@ -606,7 +606,7 @@ function testPage(s) {
      : `<div class="between">${label('Question ' + (n + 1) + ' of ' + s.ids.length)}${button('flag', i('Flag') + (s.flags[q.id] ? 'Flagged' : 'Flag'), s.flags[q.id] ? 'flagged textLink' : 'textLink')}</div><p class="questionText">${q.prompt}</p><div class="options">${options(q, s)}</div>`
  }
  <div class="between bottom">${button('goto:' + (n - 1), i('ChevronLeft') + 'Previous', 'ghost', n > floor ? '' : 'disabled')}
- ${review ? (limit < s.ids.length ? button('lock', 'Submit section and start break', 'primary') : button('submit', 'Submit answers', 'primary')) : button('goto:' + (n + 1), (n + 1 === limit ? 'Review answers' : 'Next') + i('ArrowRight'), 'primary')}</div></div>`
+ ${review ? (limit < s.ids.length ? button('lock', 'Submit Section and Start Break', 'primary') : button('submit', 'Submit Answers', 'primary')) : button('goto:' + (n + 1), (n + 1 === limit ? 'Review Answers' : 'Next') + i('ArrowRight'), 'primary')}</div></div>`
 }
 function record(q, answer, review = false) {
   const k = 'review:' + q.id
@@ -996,8 +996,8 @@ document.addEventListener('click', (e) => {
       modal(
         'Discard this draft?',
         '<p>The saved note will stay unchanged.</p><div class="actions">' +
-          button('toNotes', 'Keep draft', 'ghost') +
-          button('confirmDiscardDraft', 'Discard draft', 'primary') +
+          button('toNotes', 'Keep Draft', 'ghost') +
+          button('confirmDiscardDraft', 'Discard Draft', 'primary') +
           '</div>',
       )
       break
@@ -1023,8 +1023,8 @@ document.addEventListener('click', (e) => {
       modal(
         'Clear Saved Study Hints?',
         '<p>This only clears the hints for this lesson. Your notes will stay here.</p><div class="actions">' +
-          button('toNotes', 'Keep hints', 'ghost') +
-          button('confirmClear', 'Clear hints', 'primary') +
+          button('toNotes', 'Keep Hints', 'ghost') +
+          button('confirmClear', 'Clear Hints', 'primary') +
           '</div>',
       )
       break
@@ -1039,7 +1039,7 @@ document.addEventListener('click', (e) => {
       modal(
         'Discard This Practice Set?',
         '<p>Your answers in this unfinished set will be lost.</p><div class="actions">' +
-          button('close', 'Keep set', 'ghost') +
+          button('close', 'Keep Set', 'ghost') +
           button('confirmDiscard', 'Discard', 'primary') +
           '</div>',
       )
