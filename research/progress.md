@@ -290,3 +290,4 @@ Rows in site/src/lessons/targeted/, same format as the exam-only pool, added to 
 - Part 2 Chapters 13 to 15 · 38 (2.13.x four each, 2.14.x and 2.15.x five each). Sources: Form 4562, 8990, 8995-A, 5884 instructions, IRC §§1, 44, 51, 174, 195, 199A, 291, 453, 1031, 1033, 1231, 1245, Reg. 1.611-2.
 - Part 2 Chapters 16 to 23 · 37 (2.16.x five each, 2.17.x and 2.18.1 four each, ten across specialized returns). Part 2 total 220: entities 100, return preparation 110, specialized 10. Sources: IRS worker status, statutory employee and family employee pages, Pub 15, Reg. 31.6302-1, IRC §§267, 642, 661, 676, 691, 1015, 4980H, 6501, 6672, ESRP page, General Instructions for Information Returns, Form 1120, 706, Pubs 560, 225, Schedule J and 990 filing tiers.
 - Part 3 Chapters 1 to 3 · 75 questions (3.1.x 16, 3.2.x 35, 3.3.x 24) · Dec 28
+- Part 3 Chapters 4 to 6 · 69 questions (3.4.x 21, 3.5.x 24, 3.6.x 24) · Dec 28
