@@ -292,3 +292,4 @@ Rows in site/src/lessons/targeted/, same format as the exam-only pool, added to 
 - Part 3 Chapters 1 to 3 · 75 questions (3.1.x 16, 3.2.x 35, 3.3.x 24) · Dec 28
 - Part 3 Chapters 4 to 6 · 69 questions (3.4.x 21, 3.5.x 24, 3.6.x 24) · Dec 28
 - Part 3 Chapters 7 to 9 · 40 questions (3.7.x 20, 3.8.x 10, 3.9.x 10) · Dec 28
+- Part 3 Chapter 10 · 36 questions · Dec 28. Part 3 total 220, all parts 660
