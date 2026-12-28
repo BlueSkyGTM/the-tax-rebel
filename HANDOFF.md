@@ -38,21 +38,29 @@ Written Dec 28, 2026, after the full-lessons rebuild went live (PR #2, merge com
 
 ## 3. Practicals are unclear
 
-**What Raymond sees:** near the end of every lesson page there's a highlighted section with a form under it, and it isn't clear what the student is supposed to do there.
+**What Raymond sees:** near the end of every lesson page there's a highlighted section with a form under it, and it isn't clear what the student is supposed to do there. He confirmed on Dec 28 that **both** end-of-lesson blocks below are unclear and both need fixing.
 
-**What's at the end of a lesson** (`study()` in `site/src/app.js`, about lines 380–388), in order:
+Both are rendered in `study()` in `site/src/app.js` (about lines 380–388), after the **Worked example** box (`section.example`). Keep the button title case from PR #3 in any new labels: major words capitalized, small words lowercase.
 
-1. **Worked example** box (`section.example`).
-2. **Form practice card** (`formPreview()` in `site/src/form-view.js`). It's a large highlighted button reading "Practice with Form X", with the small line "One decision · Read the highlighted field and choose an answer". Clicking it opens a dialog with the IRS form image, a highlighted field and answer choices. It appears on 107 of 143 lessons. Styles: `.formPreview` in `site/public/theme.css` (about line 1629).
-3. **Check yourself** section (`section.quick`). It shows the lesson's focus question as plain text, for example "Which cost pool would you use for a broker’s fee to sell the corporation’s own shares?", then a collapsed "Check my reasoning" answer and the Start Quiz button. There's no input, no instruction to think it through first, and no label saying it's a self-check.
+### 3a. Form practice card
 
-Confirm with Raymond which of these he means. Both have the same problem: the student isn't told what the step is or what to do.
+**What happens now:** `formPreview()` in `site/src/form-view.js` renders a large highlighted button reading "Practice with Form X", with the small line "One decision · Read the highlighted field and choose an answer". Clicking it opens a dialog (`openForms()` in the same file) with the IRS form image, a highlighted field and answer choices. It appears on 107 of 143 lessons. Styles: `.formPreview` in `site/public/theme.css` (about line 1629). Nothing on the card explains that this is an exercise on a real IRS form, what the student will be asked, or that they need to click to start. It reads as a decorative banner.
 
-**Possible fixes:**
-- Give each block a short heading and a one-line instruction, for example "Try it on the real form: open the form, find the highlighted line and pick what goes there" and "Check yourself: answer this in your head, then open the reasoning."
-- Show a small preview of the form image on the card, or a "Start Form Practice" button, so it reads as an activity rather than decoration.
-- In Check yourself, add an optional answer box or choice before the reasoning opens, so the student commits to an answer first.
-- Keep the button title case from PR #3: major words capitalized, small words lowercase.
+**Fix:**
+- Give the card a short heading such as "Try It on the Real Form", with one plain instruction: "Open the form, find the highlighted line and choose what goes there."
+- Show a small thumbnail of the form page with the highlighted field, so it looks like an activity.
+- Replace the whole-card click with a clear "Start Form Practice" button, and show "Done" on the card once the student has answered.
+- In the dialog, add one line above the form that states the task ("Which amount belongs on the highlighted line?") before the student has to find it.
+
+### 3b. Check yourself question
+
+**What happens now:** `section.quick` in `study()` shows the lesson's focus question (`l.focus`) as plain text, for example "Which cost pool would you use for a broker’s fee to sell the corporation’s own shares?". Under it are a collapsed "Check my reasoning" answer (`solutions[l.id]` from `site/src/solutions.js`) and the Start Quiz button. It's on every lesson. There's no heading, no instruction, no place to answer, and nothing saying it's a self-check before the quiz. Styles: `.quick` in `site/public/theme.css` (about line 822).
+
+**Fix:**
+- Add a heading such as "Check Yourself" and an instruction line: "Answer this in your own words, then open the reasoning to compare."
+- Add an optional short answer box, or two to four choices, so the student commits to an answer before the reasoning opens. Store it like other lesson notes, so it's still there on return.
+- Rename "Check my reasoning" to "Show the Reasoning", and open it only after the student answers or chooses to skip.
+- Separate it visually from the Start Quiz row, so the quiz button doesn't look like the answer to the question.
 
 ## 4. Language density
 
