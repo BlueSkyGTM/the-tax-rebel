@@ -47,7 +47,7 @@ test('each lesson has complete text, a solved focus question, and working module
   }
   assert.equal(
     caseList.reduce((n, c) => n + c.steps, 0),
-    13,
+    61,
   )
   for (const c of caseList) assert.ok(lessons.some((l) => l.id === c.lesson))
 })

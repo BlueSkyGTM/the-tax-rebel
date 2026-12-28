@@ -293,3 +293,7 @@ Rows in site/src/lessons/targeted/, same format as the exam-only pool, added to 
 - Part 3 Chapters 4 to 6 · 69 questions (3.4.x 21, 3.5.x 24, 3.6.x 24) · Dec 28
 - Part 3 Chapters 7 to 9 · 40 questions (3.7.x 20, 3.8.x 10, 3.9.x 10) · Dec 28
 - Part 3 Chapter 10 · 36 questions · Dec 28. Part 3 total 220, all parts 660
+
+## Client cases (Dec 28)
+- 12 new cases, 4 per part, 4 steps each: 1.4.3 self-employment tax, 1.2.7 home sale, 1.4.6 estimated tax, 1.2.6 capital losses; 2.12.2 Section 179, 2.8.1 S corporation basis, 2.3.1 partner basis, 2.15.1 recapture; 3.7.4 late filing penalties, 3.6.2 refund lookback, 3.7.3 payment plan, 3.5.2 ability to pay. 15 cases, 61 steps in all.
+- Case tabs now show the cases for the current part. Practice lists cases by part. Saved progress from the first three cases carries over.

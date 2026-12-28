@@ -4,7 +4,7 @@ import { readingSections, readingList, references, chapterLinks, annotate } from
 import { openPip } from './pip.js'
 import { studyPlan, practiceTools, connections } from './study-tools.js'
 import { domains, exam, lockSection, continueSection, localDay } from './exams.js'
-import { mountCase } from './cases.js'
+import { mountCase, caseList } from './cases.js'
 import solutions from './solutions.js'
 import { alternatives, answerOrder, answerLetter, shuffled, selectQuestions } from './practice.js'
 import { visual, visualText, calcResult } from './visuals.js'
@@ -731,7 +731,7 @@ function render(scroll = true, syncing = false) {
   else if (route === 'score' && attempts().some((a) => a.key === param))
     body = score(attempts().find((a) => a.key === param))
   else if (route === 'study' && l) body = study(l, syncing)
-  else if (route === 'case' && /^[123]$/.test(param))
+  else if (route === 'case' && /^\d+$/.test(param) && param >= 1 && param <= caseList.length)
     body = link('practice', i('ArrowLeft') + 'Practice', 'textLink') + '<div id="caseWork"></div>'
   else if (route === 'roadmap') body = roadmap()
   else if (route === 'notebook') body = notebook()
