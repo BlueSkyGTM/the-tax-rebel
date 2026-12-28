@@ -23,7 +23,7 @@ export function studyPlan(plan, part, finished, row, reviewCount) {
     <label>Exam part<select id="planPart">${parts.map((p, k) => '<option value="' + (k + 1) + '" ' + (chosen === k + 1 ? 'selected' : '') + '>' + p.name + '</option>').join('')}</select></label>
     <label>Target date<input type="date" min="${localDay()}" required value="${current ? plan.date : ''}" id="planDate"></label>
     <label>Sessions per week<select id="weekly">${[1, 2, 3, 4, 5, 6, 7].map((k) => '<option ' + (k === (plan?.weekly || 3) ? 'selected' : '') + '>' + k + '</option>').join('')}</select></label>
-    </div><button type="submit" class="primary">Save plan</button></form></details></section>`
+    </div><button type="submit" class="primary">Save Plan</button></form></details></section>`
 }
 export function practiceTools(session, history, part) {
   return `<section class="panel"><h2>Case Practice</h2><p>Work through a client’s facts. Get a hint or compare each step with a worked solution.</p>
@@ -72,7 +72,7 @@ export function connections(l) {
   const index = caseList.findIndex((c) => c.lesson === l.id)
   return (
     (index >= 0
-      ? '<a class="textLink" href="#case/' + (index + 1) + '">Solve the client case →</a>'
+      ? '<a class="textLink" href="#case/' + (index + 1) + '">Solve the Client Case →</a>'
       : '') +
     '<details class="refs"><summary>Related lessons</summary>' +
     relatedLessons(l)

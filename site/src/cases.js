@@ -191,7 +191,7 @@ const cases = [
   },
   // Twelve more cases, four per part. Figures follow 2025 IRS forms, publications and the Code.
   {
-    tab: '1 · Self-employment',
+    tab: '1 · Self-Employment',
     unit: '1.4.3 · Self-Employment Tax',
     title: 'How much self-employment tax does Rosa owe?',
     facts:
@@ -246,7 +246,7 @@ const cases = [
     ],
   },
   {
-    tab: '1 · Home sale',
+    tab: '1 · Home Sale',
     unit: '1.2.7 · Selling a Principal Residence',
     title: 'How much of the Parks’ home sale gain is taxable?',
     facts:
@@ -301,7 +301,7 @@ const cases = [
     ],
   },
   {
-    tab: '1 · Estimated tax',
+    tab: '1 · Estimated Tax',
     unit: '1.4.6 · Estimated Payments and Underpayment Penalties',
     title: 'How much did Omar need to pay in estimates?',
     facts:
@@ -358,7 +358,7 @@ const cases = [
     ],
   },
   {
-    tab: '1 · Capital losses',
+    tab: '1 · Capital Losses',
     unit: '1.2.6 · Basis, Capital Gains and Losses',
     title: 'How much of Nia’s stock loss can she use?',
     facts:
@@ -469,7 +469,7 @@ const cases = [
     ],
   },
   {
-    tab: '2 · S corporation basis',
+    tab: '2 · S Corporation Basis',
     unit: '2.8.1 · Stock Basis, Debt Basis and Losses',
     title: 'How much of Kai’s S corporation loss is allowed?',
     facts:
@@ -526,7 +526,7 @@ const cases = [
     ],
   },
   {
-    tab: '2 · Partner basis',
+    tab: '2 · Partner Basis',
     unit: '2.3.1 · Contributions, Liabilities and Outside Basis',
     title: 'What is Jordan’s basis in the new partnership?',
     facts:
@@ -636,7 +636,7 @@ const cases = [
     ],
   },
   {
-    tab: '3 · Late return',
+    tab: '3 · Late Return',
     unit: '3.7.4 · Penalty Relief and Interest Abatement',
     title: 'What do Sam’s late filing and payment cost?',
     facts:
@@ -691,7 +691,7 @@ const cases = [
     ],
   },
   {
-    tab: '3 · Refund claim',
+    tab: '3 · Refund Claim',
     unit: '3.6.2 · Statutes, Notices and Deadlines',
     title: 'How much can Mia’s refund claim recover?',
     facts:
@@ -753,7 +753,7 @@ const cases = [
     ],
   },
   {
-    tab: '3 · Payment plan',
+    tab: '3 · Payment Plan',
     unit: '3.7.3 · Pay in Full, Pay Over Time or Offer Less',
     title: 'Which payment plan fits Lena’s balance?',
     facts:
@@ -809,7 +809,7 @@ const cases = [
     ],
   },
   {
-    tab: '3 · Ability to pay',
+    tab: '3 · Ability to Pay',
     unit: '3.5.2 · Testing Ability to Pay',
     title: 'What can the Moreno family pay each month?',
     facts:
@@ -873,7 +873,7 @@ export const caseList = cases.map((c) => ({
 }))
 export function mountCase(container, index, { get, set, modal, temporary }) {
   container.innerHTML =
-    '<div class="caseTabs" aria-label="Choose a case"></div><article id="work"></article><div class="between"><small id="storage">Practice only · Progress saved in this browser</small><button class="textLink" id="reset">Restart this case</button></div>'
+    '<div class="caseTabs" aria-label="Choose a case"></div><article id="work"></article><div class="between"><small id="storage">Practice only · Progress saved in this browser</small><button class="textLink" id="reset">Restart This Case</button></div>'
   const $ = (s) => container.querySelector(s),
     key = 'cases',
     blank = () => ({ at: 0, results: [], help: false, miss: false })
@@ -1011,7 +1011,7 @@ export function mountCase(container, index, { get, set, modal, temporary }) {
       t[1] +
       '</label></h2><form><div class="actions">' +
       control +
-      '<button class="primary">Check step</button></div><div class="actions"><button type="button" class="textLink" id="hint">Get a hint</button><button type="button" class="textLink" id="show">Show solution</button></div></form><div id="feedback" aria-live="polite"></div></section>' +
+      '<button class="primary">Check Step</button></div><div class="actions"><button type="button" class="textLink" id="hint">Get a Hint</button><button type="button" class="textLink" id="show">Show Solution</button></div></form><div id="feedback" aria-live="polite"></div></section>' +
       source
     const f = $('#feedback'),
       input = $('#input')
@@ -1030,7 +1030,7 @@ export function mountCase(container, index, { get, set, modal, temporary }) {
         '</strong><p>' +
         t[4] +
         '</p><button class="primary" id="next">' +
-        (p.at < c.steps.length ? 'Continue' : 'Review my work') +
+        (p.at < c.steps.length ? 'Continue' : 'Review My Work') +
         '</button></div>'
       $('#next').onclick = () => {
         render()
@@ -1068,7 +1068,7 @@ export function mountCase(container, index, { get, set, modal, temporary }) {
   $('#reset').onclick = () => {
     modal(
       'Restart this case?',
-      '<p>This will clear your work for this case only.</p><div class="actions"><button class="ghost" data-act="close">Keep my work</button><button class="primary" id="restartCase">Restart case</button></div>',
+      '<p>This will clear your work for this case only.</p><div class="actions"><button class="ghost" data-act="close">Keep My Work</button><button class="primary" id="restartCase">Restart Case</button></div>',
     )
     document.querySelector('#restartCase').onclick = () => {
       document.querySelector('dialog').close()

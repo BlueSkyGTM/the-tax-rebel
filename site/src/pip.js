@@ -105,14 +105,14 @@ export function openPip(l, context, { modal, save, read, returnForm }) {
     `<div class="pip">
   <small>${l.id} · ${l.title}</small>
   <div class="pipLog" role="log" aria-label="Coaching conversation"></div>
-  <div class="pipShortcuts"><button data-tip="0">Give me a hint</button><button data-tip="1">Show an example</button><button data-tip="3">Quiz me</button>
+  <div class="pipShortcuts"><button data-tip="0">Give Me a Hint</button><button data-tip="1">Show an Example</button><button data-tip="3">Quiz Me</button>
   <a target="_blank" rel="noopener noreferrer" href="${start.url}">Open source ↗</a></div>
   <form class="pipComposer"><label for="pipInput">Ask about this lesson</label>
   <textarea rows="2" maxlength="1000" id="pipInput" placeholder="What changes if…?" required></textarea>
-  <div class="between"><button type="button" class="textLink" data-clear>Clear chat</button><button class="primary">Send to Pip</button></div>
+  <div class="between"><button type="button" class="textLink" data-clear>Clear Chat</button><button class="primary">Send to Pip</button></div>
   <small>Typed questions may go to an AI provider via Vercel and be retained. Use fictional details only. Verify replies in the source.</small>
   </form>
-  ${f ? '<button class="textLink" data-back>← Return to form</button>' : ''}</div>`,
+  ${f ? '<button class="textLink" data-back>← Return to Form</button>' : ''}</div>`,
     'drawer pipDrawer',
   )
   const root = document.querySelector('.pip'),

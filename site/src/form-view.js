@@ -82,7 +82,7 @@ export function openForms(id, modal, askPip, initial, solved = new Set()) {
     if (!focus) return
     const next = forms.find((f) => !solved.has(f.id))
     if (solved.has(form.id)) {
-      caption.innerHTML = `<div tabindex="-1" role="status"><b>Correct · ${task[1]}</b><p>${calculations[id + '/' + form.id] || focus.hint}</p></div><div class="formActions">${next ? '<button data-next>Next · ' + next.name + ' →</button>' : '<button data-act="close">Back to lesson →</button>'}<button data-retry>Try again</button><button data-pip>Ask Pip</button></div>`
+      caption.innerHTML = `<div tabindex="-1" role="status"><b>Correct · ${task[1]}</b><p>${calculations[id + '/' + form.id] || focus.hint}</p></div><div class="formActions">${next ? '<button data-next>Next · ' + next.name + ' →</button>' : '<button data-act="close">Back to Lesson →</button>'}<button data-retry>Try Again</button><button data-pip>Ask Pip</button></div>`
     } else {
       caption.innerHTML = `<strong>${task[0]}</strong>
        <div class="formChoices">${orders
@@ -90,7 +90,7 @@ export function openForms(id, modal, askPip, initial, solved = new Set()) {
          .map((n) => '<button data-answer="' + n + '">' + task[n] + '</button>')
          .join('')}</div>
        <div class="formResponse" role="status"></div>
-       <div class="formActions"><button data-hint>Show hint</button><button data-pip>Ask Pip</button></div>`
+       <div class="formActions"><button data-hint>Show Hint</button><button data-pip>Ask Pip</button></div>`
     }
   }
   function draw() {
@@ -110,7 +110,7 @@ export function openForms(id, modal, askPip, initial, solved = new Set()) {
     get('.formSource a').href = selected.url
     get('.formCaption').innerHTML = focus
       ? ''
-      : selected.pageSummary + ' <button data-return>Back to question</button>'
+      : selected.pageSummary + ' <button data-return>Back to Question</button>'
     activity(focus)
     // On narrow screens frame the active field, instead of shrinking a whole sheet to phone width.
     zoom =
