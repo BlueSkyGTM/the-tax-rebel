@@ -297,4 +297,4 @@ Rows in site/src/lessons/targeted/, same format as the exam-only pool, added to 
 ## Client cases (Dec 28)
 - 12 new cases, 4 per part, 4 steps each: 1.4.3 self-employment tax, 1.2.7 home sale, 1.4.6 estimated tax, 1.2.6 capital losses; 2.12.2 Section 179, 2.8.1 S corporation basis, 2.3.1 partner basis, 2.15.1 recapture; 3.7.4 late filing penalties, 3.6.2 refund lookback, 3.7.3 payment plan, 3.5.2 ability to pay. 15 cases, 61 steps in all.
 - Case tabs now show the cases for the current part. Practice lists cases by part. Saved progress from the first three cases carries over.
-- Dec 28: 17 follow-up questions rewritten to stand alone (exam-only 15, targeted 1, plus one why line). Tests 42 pass.
+- Dec 28: 17 follow-up questions rewritten to stand alone (exam-only 16, targeted 1, plus one why line). Tests 42 pass.
