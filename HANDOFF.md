@@ -75,6 +75,21 @@ Both are rendered in `study()` in `site/src/app.js` (about lines 380–388), aft
 2. **Automated check.** Add a test such as `tests/readability.test.mjs` that scores every reading paragraph and fails or warns past set limits. For example: grade level ≤ 10, average sentence ≤ 18 words, no sentence over 30 words, at most 2 code citations per paragraph. Start it as a warning-only report, list the worst paragraphs, then tighten it as lessons are rewritten. The scoring script used for the numbers above is easy to rebuild: count words, sentences and syllables, then apply the Flesch–Kincaid grade formula.
 3. **Rewrite pass.** Start with the worst-scoring lessons. A light pass adds a one-line plain summary and a small number example to each section, about 430 additions across 143 lessons. A full pass rewrites paragraphs to the style rules.
 
+## 4b. Title case for every label and heading
+
+**Wanted (Raymond, Dec 28):** every label, section heading and toggle should use the same title case as the buttons after PR #3: major words capitalized, small words (a, an, and, of, or, the, to, in, on, for, with, by, at) lowercase unless first. Examples: "Practice Lesson", "Check My Reasoning".
+
+**Where the sentence-case text is now** (all in `site/src/`):
+- `<summary>` toggles: "Check my reasoning" (`app.js`, lesson page), "Saved hints and replies", "Related lessons", "Other sources for this chapter", "In this chapter", "Build a study plan" and "Edit study plan" (`study-tools.js`).
+- Panel headings and labels: "Worked example", "Section complete", "Scored questions by topic", "Case complete", "Start here", "Try again" (`app.js`, `cases.js`).
+- The small `label()` captions above headings in `app.js`, and the step labels in the client cases (`cases.js`, the first item of each step, such as "Convert the profit").
+- Lesson-page links styled as text, such as "Previous lesson" and "Next lesson" (`app.js`, end of `study()`).
+
+**How:**
+- Add one shared `titleCase()` helper (for example in `app.js` or a small `text.js`) and apply it where labels are built, or fix the strings directly. Leave lesson body text, question prompts, answer choices and IRS form names alone.
+- Add a test that scans button, summary, heading and label strings in the rendered templates and fails on a lowercase major word, so new labels keep the style.
+- Watch the existing title-case test on source names and headings in the deeper readings (it already rejects lowercase words like "e-file"), so the two rules agree.
+
 ## 5. Exam law year changes in spring 2027 (noted)
 
 The IRS EA exam (SEE) runs from May 1 to the end of February, with a March–April break when the exam is updated. The current window, July 1, 2026 to Feb 28, 2027, tests 2025 law, which is what the course teaches. The window opening around May 2027 will test 2026 law, so figures, thresholds, forms and links need a 2026 update before then (`irs-prior/...--2025.pdf` links become 2026 editions). Source: the IRS enrolled agent FAQ, https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agents-frequently-asked-questions
