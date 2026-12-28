@@ -1,4 +1,4 @@
-import { questions, question, lessons } from './course.js'
+import { questions, examQuestions, question, lessons } from './course.js'
 import { selectQuestions, shuffled } from './practice.js'
 
 // PSI candidate bulletin, pp. 17 and 20. Unit boundaries are our teaching map.
@@ -25,7 +25,7 @@ export const blueprint = [
 ]
 export function domains(part) {
   const groups = blueprint[part - 1].map(([, count, name]) => ({ count, name, pool: [] }))
-  for (const q of questions) {
+  for (const q of [...questions, ...examQuestions]) {
     const [p, u] = q.lesson.split('.').map(Number)
     if (p === part) groups[blueprint[p - 1].findIndex(([end]) => u <= end)].pool.push(q)
   }
@@ -50,14 +50,21 @@ export function exam(part, history) {
   if (blocked) return { blocked, items: [], unscored: [] }
   const seen = new Set(history.flatMap((a) => a.ids.map((id) => id.split('~')[0])))
   const groups = domains(part)
-  const core = groups.flatMap(({ pool, count }) => selectQuestions(pool, count, history))
+  // Unseen exam-only questions come first, then unseen quiz questions, then the
+  // least recently seen.
+  const rank = (q) => (seen.has(q.family || q.id) ? 2 : q.examOnly ? 0 : 1)
+  const prefer = (pool) => {
+    const order = selectQuestions(pool, pool.length, history)
+    return order.map((q, i) => [rank(question(q.family || q.id)), i, q]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2])
+  }
+  const core = groups.flatMap(({ pool, count }) => prefer(pool).slice(0, count))
   const used = new Set(core.map((q) => q.family || q.id))
   const remaining = groups.map((g) => g.pool.filter((q) => !used.has(q.id)))
   const surplus = remaining.flatMap((pool, i) => {
     const fresh = shuffled(pool.filter((q) => !seen.has(q.id)))
     return fresh.slice(groups[i].count)
   })
-  const extra = selectQuestions(surplus, 15, history)
+  const extra = prefer(surplus).slice(0, 15)
   for (const q of extra) used.add(q.family || q.id)
   if (extra.length < 15)
     extra.push(

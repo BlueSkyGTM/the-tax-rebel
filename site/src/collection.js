@@ -3,14 +3,24 @@ import review from './lessons/collection-2.js'
 import options from './lessons/collection-3.js'
 import relief from './lessons/collection-4.js'
 import hardship from './lessons/collection-5.js'
+import deep from './lessons/deep/index.js'
 
 const chapter = [notices, review, options, relief, hardship]
 
 // Append new IDs rather than reassigning IDs used by prior attempts and highlights.
 export function extendCollection(l, sources, glossary) {
   if (l.part !== 3 || l.unit !== 7) return
-  const data = chapter[l.number - 1]
-  const ref = (key) => l.id + '/collection/' + key
+  extend(l, sources, glossary, chapter[l.number - 1], 'collection', 'case')
+}
+
+// Later chapters use the same shape, appended after every earlier passage so
+// saved highlights and section positions keep their meaning.
+export function extendDeep(l, sources, glossary) {
+  if (deep[l.id]) extend(l, sources, glossary, deep[l.id], 'deep', 'deep')
+}
+
+function extend(l, sources, glossary, data, prefix, tag) {
+  const ref = (key) => l.id + '/' + prefix + '/' + key
   for (const [key, source] of Object.entries(data.sources)) {
     sources[ref(key)] = source
     l.refs.push(ref(key))
@@ -38,6 +48,6 @@ export function extendCollection(l, sources, glossary) {
   ]
   l.collection = { rules, examples, headings, studyText, terms: data.terms }
   data.questions.forEach((q, i) =>
-    l.questions.push({ ...q, id: l.id + '-case-' + i, lesson: l.id, cite: ref(q.cite) }),
+    l.questions.push({ ...q, id: l.id + '-' + tag + '-' + i, lesson: l.id, cite: ref(q.cite) }),
   )
 }

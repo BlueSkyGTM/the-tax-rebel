@@ -105,10 +105,12 @@ test('sets exhaust new families and variants before recycling them', () => {
     assert.equal(new Set(qs.map((q) => q.family || q.id)).size, 3)
     rounds.unshift({ ids: qs.map((q) => q.id) })
   }
-  assert.equal(
-    new Set(rounds.flatMap((h) => h.ids).filter((id) => id.startsWith('1.1.2-1'))).size,
-    4,
-  )
+  const familyCount = new Set(pool.map((q) => q.family || q.id)).size
+  const selectedFamilies = rounds.flatMap((h) => h.ids).map((id) => {
+    const item = pool.find((q) => q.id === id) ?? alternatives.find((q) => q.id === id)
+    return item.family || item.id
+  })
+  assert.equal(new Set(selectedFamilies).size, Math.min(12, familyCount))
 })
 test('displayed letters follow the saved permutation, scoring uses canonical choices', () => {
   const q = questions[0],

@@ -1,0 +1,90 @@
+export default {
+  terms: [
+    ['Built-In Gain', 'Appreciation present at an applicable starting date that may be taxed when an S corporation later recognizes it.'],
+    ['Recognition Period', 'The period during which certain gains tied to former C corporation assets can be subject to entity-level tax.'],
+    ['Net Unrealized Built-In Gain', 'The excess of asset fair market value over aggregate adjusted basis at the applicable starting date.'],
+    ['Passive Investment Income', 'Specified receipts such as rents, royalties, dividends, interest, and annuities, subject to statutory exceptions.'],
+    ['LIFO Recapture Amount', 'The excess of inventory amount under FIFO over inventory amount under LIFO at the relevant date.'],
+  ],
+  sections: [
+    [
+      1,
+      'Trace the Asset Before Measuring Built-In Gain',
+      'An S corporation can owe entity-level tax on certain gain even though S income generally passes through to shareholders. The built-in gain rules apply to an asset held when a C corporation becomes an S corporation, and they can also apply to qualifying transferred-basis property received from a C corporation. For each asset group, identify the relevant starting date, fair market value, adjusted basis, and whether the asset or income item existed before that date.',
+      'For assets held when S status begins, compare fair market value and adjusted basis at the start of the recognition period. Later gain on a sale or other disposition can be recognized built-in gain to the extent of the original appreciation. Income taken into account during the period can also qualify when it is attributable to a pre-S period. Appreciation that arose after the relevant date is not part of that asset’s original built-in spread.',
+      'A transferred-basis acquisition has its own starting date: the date the S corporation acquires the asset. An entity that has always been an S corporation can therefore receive an asset with built-in gain exposure from a C corporation. A taxable purchase at cost generally starts with a new basis and value relationship. Keep asset histories separate; do not assume that the corporation’s own S election date controls every asset.',
+    ],
+    [
+      2,
+      'Limit Recognized Gain and Check Passive Receipts',
+      'The recognition period for assets held at conversion is five years, beginning on the first day of the first S corporation tax year. For transferred-basis assets, apply the period by reference to the acquisition date. The amount subject to tax is limited by the recognized built-in gain computation, the corporation’s taxable income limitation, and the remaining net unrealized built-in gain ceiling. Losses and eligible carryovers can also affect the result.',
+      'An S corporation with accumulated earnings and profits at year-end must also test passive investment income. If more than 25% of gross receipts is passive investment income, the corporation may owe tax on excess net passive income, subject to the statutory income limitation. The passive-income categories include rents, royalties, dividends, interest, and annuities, with exceptions. This is a corporate test; a shareholder’s hours or participation do not determine the percentage.',
+      'The passive-income tax and the termination rule are separate. If accumulated E&P exists and the passive share is more than 25% for three consecutive S corporation tax years, S status terminates on the first day of the next tax year. A year at exactly 25% does not meet a test requiring more than 25% and therefore breaks the consecutive run. Check each year independently, including whether accumulated E&P exists at each year end.',
+    ],
+    [
+      3,
+      'Keep LIFO Recapture on Its Own Schedule',
+      'A C corporation using LIFO inventory can have a recapture inclusion in its last C corporation year before an S election takes effect. The amount generally compares the inventory amount under FIFO with the inventory amount under LIFO at the close of that final C year. This is a distinct transition rule, not built-in gain on an asset sale. Determine the LIFO amount and inventory basis adjustment using the applicable inventory rules.',
+      'The increase in tax from LIFO recapture is paid in four equal installments. The first installment is due with the last C corporation return, without regard to extensions, and the remaining installments are due with returns for the next three succeeding tax years. Keep the payment schedule separate from any built-in gains recognition period and from shareholder pass-through items.',
+      'A clean transition file has one schedule for each issue. The built-in gains schedule identifies assets and pre-transition appreciation. The passive-income schedule tracks accumulated E&P, gross receipts, and passive receipts by year. The LIFO schedule computes the inventory recapture and installment payments. Combining these items into one general S corporation tax calculation can hide a separate entity-level tax or a status termination date.',
+    ],
+  ],
+  examples: [
+    [
+      1,
+      {
+        title: 'Limit the Gain to Pre-S Appreciation',
+        kind: 'The Basic Case',
+        setup: 'At the start of the recognition period, an asset has a $70,000 adjusted basis and $98,000 fair market value. The S corporation sells it during the period for $110,000. Assume no other limitations or offsets.',
+        steps: [
+          ['Measure the starting spread', '$98,000 fair market value less $70,000 adjusted basis.', '$28,000 built-in appreciation'],
+          ['Measure the later sale gain', '$110,000 proceeds less $70,000 basis.', '$40,000 total gain'],
+          ['Apply the asset ceiling', 'Only the gain up to the starting spread is attributable to pre-S appreciation.', '$28,000 potential built-in gain'],
+          ['Separate later appreciation', '$40,000 total gain less $28,000 starting spread.', '$12,000 post-start appreciation'],
+        ],
+        answer: 'The potential built-in gain is limited to $28,000 under the stated facts. The remaining $12,000 is appreciation after the starting date.',
+      },
+    ],
+    [
+      3,
+      {
+        title: 'Install LIFO Recapture Tax',
+        kind: 'Exam Twist',
+        setup: 'A corporation’s LIFO recapture increases its tax by $12,000 when it changes from C to S status. Assume no other adjustment to the installment schedule.',
+        steps: [
+          ['Use the payment schedule', 'The increase in tax is paid in four equal installments.', '4 installments'],
+          ['Divide the tax increase', '$12,000 ÷ 4.', '$3,000 each'],
+          ['Place the first payment', 'The first installment is due with the last C corporation return, without regard to extensions.', '$3,000 first installment'],
+        ],
+        answer: 'The corporation pays $3,000 with the last C return and $3,000 with each of the next three succeeding tax-year returns.',
+      },
+    ],
+  ],
+  rules: [
+    ['Conversion recognition period', 'Five years from the first day of the first S tax year', 's1374', 'means the 5-year period beginning with the 1st day of the 1st taxable year for which the corporation was an S corporation'],
+    ['Transferred-basis starting date', 'Recognition period begins by reference to the asset acquisition date', 's1374', 'taking into account the day on which the assets were acquired by the S corporation'],
+    ['Passive-income tax trigger', 'Accumulated E&P and more than 25% passive gross receipts', 's1375', 'accumulated earnings and profits at the close ... gross receipts more than 25 percent of which are passive investment income'],
+    ['Passive-income termination rule', 'More than 25% for 3 consecutive years; termination on first day of next year', 's1362', '3 consecutive taxable years ... more than 25 percent ... first day of the first taxable year beginning after the third consecutive taxable year'],
+    ['LIFO recapture installments', 'Tax increase paid in 4 equal installments', 's1363', 'Any increase in the tax imposed by this chapter by reason of this subsection shall be payable in 4 equal installments.'],
+    ['Regular corporate rate', '21% of taxable income', 'i1120s', 'Multiply taxable income by 21% (0.21).'],
+  ],
+  questions: [
+    { prompt: 'What is the general recognition period for built-in gain on assets held when S status begins?', answers: ['5 years', '3 years', '7 years', '10 years'], correct: 0, why: 'Section 1374 defines the period as five years from the first day of the first S tax year.', hint: 'Use the period stated for conversion assets.', cite: 's1374', type: 'recall', difficulty: 1 },
+    { prompt: 'What is required for the excess net passive income tax to apply?', answers: ['E&P plus passive receipts over 25%', 'A shareholder who works fewer than 500 hours', 'A net operating loss carryforward', 'A second class of stock'], correct: 0, why: 'Section 1375 requires accumulated E&P at year end and passive income exceeding 25% of gross receipts.', hint: 'Both a balance-sheet and receipts condition matter.', cite: 's1375', type: 'recall', difficulty: 2 },
+    { prompt: 'How many equal installments generally pay the LIFO recapture tax increase?', answers: ['4', '2', '3', '5'], correct: 0, why: 'Section 1363(d) provides for four equal installments.', hint: 'The first is due with the last C corporation return.', cite: 's1363', type: 'recall', difficulty: 1 },
+    { prompt: 'All of these can be recognized built-in gain items EXCEPT:', answers: ['Gain on a pre-S asset during the recognition period', 'Income during the period attributable to a pre-S period', 'Post-start appreciation on an asset', 'Gain on qualifying transferred-basis property'], correct: 2, why: 'Post-start appreciation is not part of the asset’s pre-start built-in spread.', hint: 'Compare the gain with value and basis at the starting date.', cite: 's1374', type: 'except', difficulty: 2 },
+    { prompt: 'All of these passive-income statements are correct EXCEPT:', answers: ['The rule requires accumulated E&P', 'Exactly 25% is more than 25%', 'More than 25% of gross receipts is the threshold', 'Three consecutive years can terminate S status'], correct: 1, why: 'The statute requires more than 25%; exactly 25% does not cross that threshold.', hint: 'Read the comparison word precisely.', cite: 's1375', type: 'except', difficulty: 2 },
+    { prompt: 'An asset’s starting basis is $70,000 and value is $98,000. It sells for $110,000 during the period. What is the potential built-in gain ceiling?', answers: ['$28,000', '$40,000', '$12,000', '$98,000'], correct: 0, why: '$98,000 value less $70,000 basis equals $28,000 of starting appreciation.', hint: 'Measure the spread at the starting date.', cite: 's1374', type: 'calculation', difficulty: 2 },
+    { prompt: 'A $12,000 LIFO recapture tax increase is payable in four equal installments. How much is each installment?', answers: ['$3,000', '$4,000', '$6,000', '$12,000'], correct: 0, why: '$12,000 divided by four installments equals $3,000 each.', hint: 'Divide the increase by the number of installments.', cite: 's1363', type: 'calculation', difficulty: 1 },
+    { prompt: 'A former C corporation has accumulated E&P and 30% passive gross receipts in each of three consecutive S years. What status event generally follows?', answers: ['S status terminates on the first day of the next year', 'S status terminates on the last day of the first year', 'No status change can occur', 'The corporation automatically becomes a partnership'], correct: 0, why: 'With E&P and passive receipts above 25% for three consecutive years, termination starts on the first day of the following year.', hint: 'Count the consecutive years, then identify the effective date.', cite: 's1362', type: 'scenario', difficulty: 3 },
+    { prompt: 'A corporation has always been an S corporation and receives appreciated property from a C corporation in a transferred-basis transaction. What should it test?', answers: ['A separate asset recognition period', 'Only the date of its own S election', 'Only its current shareholder count', 'Whether it has a charitable carryover'], correct: 0, why: 'Transferred-basis property can have a recognition period measured from its acquisition date.', hint: 'Trace the asset to the transferor and acquisition.', cite: 's1374', type: 'scenario', difficulty: 2 },
+    { prompt: 'A passive-income ratio is exactly 25% in the third year after two years above 25%. Does the three-year termination condition continue?', answers: ['No, the exact 25% year breaks the run', 'Yes, exactly 25% is more than 25%', 'Yes, only the first year matters', 'No, because accumulated E&P is irrelevant'], correct: 0, why: 'The threshold is more than 25%, so an exact 25% year does not qualify.', hint: 'Check whether the comparison is strict or inclusive.', cite: 's1362', type: 'scenario', difficulty: 2 },
+  ],
+  sources: {
+    s1374: ['26 U.S.C. §1374 · Tax on Certain Built-In Gains', 'https://www.law.cornell.edu/uscode/text/26/1374'],
+    s1375: ['26 U.S.C. §1375 · Tax on Excess Passive Investment Income', 'https://www.law.cornell.edu/uscode/text/26/1375'],
+    s1362: ['26 U.S.C. §1362 · Election, Revocation, and Termination', 'https://www.law.cornell.edu/uscode/text/26/1362'],
+    s1363: ['26 U.S.C. §1363 · Effect of Election on Corporation', 'https://www.law.cornell.edu/uscode/text/26/1363'],
+    i1120s: ['2025 Instructions for Form 1120-S', 'https://www.irs.gov/pub/irs-prior/i1120s--2025.pdf'],
+  },
+}

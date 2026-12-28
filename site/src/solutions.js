@@ -101,6 +101,8 @@ export default {
     'The $13,000 held back by the passive limit can absorb eligible income from another passive business. For example, $5,000 of such income leaves $8,000 suspended there. The separate $6,000 basis and $8,000 at-risk balances still need their own changes.',
   '2.4.1':
     'Rework the exit under distribution rules. In the table, $18,000 final cash against $24,000 basis would generally yield a $6,000 loss. If land also comes out, that $6,000 generally becomes land basis instead. Check debt relief and special property separately.',
+  '2.4.3':
+    'Kai would pay $30,000 against a $50,000 share of inside basis. The built-in loss is $60,000, below the $250,000 substantial threshold, so with no election there is no adjustment. A later sale at $90,000 would still allocate him $20,000 of tax loss he did not bear.',
   '2.5.1':
     'Start with Nina’s $42,000 basis. The corporation assumes $25,000 of qualifying debt and pays no cash. With no gain recognized, stock basis is $42,000 − $25,000 = $17,000.',
   '2.5.2':
@@ -109,10 +111,14 @@ export default {
     'No. A C corporation needs capital gains to use the loss. The $5,000 leaves current regular tax unchanged. Check available gains in the three prior years before carrying any remainder forward up to five years.',
   '2.6.2':
     'After the $11,000 dividend, all $19,000 left in the distribution fits within $20,000 of stock basis. The final $5,000 is also a return of capital. Basis ends at $1,000.',
+  '2.6.4':
+    'The land carries a $10,000 built-in loss. A 60% owner is a related person, and giving the land to one owner is not pro rata, so the corporation recognizes no loss. The shareholder still takes a $30,000 fair value basis in the land.',
   '2.7.1':
     'Yes. For an election filed before the effective year, identify all shareholders on the filing date. Kim held the shares that December and must consent. Tori’s February purchase does not add her to that filing-date group.',
   '2.7.2':
     'No. A $90,000 price less $70,000 basis gives $20,000 actual gain. The $28,000 preconversion appreciation caps that amount without increasing it. With the same assumptions, 21% of $20,000 is $4,200.',
+  '2.7.3':
+    'The S short year would run January 1 to April 9, which is 99 days, so $99,000 passes through to the owners. The C short year from April 10 is 266 days, so Delta would be taxed on $266,000.',
   '2.8.1':
     'Restore reduced debt basis first. The $3,000 net increase raises the note’s basis from $2,000 to $5,000. It still falls $1,000 short of face value and stock basis stays zero.',
   '2.8.2':
@@ -123,10 +129,14 @@ export default {
     'Check whether the agreement now lets the business keep the amount unconditionally and apply it toward the price. Once the customer loses the right to demand a refund, examine advance-payment timing under the business’s accounting method.',
   '2.10.2':
     'No. The $5 million average meets the size test, but tax shelter status independently prevents use of the small-business exception. Check the underlying accounting rule.',
+  '2.10.3':
+    'Compare cost of $15 with market of $13 for each unit. The lower figure applies, so ending inventory is 100 × $13 = $1,300. The $200 write-down raises FIFO cost of goods sold from $2,200 to $2,400.',
   '2.11.1':
     'Prior inclusion establishes a potential tax basis in the receivable. If the business debt becomes worthless this year, document collection efforts and the amount lost before claiming a bad debt deduction. Late payment alone is insufficient.',
   '2.11.2':
     'Treat the unsubstantiated amount kept after the deadline as wages under the nonaccountable rules. Include it in payroll reporting and apply employment taxes to that portion.',
+  '2.11.3':
+    'Count the years in the five-year period ending with 2025: 2021, 2023 and 2024 show a profit, which is 3 of 5. The presumption applies, so the IRS bears the burden of showing the activity is not engaged in for profit.',
   '2.12.1':
     'Fourth-quarter basis rises to $13,000 out of $31,000, about 41.94%. That exceeds 40%. Recalculate all tested assets using mid-quarter tables, with May in quarter two and November and December in quarter four.',
   '2.12.2':
@@ -177,6 +187,8 @@ export default {
     'Keep that cost with the unsold goods. It does not change the $6,400 basis of the items already sold on line 1b.',
   '2.23.2':
     'Use $7,000 for each base year. Calculate the incremental tax using each year’s figures, not three times the tax for one year.',
+  '2.23.6':
+    'Gross farm income is above $10,860, so the first test fails, but net farm profit of $5,200 is below $7,840, so the method is available. When gross farm income exceeds $10,860, the farmer reports $7,240 as net earnings.',
   '3.1.1':
     'Check both the person and the document. An eligible EA can continue at Appeals if the power covers that matter and period. Form 8821 alone permits no advocacy. A preparer relying solely on Annual Filing Season Program rights cannot represent there even with a signed power.',
   '3.1.2':

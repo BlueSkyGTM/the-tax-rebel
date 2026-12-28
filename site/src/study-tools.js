@@ -27,7 +27,7 @@ export function studyPlan(plan, part, finished, row, reviewCount) {
 }
 export function practiceTools(session, history, part) {
   return `<section class="panel"><h2>Case Practice</h2><p>Work through a client’s facts. Get a hint or compare each step with a worked solution.</p>
-    ${caseList.map((c, n) => '<a href="#case/' + (n + 1) + '" class="history"><strong>' + c.title + '</strong><small>' + c.steps + ' steps →</small></a>').join('')}</section>
+    ${[1, 2, 3].map((p) => '<h3>Part ' + p + '</h3>' + caseList.map((c, n) => (c.part !== p ? '' : '<a href="#case/' + (n + 1) + '" class="history"><strong>' + c.title + '</strong><small>' + c.steps + ' steps →</small></a>')).join('')).join('')}</section>
     <section class="panel"><h2>Full Practice Exam</h2>
     <p>100 questions · 3½ hours · two optional 10-minute breaks. Each section locks after review. The timer keeps running if you leave.</p>
     <p>85 questions count toward your practice score. We reveal the 15 unscored items afterward. Sets use the lesson bank, so you may see familiar questions.</p>

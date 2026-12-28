@@ -1,0 +1,90 @@
+export default {
+  terms: [
+    ['Residential Clean Energy Credit', 'A nonrefundable credit for specified renewable energy property installed at a qualifying residence.'],
+    ['Energy Efficient Home Improvement Credit', 'A credit for qualifying energy improvements to a taxpayer’s main home, subject to annual and item-specific limits.'],
+    ['Qualified Adoption Expenses', 'Reasonable and necessary expenses directly related to an eligible adoption, after applicable reimbursement reductions.'],
+    ['Retirement Savings Contributions Credit', 'A nonrefundable credit for eligible retirement contributions, based on the taxpayer’s rate and net contribution amount.'],
+    ['Advance Premium Tax Credit (APTC)', 'A Marketplace payment made in advance to an insurer that must be reconciled with the allowable annual credit.'],
+  ],
+  sections: [
+    [
+      1,
+      'Date Energy and Vehicle Credits',
+      'For 2025, the residential clean energy credit generally equals 30% of qualifying solar, wind, geothermal, fuel cell, and battery storage costs. The credit is nonrefundable, but an unused amount may generally carry forward. For a 2025 claim, confirm the property was installed within the applicable deadline; paying or signing a contract alone does not establish that requirement. Reduce qualified costs for applicable subsidies or rebates treated as purchase-price adjustments.',
+      'The energy efficient home improvement credit generally uses 30% of eligible costs, with a $1,200 annual limit for most improvements and a separate $2,000 limit for qualifying heat pumps, heat pump water heaters, biomass stoves, and biomass boilers. Product, home, installation, and manufacturer identification requirements apply. Beginning in 2025, certain specified property requires a qualified manufacturer identification number. Apply item-level caps as well as the annual limit.',
+      'The new and previously owned clean vehicle credits are unavailable for vehicles acquired after September 30, 2025. For vehicles placed in service after that date, acquisition must have occurred by September 30. Under the IRS instructions, acquisition generally requires a written binding contract and payment. A vehicle ordered before the cutoff but contracted or paid later may fail. Reconcile dealer transfer records and the return form, and do not claim an ended credit based only on a 2025 delivery date.',
+    ],
+    [
+      2,
+      'Calculate Adoption and Saver Credits',
+      'The 2025 adoption credit is limited to $17,280 per eligible child, with a refundable portion of up to $5,000 per child. The modified AGI phaseout begins above $259,190 and reaches zero at $299,190. Subtract employer reimbursements and other amounts already used for tax benefits. Domestic adoption expenses may become allowable before finalization in a later year, while foreign adoption expenses generally wait until finalization. Special-needs adoptions have additional rules.',
+      'The retirement savings contributions credit, often called the Saver’s Credit, applies to qualifying contributions after subtracting specified distributions. It can use up to $2,000 of contributions per person and applies a 10%, 20%, or 50% rate based on filing status and income. A taxpayer cannot claim it when the contributor is under 18, a dependent, or a full-time student. The credit is nonrefundable, so it is limited by tax liability.',
+      'Form 8880 includes qualifying IRA and employer-plan contributions and, in some cases, ABLE contributions by the designated beneficiary. Use the contribution limit and current income table rather than the account balance. A couple may each have a separate contribution base, while the adoption credit limit is per eligible child. Check distributions in the years specified by the form because they reduce the amount eligible for the Saver’s Credit.',
+    ],
+    [
+      3,
+      'Reconcile Marketplace and Other Credits',
+      'Use Form 1095-A to reconcile advance premium tax credit with the allowable credit on Form 8962. The statement reports policy premiums, the benchmark plan amount, and advance payments. Compare household and enrollment information with the tax return before calculating. A change in household income, family size, or coverage can change the allowable credit, and excess advances can increase tax owed.',
+      'Reconciliation is required even when the taxpayer believes the advance amount was correct. If the return shows no excess but the Marketplace statement is wrong, resolve the coverage information before filing. If excess advance credit remains, apply the repayment limitation rules for the applicable filing status and income. Do not treat Form 1095-A as the final credit calculation; Form 8962 determines the allowable amount.',
+      'For each credit in this lesson, identify the controlling event, payment, or contribution date before computing the amount. The event may be installation, placed-in-service date, vehicle acquisition, adoption finalization, retirement contribution, or Marketplace coverage. Then apply percentage limits, annual ceilings, income phaseouts, refundability, and carryforward rules. Keep receipts, dealer contracts, adoption records, account statements, and insurance forms so every credit can be traced to its own requirements.',
+    ],
+  ],
+  examples: [
+    [
+      1,
+      {
+        title: 'Apply the Residential Energy Percentage',
+        kind: 'The Basic Case',
+        setup: 'A taxpayer installs $8,000 of qualifying residential clean energy property in 2025. The property is completed by the applicable deadline, and no rebate reduces the cost. The taxpayer has $1,900 tax available before this credit.',
+        steps: [
+          ['Calculate the credit', 'Apply 30% to eligible cost.', '$8,000 × 30% = $2,400'],
+          ['Apply tax liability', 'The credit is nonrefundable.', '$1,900 usable this year'],
+          ['Carry forward unused credit', 'Assume the taxpayer meets carryforward rules.', '$2,400 − $1,900 = $500'],
+        ],
+        answer: 'The taxpayer uses $1,900 against current tax and carries $500 forward, subject to applicable rules.',
+      },
+    ],
+    [
+      3,
+      {
+        title: 'Test the Clean Vehicle Acquisition Date',
+        kind: 'Exam Twist',
+        setup: 'A taxpayer orders a qualifying new clean vehicle on September 20, 2025, but enters a binding purchase contract and pays a deposit on October 3, 2025. The vehicle is delivered later that month.',
+        steps: [
+          ['Identify the controlling date', 'IRS rules generally treat acquisition as contract plus payment.', 'October 3, 2025'],
+          ['Compare with the cutoff', 'The credit ended for vehicles acquired after September 30.', 'October 3 is too late'],
+          ['Determine the credit', 'A 2025 delivery does not cure a late acquisition.', '$0 clean vehicle credit'],
+        ],
+        answer: 'The vehicle is acquired after the cutoff under the stated facts, so the taxpayer cannot claim the federal clean vehicle credit.',
+      },
+    ],
+  ],
+  rules: [
+    ['Residential clean energy percentage', '30% of qualifying costs', 'f5695', 'You may be able to take a credit of 30% of your costs of qualified solar electric property'],
+    ['Heat pump and biomass annual limit', '$2,000 separate annual limit', 'f5695', 'Heat pumps and heat pump water heaters, biomass stoves and biomass boilers have a separate annual credit limit of $2,000'],
+    ['Adoption credit maximum', '$17,280 per eligible child for 2025', 'f8839', 'The maximum credit (the total of the nonrefundable and refundable portion) and the exclusion for employer-provided benefits are both $17,280 per eligible child in 2025.'],
+    ['Refundable adoption portion', 'Up to $5,000 per eligible child', 'f8839', 'Up to $5,000 of your adoption credit may be refundable.'],
+    ['Saver credit contribution base', 'Up to $2,000 per person', 'p590a', 'the maximum annual contribution on which you can base the credit is $2,000 per person.'],
+    ['Clean vehicle cutoff', 'Acquisition after September 30, 2025 is ineligible', 'i8936', 'Taxpayers cannot claim clean vehicle credits for new, previously owned, or commercial clean vehicles that they acquired after September 30, 2025.'],
+  ],
+  questions: [
+    { prompt: 'What is the general residential clean energy credit percentage for qualifying 2025 property?', answers: ['30%', '20%', '50%', '10%'], correct: 0, why: 'Qualifying residential clean energy property generally receives a 30% credit for 2025.', hint: 'It is less than one-third.', cite: 'f5695', type: 'recall', difficulty: 1 },
+    { prompt: 'What is the 2025 maximum adoption credit per eligible child before phaseout and other limits?', answers: ['$17,280', '$5,000', '$2,000', '$1,200'], correct: 0, why: 'The 2025 adoption credit maximum is $17,280 per eligible child.', hint: 'The refundable portion is lower than the total maximum.', cite: 'f8839', type: 'recall', difficulty: 1 },
+    { prompt: 'What is the usual maximum contribution base per person for the Saver’s Credit?', answers: ['$2,000', '$1,000', '$17,280', '$3,200'], correct: 0, why: 'The credit is based on up to $2,000 of qualifying contributions per person.', hint: 'It is not the annual IRA contribution limit.', cite: 'p590a', type: 'recall', difficulty: 1 },
+    { prompt: 'All of these statements about clean vehicle credits are correct except:', answers: ['Delivery in 2025 cures late acquisition', 'A binding contract and payment can establish acquisition', 'Dealer transfer records should be reconciled', 'The federal credit ended for later acquisitions'], correct: 0, why: 'Delivery in 2025 does not restore eligibility when acquisition occurred after September 30.', hint: 'Separate acquisition from delivery.', cite: 'i8936', type: 'except', difficulty: 2 },
+    { prompt: 'All of these statements about the Saver’s Credit are correct except:', answers: ['A full-time student can claim it without exception', 'The credit is nonrefundable', 'Qualifying contributions can include employer plan deferrals', 'Specified distributions can reduce eligible contributions'], correct: 0, why: 'A full-time student is excluded under the Saver’s Credit eligibility rules.', hint: 'The credit has status exclusions.', cite: 'f8880', type: 'except', difficulty: 2 },
+    { prompt: 'A taxpayer installs $8,000 qualifying residential clean energy property. What is the tentative 30% credit?', answers: ['$2,400', '$8,000', '$1,900', '$500'], correct: 0, why: '$8,000 multiplied by 30% equals $2,400.', hint: 'Apply the percentage to eligible cost.', cite: 'f5695', type: 'calculation', difficulty: 1 },
+    { prompt: 'An eligible Saver’s Credit claimant contributes $3,000 and qualifies for the 20% rate. What is the credit before tax liability?', answers: ['$400', '$600', '$1,000', '$2,000'], correct: 0, why: 'Only $2,000 enters the base; $2,000 multiplied by 20% is $400.', hint: 'Apply the per-person contribution ceiling first.', cite: 'f8880', type: 'calculation', difficulty: 2 },
+    { prompt: 'An adoption credit is $10,000 before refundable and nonrefundable division. What is the maximum refundable portion for one child?', answers: ['$5,000', '$10,000', '$17,280', '$2,000'], correct: 0, why: 'The refundable component is capped at $5,000 per eligible child.', hint: 'The refundable part has its own cap.', cite: 'f8839', type: 'calculation', difficulty: 1 },
+    { prompt: 'A taxpayer paid for a clean energy system in December 2025, but installation occurs in January 2026. Which fact is most important for the 2025 residential clean energy credit?', answers: ['Not installed by 2025 deadline', 'The payment was made in 2025', 'The contract was signed in 2025', 'The taxpayer has a 2025 Form 1098'], correct: 0, why: 'For the 2025 credit, paying or contracting does not substitute for meeting the applicable installation deadline.', hint: 'Identify the event the credit requires.', cite: 'f5695', type: 'scenario', difficulty: 2 },
+    { prompt: 'A taxpayer receives Form 1095-A showing advance premium tax credit. Which form reconciles the advance with the allowable annual credit?', answers: ['Form 8962', 'Form 8880', 'Form 8839', 'Form 5695'], correct: 0, why: 'Form 8962 reconciles advance premium tax credit with the allowable credit.', hint: 'It is the Marketplace premium credit form.', cite: 'f8962', type: 'scenario', difficulty: 1 },
+  ],
+  sources: {
+    f5695: ['Instructions for Form 5695 · Residential Energy Credits (2025)', 'https://www.irs.gov/pub/irs-prior/i5695--2025.pdf'],
+    f8839: ['Instructions for Form 8839 · Qualified Adoption Expenses (2025)', 'https://www.irs.gov/pub/irs-prior/i8839--2025.pdf'],
+    f8880: ['Form 8880 · Credit for Qualified Retirement Savings Contributions (2025)', 'https://www.irs.gov/pub/irs-prior/f8880--2025.pdf'],
+    p590a: ['Publication 590-A · Contributions to Individual Retirement Arrangements (2025)', 'https://www.irs.gov/pub/irs-prior/p590a--2025.pdf'],
+    i8936: ['Instructions for Form 8936 · Clean Vehicle Credits (2025)', 'https://www.irs.gov/instructions/i8936'],
+    f8962: ['Form 8962 · Premium Tax Credit (2025)', 'https://www.irs.gov/pub/irs-prior/f8962--2025.pdf'],
+  },
+}

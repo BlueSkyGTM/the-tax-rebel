@@ -4,7 +4,7 @@ import { readingSections, readingList, references, chapterLinks, annotate } from
 import { openPip } from './pip.js'
 import { studyPlan, practiceTools, connections } from './study-tools.js'
 import { domains, exam, lockSection, continueSection, localDay } from './exams.js'
-import { mountCase } from './cases.js'
+import { mountCase, caseList } from './cases.js'
 import solutions from './solutions.js'
 import { alternatives, answerOrder, answerLetter, shuffled, selectQuestions } from './practice.js'
 import { visual, visualText, calcResult } from './visuals.js'
@@ -39,7 +39,7 @@ import {
   Map,
   Maximize2,
 } from 'lucide'
-import { parts, lessons, questions, findLesson, question, glossary } from './course.js'
+import { parts, lessons, questions, examQuestions, findLesson, question, glossary } from './course.js'
 import { createStore, dailyKey, reviewAfter, remaining, grade } from './store.js'
 const icons = {
   BookOpen,
@@ -117,7 +117,7 @@ const { get, set } = createStore(storage, 'the-tax-rebel', 'guest', warn)
 const finished = (l) => get('done:' + l.id, false)
 const marked = (l) => get('mark:' + l.id, false)
 const note = (l) => get('note:' + l.id, '')
-const items = () => [...questions, ...alternatives].filter((q) => get('review:' + q.id))
+const items = () => [...questions, ...examQuestions, ...alternatives].filter((q) => get('review:' + q.id))
 const due = () => items().filter((q) => get('review:' + q.id).due <= Date.now())
 const attempts = () => get('attempts', [])
 function daily(today) {
@@ -731,7 +731,7 @@ function render(scroll = true, syncing = false) {
   else if (route === 'score' && attempts().some((a) => a.key === param))
     body = score(attempts().find((a) => a.key === param))
   else if (route === 'study' && l) body = study(l, syncing)
-  else if (route === 'case' && /^[123]$/.test(param))
+  else if (route === 'case' && /^\d+$/.test(param) && param >= 1 && param <= caseList.length)
     body = link('practice', i('ArrowLeft') + 'Practice', 'textLink') + '<div id="caseWork"></div>'
   else if (route === 'roadmap') body = roadmap()
   else if (route === 'notebook') body = notebook()
